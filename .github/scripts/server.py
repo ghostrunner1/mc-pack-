@@ -130,6 +130,22 @@ if ACTION == "grep":
         if needle in l.lower():
             print(f"{i}: {l.rstrip()}")
 
+if ACTION == "logsearch":
+    # unfiltered search in the current server log: lines matching CONFIG_KEY (regex, case-insensitive),
+    # plus CONFIG_VALUE lines of context after each match (default 0)
+    pat = re.compile(os.environ.get("CONFIG_KEY", "").strip() or "$^", re.I)
+    after = int(os.environ.get("CONFIG_VALUE", "").strip() or 0)
+    text = (req("GET", f"/servers/{sid}/logs/").get("data") or {}).get("content") or ""
+    lines = text.splitlines()
+    shown = set()
+    for i, l in enumerate(lines):
+        if pat.search(l):
+            for j in range(i, min(i + after + 1, len(lines))):
+                if j not in shown:
+                    shown.add(j)
+                    print(UUID.sub("<uuid>", IP.sub("<ip>", lines[j]))[:500])
+    print(f"--- {len(shown)} of {len(lines)} lines ---")
+
 if ACTION == "setconfig":
     if s["status"] not in (0, 7):
         print("warning: server is not offline; the change applies after the next restart")
