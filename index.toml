@@ -1019,6 +1019,11 @@ hash = "de6b15dcd5687f6a7b8bf483188dcfbc7c72217179a9bfecd17fabfc0628774a"
 metafile = true
 
 [[files]]
+file = "world/datapacks/cultivation-climate-fix.pw.toml"
+hash = "ab1e3c2cd5653aa5159d86b0452a12c7e156b85b2f21e5b7d1d0cf9864e307fd"
+metafile = true
+
+[[files]]
 file = "world/datapacks/engine-fuels.pw.toml"
 hash = "3c54e171acb59558f83a97fb7cb1bd81f51c2817afb215f3365a37bcad04d4c3"
 metafile = true

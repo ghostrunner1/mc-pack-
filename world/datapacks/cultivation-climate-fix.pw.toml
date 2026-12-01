@@ -1,0 +1,8 @@
+name = "cultivation-climate-fix"
+filename = "cultivation-climate-fix.zip"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/world/datapacks/cultivation-climate-fix.zip"
+hash-format = "sha1"
+hash = "8370548788adb7c062d42cd6d6463076a0faeeda"
