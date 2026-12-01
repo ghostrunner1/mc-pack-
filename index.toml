@@ -131,11 +131,6 @@ hash = "42171c5364e47bdeee34238f388ba970f6ef7f9cfce6d53ab666ac8917bced49"
 metafile = true
 
 [[files]]
-file = "mods/SanityRenewed-21.1.4-mc1.21.1-neoforge.pw.toml"
-hash = "d5fd019d559996ca71e1660ae12c2566cf2cc6eb998de8c8fb99c0f1adaf348d"
-metafile = true
-
-[[files]]
 file = "mods/Searchables-neoforge-1.21.1-1.0.2.pw.toml"
 hash = "26cef49e2ffc5a163af96bb89e8dd5fc515cb38962de5563aa9d2cb9c53223c1"
 metafile = true

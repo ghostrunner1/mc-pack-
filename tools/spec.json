@@ -1101,12 +1101,6 @@
    "side": "both"
   },
   {
-   "path": "mods/SanityRenewed-21.1.4-mc1.21.1-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/Fq25IOS1/versions/y1Nnlkmt/SanityRenewed-21.1.4-mc1.21.1-neoforge.jar",
-   "hash": "cf6bd8be442d563cc367cbee4502b194b592a015",
-   "side": "both"
-  },
-  {
    "path": "mods/more_darkness-neoforge-1.21.1-2.0.1+1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/ghnOnAJe/versions/6jywYHaX/more_darkness-neoforge-1.21.1-2.0.1%2B1.21.1.jar",
    "hash": "7f783520b5f51e92d2be7378079a0455567c165d",
