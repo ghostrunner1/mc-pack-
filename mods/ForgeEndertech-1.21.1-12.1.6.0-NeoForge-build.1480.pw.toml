@@ -1,0 +1,8 @@
+name = "ForgeEndertech-1.21.1-12.1.6.0-NeoForge-build.1480"
+filename = "ForgeEndertech-1.21.1-12.1.6.0-NeoForge-build.1480.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EgS8gGp8/versions/nw6dQRG6/ForgeEndertech-1.21.1-12.1.6.0-NeoForge-build.1480.jar"
+hash-format = "sha1"
+hash = "dc04f726c750c276541768578242c3d8ecc358bb"

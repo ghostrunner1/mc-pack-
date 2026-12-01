@@ -1,0 +1,8 @@
+name = "infnexus-2.0.3"
+filename = "infnexus-2.0.3.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8332/648/infnexus-2.0.3.jar"
+hash-format = "sha1"
+hash = "430faab1fac72f6a4846f4e2590933a0a2d95ff1"

@@ -1,0 +1,8 @@
+name = "Who-touched-my-train-1.4.0-Create6.0-beta"
+filename = "Who-touched-my-train-1.4.0-Create6.0-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HGhzofkm/versions/ZI94Ro0T/Who%20touched%20my%20train-1.4.0-Create6.0-beta.jar"
+hash-format = "sha1"
+hash = "cb8d7211b46aa08f8363d200d7e2931f295f8b86"

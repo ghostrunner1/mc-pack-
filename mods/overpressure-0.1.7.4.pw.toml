@@ -1,0 +1,8 @@
+name = "overpressure-0.1.7.4"
+filename = "overpressure-0.1.7.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FZ4dlc9b/versions/s0DcXhza/overpressure-0.1.7.4.jar"
+hash-format = "sha1"
+hash = "ceeceff3a93de84b25b0729fd5ab802fd3434d51"

@@ -1,0 +1,8 @@
+name = "SanityRenewed-21.1.4-mc1.21.1-neoforge"
+filename = "SanityRenewed-21.1.4-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Fq25IOS1/versions/y1Nnlkmt/SanityRenewed-21.1.4-mc1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "cf6bd8be442d563cc367cbee4502b194b592a015"

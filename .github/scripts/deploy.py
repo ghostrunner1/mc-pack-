@@ -11,6 +11,9 @@ MANIFEST = ".mc-pack-managed.json"
 OWNED_DIRS = ["mods"]
 # files the pack uploads elsewhere are tracked in MANIFEST and only those are removed later
 UPLOAD_ROOTS = ["mods", "world/datapacks"]
+# server config files the pack seeds once: uploaded only when the server does not have them yet,
+# so later in-place changes (setconfig) are never overwritten
+SEED_CONFIGS = ["config/infnexus-common.toml"]
 
 STATUS = {0: "offline", 1: "online", 2: "starting", 3: "stopping", 4: "restarting",
           5: "saving", 6: "loading", 7: "crashed", 8: "pending", 10: "preparing"}
@@ -214,6 +217,17 @@ def main():
         print("upload", rel)
         upload(sid, rel, full)
         uploaded += 1
+
+    for rel in SEED_CONFIGS:
+        full = os.path.join(LOCAL, rel)
+        if not os.path.isfile(full):
+            continue
+        parent, name = rel.rsplit("/", 1)
+        if any(k["name"] == name for k in (list_dir(sid, parent) or [])):
+            print("seed config exists, kept:", rel)
+            continue
+        print("seed config", rel)
+        upload(sid, rel, full)
 
     req("PUT", f"/servers/{sid}/files/data/{q(MANIFEST)}", json.dumps(sums, indent=1).encode(), "application/octet-stream")
     print(f"uploaded {uploaded} files, deleted {len(to_delete)}, unchanged {len(target) - uploaded}")

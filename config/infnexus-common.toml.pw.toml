@@ -1,0 +1,8 @@
+name = "infnexus-common.toml"
+filename = "infnexus-common.toml"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/config/infnexus-common.toml"
+hash-format = "sha1"
+hash = "1248761902e2db51f04423a594bdf93b6f0b714d"

@@ -1,0 +1,8 @@
+name = "AdPother-1.21.1-9.1.16.0-NeoForge-build.1480"
+filename = "AdPother-1.21.1-9.1.16.0-NeoForge-build.1480.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SN8xUUfR/versions/IINqICSZ/AdPother-1.21.1-9.1.16.0-NeoForge-build.1480.jar"
+hash-format = "sha1"
+hash = "7967b32e745a7f7b53d7c998982e420feb1e1a37"

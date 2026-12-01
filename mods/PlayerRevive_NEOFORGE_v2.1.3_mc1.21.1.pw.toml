@@ -1,0 +1,8 @@
+name = "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1"
+filename = "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ABIMzABM/versions/WkALsK2l/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar"
+hash-format = "sha1"
+hash = "6e7b29151996c3302751636fc4a42e4661c57b21"
