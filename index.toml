@@ -557,11 +557,6 @@ hash = "25dd6f99e3e851db6b072a7539a02fece3501a59cc20c330920d91e12a3bd89d"
 metafile = true
 
 [[files]]
-file = "mods/first-aid-enhanced-neoforge-1.21.1-2.0.0.pw.toml"
-hash = "fc1c02dd1a4b19c554078841206284662f1bf8d5d0ce7ca19b53c233505400ff"
-metafile = true
-
-[[files]]
 file = "mods/flerovium-neoforge-1.21.1-1.1.2-all.pw.toml"
 hash = "d95fc2cfe19d5d9617c18a42aeedcc978b4b53393947cb039430bd2af23e9328"
 metafile = true
@@ -990,7 +985,7 @@ metafile = true
 
 [[files]]
 file = "world/datapacks/air-density.pw.toml"
-hash = "c4534f21f1d6981b0a8e29908e2a27716db0a5eefabc19847f23f70f06cf5c3e"
+hash = "046c0e8bf9f49974739c239bdc8eae5d3361314e424e5e5d225b382f8e036013"
 metafile = true
 
 [[files]]

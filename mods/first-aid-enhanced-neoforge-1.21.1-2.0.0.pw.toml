@@ -1,8 +1,0 @@
-name = "first-aid-enhanced-neoforge-1.21.1-2.0.0"
-filename = "first-aid-enhanced-neoforge-1.21.1-2.0.0.jar"
-side = "both"
-
-[download]
-url = "https://mediafilez.forgecdn.net/files/9139/302/first-aid-enhanced-neoforge-1.21.1-2.0.0.jar"
-hash-format = "sha1"
-hash = "d29aa58529c41c783b262d181dfc321a237eede3"

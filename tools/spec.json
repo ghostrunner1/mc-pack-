@@ -1221,12 +1221,6 @@
    "side": "both"
   },
   {
-   "path": "mods/first-aid-enhanced-neoforge-1.21.1-2.0.0.jar",
-   "url": "https://mediafilez.forgecdn.net/files/9139/302/first-aid-enhanced-neoforge-1.21.1-2.0.0.jar",
-   "hash": "d29aa58529c41c783b262d181dfc321a237eede3",
-   "side": "both"
-  },
-  {
    "path": "config/infnexus-common.toml",
    "local": "repo:_files/config/infnexus-common.toml",
    "side": "server"
