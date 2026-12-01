@@ -101,8 +101,8 @@ hash = "f9179865562085ed9de92639cccae8c25f08a78a83c2feb2da68446881fb7606"
 metafile = true
 
 [[files]]
-file = "mods/Jade-1.21.1-NeoForge-15.10.6.pw.toml"
-hash = "1265aa91a555dcd5cc012c1a78f970d64049bd23cbc1c9ac57a4e11777cecea1"
+file = "mods/Jade-1.21.1-NeoForge-15.10.5.pw.toml"
+hash = "75f31547cfed17df54a5d7a5f8a644f9bd4af89eaa4912572cdcee1c66c691e9"
 metafile = true
 
 [[files]]
