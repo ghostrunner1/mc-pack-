@@ -1,0 +1,8 @@
+name = "pollutionbridge-1.0.0"
+filename = "pollutionbridge-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/mods/pollutionbridge-1.0.0.jar"
+hash-format = "sha1"
+hash = "42ab74e87eea9cac894c7b2cc4e3b391ceb3da23"

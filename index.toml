@@ -711,6 +711,11 @@ hash = "adaa8cb978bdffda62c8a5c2026e139605ca887d7864370de0dfbbfcf8c5acea"
 metafile = true
 
 [[files]]
+file = "mods/pollutionbridge-1.0.0.pw.toml"
+hash = "d5b77c835ecb4e25d15df83ef4ebbeace5ebf2911c19a440b17ac218fab7a393"
+metafile = true
+
+[[files]]
 file = "mods/polymorph-neoforge-1.1.0+1.21.1.pw.toml"
 hash = "44f887cc4624489b374de5f7f4fb18c9200c9b9500e0774fe75cabae17bbac43"
 metafile = true

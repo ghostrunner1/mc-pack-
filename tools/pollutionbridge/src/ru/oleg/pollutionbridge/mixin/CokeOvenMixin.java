@@ -1,0 +1,19 @@
+package ru.oleg.pollutionbridge.mixin;
+
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Pseudo;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Redirect;
+import ru.oleg.pollutionbridge.PollutionBridge;
+
+@Pseudo
+@Mixin(targets = "com.drmangotea.tfmg.content.machinery.metallurgy.coke_oven.CokeOvenBlockEntity", remap = false)
+public abstract class CokeOvenMixin {
+    @Redirect(method = "manageRecipe()V", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/item/ItemStack;shrink(I)V"), require = 0)
+    private void pollutionbridge$shrink(ItemStack stack, int count) {
+        PollutionBridge.item("tfmg coke oven", stack, count, (BlockEntity) (Object) this);
+        stack.shrink(count);
+    }
+}

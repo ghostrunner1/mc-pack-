@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="pollutionbridge"
+version="1.0.0"
+displayName="Pollution Bridge"
+description='''Feeds fuel burned by TFMG coke oven / blast furnace, Create blaze burner and Crafts & Additions liquid blaze burner into Pollution of the Realms. Server only.'''
+displayTest="IGNORE_ALL_VERSION"
+
+[[mixins]]
+config="pollutionbridge.mixins.json"
+
+[[dependencies.pollutionbridge]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pollutionbridge]]
+modId="adpother"
+type="required"
+versionRange="[9.1,)"
+ordering="AFTER"
+side="BOTH"

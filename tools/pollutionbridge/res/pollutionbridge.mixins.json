@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.oleg.pollutionbridge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["CokeOvenMixin", "BlastFurnaceMixin", "BlazeBurnerMixin", "LiquidBlazeBurnerMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

@@ -1236,6 +1236,11 @@
    "path": "config/infnexus-common.toml",
    "local": "repo:_files/config/infnexus-common.toml",
    "side": "server"
+  },
+  {
+   "path": "mods/pollutionbridge-1.0.0.jar",
+   "local": "repo:_files/mods/pollutionbridge-1.0.0.jar",
+   "side": "server"
   }
  ],
  "raw": {
