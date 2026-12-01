@@ -71,27 +71,48 @@ def set_config(sid):
         sys.exit(f"refusing path {path!r}: only *.toml under world/serverconfig/ or config/, or config/*.properties, or server.properties")
     if len(keys) != len(values):
         sys.exit("CONFIG_KEY and CONFIG_VALUE must have the same number of |-separated items")
+    # A key may be prefixed with a TOML section, "[stamina]enabled": then it is looked up only
+    # between that section header and the next header (for keys like "enabled" repeated per section).
+    def split_key(key):
+        m = re.fullmatch(r"\[([A-Za-z0-9_.\-]+)\](.+)", key)
+        return (m.group(1), m.group(2)) if m else (None, key)
+
+    def section_span(text, section):
+        if section is None:
+            return 0, len(text)
+        h = re.search(rf'^\s*\[{re.escape(section)}\]\s*$', text, re.M)
+        if not h:
+            sys.exit(f"section [{section}] not found in {path} - nothing written")
+        nxt = re.compile(r'^\s*\[[^\]]+\]\s*$', re.M).search(text, h.end())
+        return h.end(), (nxt.start() if nxt else len(text))
+
     for key, value in zip(keys, values):
-        if not re.fullmatch(r"[A-Za-z0-9_.\- ?',:()]+", key) or not re.fullmatch(r"[A-Za-z0-9_.\-\"]+", value):
+        _, bare = split_key(key)
+        if not re.fullmatch(r"[A-Za-z0-9_.\- ?',:()]+", bare) or not re.fullmatch(r"[A-Za-z0-9_.\-\"]+", value):
             sys.exit(f"bad key/value: {key!r} = {value!r}")
     text = (req("GET", f"/servers/{sid}/files/data/{q(path)}", raw=True) or b"").decode()
     if not text and not props:
         sys.exit(f"{path} not found")
     for key, value in zip(keys, values):
-        pat = re.compile(rf'^(\s*"?{re.escape(key)}"?\s*=\s*)([^\s#]+)(.*)$', re.M)
-        hits = pat.findall(text)
-        if props and not hits:
+        section, bare = split_key(key)
+        a, b = section_span(text, section)
+        pat = re.compile(rf'^(\s*"?{re.escape(bare)}"?\s*=\s*)([^\s#]+)(.*)$', re.M)
+        block = text[a:b]
+        hits = pat.findall(block)
+        if props and not hits and section is None:
             print(f"{path}: {key} not set -> adding {key}={value}")
             text = text + ("" if not text or text.endswith("\n") else "\n") + f"{key}={value}\n"
             continue
         if len(hits) != 1:
             sys.exit(f"key {key!r} found {len(hits)} times in {path} - nothing written")
         print(f"{path}: {key} = {hits[0][1]} -> {value}")
-        text = pat.sub(lambda m: m.group(1) + value + m.group(3), text)
+        text = text[:a] + pat.sub(lambda m: m.group(1) + value + m.group(3), block) + text[b:]
     req("PUT", f"/servers/{sid}/files/data/{q(path)}", text.encode(), "application/octet-stream")
     check = (req("GET", f"/servers/{sid}/files/data/{q(path)}", raw=True) or b"").decode()
     for key in keys:
-        print("verify:", [l.strip() for l in check.splitlines() if re.match(rf'\s*"?{re.escape(key)}"?\s*=', l)])
+        section, bare = split_key(key)
+        a, b = section_span(check, section)
+        print("verify:", key, [l.strip() for l in check[a:b].splitlines() if re.match(rf'\s*"?{re.escape(bare)}"?\s*=', l)])
 
 
 sid = find_server()
