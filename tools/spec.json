@@ -1240,11 +1240,6 @@
    "path": "world/datapacks/cultivation-climate-fix.zip",
    "local": "repo:_files/world/datapacks/cultivation-climate-fix.zip",
    "side": "server"
-  },
-  {
-   "path": "world/datapacks/no-griefer.zip",
-   "local": "repo:_files/world/datapacks/no-griefer.zip",
-   "side": "server"
   }
  ],
  "raw": {

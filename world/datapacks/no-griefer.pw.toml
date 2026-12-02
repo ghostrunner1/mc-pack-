@@ -1,8 +1,0 @@
-name = "no-griefer"
-filename = "no-griefer.zip"
-side = "server"
-
-[download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/world/datapacks/no-griefer.zip"
-hash-format = "sha1"
-hash = "dc8312407743287a97ad7995f9558a82193085b5"
