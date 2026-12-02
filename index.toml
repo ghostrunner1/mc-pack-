@@ -990,7 +990,7 @@ metafile = true
 
 [[files]]
 file = "world/datapacks/amulet-recipes.pw.toml"
-hash = "00d28b4a3bb810f7bcbb68164e192260fa39ab989150a6f8f597e5445fe05cfa"
+hash = "8b1cdbaaeedde456df08efb17b96856c6af04294495f7c92856044dbeed840b9"
 metafile = true
 
 [[files]]
