@@ -1029,6 +1029,11 @@ hash = "4af08402115460f8830b346307a7bad97a31113cfc5af8e96573d64e60e196eb"
 metafile = true
 
 [[files]]
+file = "world/datapacks/no-griefer.pw.toml"
+hash = "0e25c0f8d06aa6e7c8cc2d4eb08d93a3ea86315d35a35187ae86d4c97549acde"
+metafile = true
+
+[[files]]
 file = "world/datapacks/nuclear-easy.pw.toml"
 hash = "238b9680eb2de10af928aa017e79ae736ad498841845b096b81f8ac88db38132"
 metafile = true
