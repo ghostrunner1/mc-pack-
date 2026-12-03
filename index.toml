@@ -16,11 +16,6 @@ hash = "a06e1633d4be72736c27f558b5089aea65da6e77f8cdc2bd92b278f49dc6b2ef"
 metafile = true
 
 [[files]]
-file = "mods/AeroEngine-1.3.0.pw.toml"
-hash = "49efc82537581688ed5e41ffb980bb390eeb66f1391f063636c90c43711a359b"
-metafile = true
-
-[[files]]
 file = "mods/AmuletsOfNorine-neoforge-1.21.1-1.5.9.pw.toml"
 hash = "69b4b5e76091e85a1f6703891f1a9872f681172b238e749c07afb8adf7c79f7c"
 metafile = true
@@ -986,11 +981,6 @@ hash = "5fb9c3c7e99cfe8d2603a1469434f5a3542124a02d72303ddcc8484c997c0b9e"
 [[files]]
 file = "world/datapacks/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.pw.toml"
 hash = "816fd0005f4c3715c3a0a1b6d5926fd374554ca51ca78de713ad5759971f967f"
-metafile = true
-
-[[files]]
-file = "world/datapacks/aeroengine-tfmg-kerosene.pw.toml"
-hash = "006201e3ad90c9d22bcff99a941ba54bf78e504cb062ae9916eeacf3e3cb7b3a"
 metafile = true
 
 [[files]]

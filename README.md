@@ -1,3 +1,3 @@
 # mc-pack
 
-Private modpack files (packwiz). Version 1.2.10.
+Private modpack files (packwiz). Version 1.2.11.
