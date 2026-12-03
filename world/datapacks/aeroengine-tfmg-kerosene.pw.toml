@@ -1,0 +1,8 @@
+name = "aeroengine-tfmg-kerosene"
+filename = "aeroengine-tfmg-kerosene.zip"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/world/datapacks/aeroengine-tfmg-kerosene.zip"
+hash-format = "sha1"
+hash = "36c267f3002a2086097bcad06c7b21368f7da260"

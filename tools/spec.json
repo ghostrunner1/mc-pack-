@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "1.2.9",
+ "version": "1.2.10",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1240,10 +1240,21 @@
    "path": "world/datapacks/cultivation-climate-fix.zip",
    "local": "repo:_files/world/datapacks/cultivation-climate-fix.zip",
    "side": "server"
+  },
+  {
+   "path": "mods/AeroEngine-1.3.0.jar",
+   "url": "https://cdn.modrinth.com/data/CRh10iJF/versions/eqi1VZul/AeroEngine-1.3.0.jar",
+   "hash": "071a030a04ee45ccd611f719e7095341ddaf30af",
+   "side": "both"
+  },
+  {
+   "path": "world/datapacks/aeroengine-tfmg-kerosene.zip",
+   "local": "repo:_files/world/datapacks/aeroengine-tfmg-kerosene.zip",
+   "side": "server"
   }
  ],
  "raw": {
-  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.9.\n"
+  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.10.\n"
  },
  "keep": [
   ".github",
