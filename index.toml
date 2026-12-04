@@ -716,6 +716,11 @@ hash = "adaa8cb978bdffda62c8a5c2026e139605ca887d7864370de0dfbbfcf8c5acea"
 metafile = true
 
 [[files]]
+file = "mods/player-animation-lib-forge-2.0.4+1.21.1.pw.toml"
+hash = "ac6faccf5bc52408517fb501080325b13e8b6f9b727246162d6a740406440748"
+metafile = true
+
+[[files]]
 file = "mods/pollutionbridge-1.0.0.pw.toml"
 hash = "d5b77c835ecb4e25d15df83ef4ebbeace5ebf2911c19a440b17ac218fab7a393"
 metafile = true

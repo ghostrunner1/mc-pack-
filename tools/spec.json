@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "1.2.14",
+ "version": "1.2.15",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1268,10 +1268,16 @@
    "path": "world/datapacks/wor-tweaks.zip",
    "local": "repo:_files/world/datapacks/wor-tweaks.zip",
    "side": "server"
+  },
+  {
+   "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+   "hash": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
+   "side": "both"
   }
  ],
  "raw": {
-  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.14.\n"
+  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.15.\n"
  },
  "keep": [
   ".github",
