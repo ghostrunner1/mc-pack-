@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/uniquetechniqueszx.toml"
+hash = "52bd73aa232ea72dc3fdb65383ad52d01d32573e48c9d7355d3ec33045f03ddd"
+
+[[files]]
 file = "mods/AmbientSounds_FORGE_v6.3.11_mc1.20.1.pw.toml"
 hash = "613aebdbf8754f29a43cc54a81786bb2e2b306e262a530b6c36091c4665dde2f"
 metafile = true

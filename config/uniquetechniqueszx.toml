@@ -1,0 +1,6 @@
+#Techniques names are CASE and SPACE SENSITVE so make sure to write it as it is. You can add addons techniques here so that players can spawn with them just be sure to seperate each techniques with a ,
+Techniques = "LimitLess,Shrine,PrivatePureLoveTrain,WoggieBoggie,Vessel,Puppet Manipulation,Cursed Partners,Heavenly Restriction,Star Rage,Disaster Flames,Blood Manipulation,ProjectionSorcery,Mythical Amber Beast,CursedSpiritManipulation,Perfection"
+#Any technique here will not be randomly given to players instead you must give it manually through the SetTechnique command ---- Note follow the same format as above
+"Exclusive Techniques" = ""
+#How many players can have the same technique
+"Max Player Per Technique" = 1.0
