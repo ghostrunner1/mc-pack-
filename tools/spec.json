@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "1.2.11",
+ "version": "1.2.12",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1240,10 +1240,16 @@
    "path": "world/datapacks/cultivation-climate-fix.zip",
    "local": "repo:_files/world/datapacks/cultivation-climate-fix.zip",
    "side": "server"
+  },
+  {
+   "path": "mods/godwand-neoforge-1.8.3.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10010/15/godwand-neoforge-1.8.3.jar",
+   "hash": "7ef9fb0058ac3c7a83d2c4a93ade527e3aa3a516",
+   "side": "both"
   }
  ],
  "raw": {
-  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.11.\n"
+  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.12.\n"
  },
  "keep": [
   ".github",
