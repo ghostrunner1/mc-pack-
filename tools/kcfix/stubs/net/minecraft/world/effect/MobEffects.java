@@ -1,0 +1,1 @@
+package net.minecraft.world.effect; public final class MobEffects { public static final net.minecraft.core.Holder<MobEffect> MOVEMENT_SPEED = null; public static final net.minecraft.core.Holder<MobEffect> MOVEMENT_SLOWDOWN = null; }

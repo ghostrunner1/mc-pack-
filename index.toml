@@ -637,6 +637,11 @@ hash = "80bd3eeffe16a9d6dbd225700ff46b98f8c57dd82b32f54786b4cebc364ab567"
 metafile = true
 
 [[files]]
+file = "mods/kcfix-1.0.0.pw.toml"
+hash = "a955f29ddb46a102d478a3cd9eabc73a4b7db6d2448ac9efc5e0b900dd59fdc4"
+metafile = true
+
+[[files]]
 file = "mods/kotlinforforge-5.12.0-all.pw.toml"
 hash = "b23019a32fec2095acda38f4dade23defdf8a91a833e167a77c3ac01605a8d09"
 metafile = true

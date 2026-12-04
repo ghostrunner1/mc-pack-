@@ -1216,6 +1216,11 @@
    "side": "server"
   },
   {
+   "path": "mods/kcfix-1.0.0.jar",
+   "local": "repo:_files/mods/kcfix-1.0.0.jar",
+   "side": "server"
+  },
+  {
    "path": "mods/create_cultivation-0.1.6.jar",
    "url": "https://cdn.modrinth.com/data/U49XmbvZ/versions/KU7u7TtF/create_cultivation-0.1.6.jar",
    "hash": "3184d689a572af8146bbcb364aa86246999a6b87",

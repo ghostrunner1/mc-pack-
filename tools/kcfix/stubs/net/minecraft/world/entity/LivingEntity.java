@@ -1,0 +1,1 @@
+package net.minecraft.world.entity; public abstract class LivingEntity extends Entity { public net.minecraft.world.effect.MobEffectInstance getEffect(net.minecraft.core.Holder<net.minecraft.world.effect.MobEffect> e) { return null; } public boolean removeEffect(net.minecraft.core.Holder<net.minecraft.world.effect.MobEffect> e) { return false; } }

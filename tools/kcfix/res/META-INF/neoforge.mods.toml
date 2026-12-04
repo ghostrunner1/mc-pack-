@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="kcfix"
+version="1.0.0"
+displayName="Kaisen Craft Fix"
+description='''Server-side fix for Kaisen Craft Projection Sorcery: no freeze after 24 Frames if at least 4 of 6 frames were passed.'''
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.kcfix]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
