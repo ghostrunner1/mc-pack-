@@ -1,8 +1,0 @@
-name = "jojowor-1.0.17-neoforge-1.21.1"
-filename = "jojowor-1.0.17-neoforge-1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/ELZFvoGH/versions/WUmn2dx5/jojowor-1.0.17-neoforge-1.21.1.jar"
-hash-format = "sha1"
-hash = "9e8057159c0da2955f8a29a4f3ee27c9e3819963"

@@ -632,11 +632,6 @@ hash = "e1d218c5bf0e5bbe4617204329021e074adad221bc69a109a4c67d516f68da31"
 metafile = true
 
 [[files]]
-file = "mods/jojowor-1.0.17-neoforge-1.21.1.pw.toml"
-hash = "b33c70daefe22d38cded78aaf962f5bcbfbc64974206cc49f6eb8987aebd87b0"
-metafile = true
-
-[[files]]
 file = "mods/kaisencraft-3.5.2-neoforge-1.21.1.pw.toml"
 hash = "80bd3eeffe16a9d6dbd225700ff46b98f8c57dd82b32f54786b4cebc364ab567"
 metafile = true
@@ -723,11 +718,6 @@ metafile = true
 [[files]]
 file = "mods/overpressure-0.1.7.4.pw.toml"
 hash = "adaa8cb978bdffda62c8a5c2026e139605ca887d7864370de0dfbbfcf8c5acea"
-metafile = true
-
-[[files]]
-file = "mods/player-animation-lib-forge-2.0.4+1.21.1.pw.toml"
-hash = "ac6faccf5bc52408517fb501080325b13e8b6f9b727246162d6a740406440748"
 metafile = true
 
 [[files]]
@@ -960,11 +950,6 @@ hash = "cef66e07f69a81f2fa1a1ed80ef551820b5f5476e301f59ccd47b34c90606aec"
 metafile = true
 
 [[files]]
-file = "mods/worfix-1.0.0.pw.toml"
-hash = "8e038c1fd54a45715afd3ddeb882089ba1f00db82a65ff88b6a6cca1187c85d0"
-metafile = true
-
-[[files]]
 file = "mods/xaerominimap-neoforge-1.21.1-26.6.0.pw.toml"
 hash = "dec07e0606dcb40e2325e8c266d8c281729278a52a56c297caf73fc1ff297e72"
 metafile = true
@@ -1076,9 +1061,4 @@ metafile = true
 [[files]]
 file = "world/datapacks/space-fluids.pw.toml"
 hash = "0880f0e1e116d484b0e0338ac342718ff98d40df9257ab215b20e5421c64b681"
-metafile = true
-
-[[files]]
-file = "world/datapacks/wor-tweaks.pw.toml"
-hash = "069a30aac92dcedfcb847ba773766e3339924eb891330f1796a72448669aaddc"
 metafile = true

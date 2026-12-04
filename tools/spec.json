@@ -1239,28 +1239,6 @@
    "side": "both"
   },
   {
-   "path": "mods/jojowor-1.0.17-neoforge-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/ELZFvoGH/versions/WUmn2dx5/jojowor-1.0.17-neoforge-1.21.1.jar",
-   "hash": "9e8057159c0da2955f8a29a4f3ee27c9e3819963",
-   "side": "both"
-  },
-  {
-   "path": "mods/worfix-1.0.0.jar",
-   "local": "repo:_files/mods/worfix-1.0.0.jar",
-   "side": "server"
-  },
-  {
-   "path": "world/datapacks/wor-tweaks.zip",
-   "local": "repo:_files/world/datapacks/wor-tweaks.zip",
-   "side": "server"
-  },
-  {
-   "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
-   "hash": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
-   "side": "both"
-  },
-  {
    "path": "mods/kaisencraft-3.5.2-neoforge-1.21.1.jar",
    "url": "https://mediafilez.forgecdn.net/files/8827/534/kaisencraft-3.5.2-neoforge-1.21.1.jar",
    "hash": "75b4f7a021e3c0c5e37635f6536e7554683ee662",

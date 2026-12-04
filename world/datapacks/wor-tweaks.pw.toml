@@ -1,8 +1,0 @@
-name = "wor-tweaks"
-filename = "wor-tweaks.zip"
-side = "server"
-
-[download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/world/datapacks/wor-tweaks.zip"
-hash-format = "sha1"
-hash = "4c371b09cb3da784f902bf7a19a834c138ccaf56"
