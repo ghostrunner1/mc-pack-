@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "1.2.13",
+ "version": "1.2.14",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1252,10 +1252,26 @@
    "url": "https://mediafilez.forgecdn.net/files/7320/211/Cyber%20Armorer-1.1.5_for114.zip",
    "hash": "2a7f0f3868faae2fbca1a483f9d1ed3c56381283",
    "side": "both"
+  },
+  {
+   "path": "mods/jojowor-1.0.17-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/ELZFvoGH/versions/WUmn2dx5/jojowor-1.0.17-neoforge-1.21.1.jar",
+   "hash": "9e8057159c0da2955f8a29a4f3ee27c9e3819963",
+   "side": "both"
+  },
+  {
+   "path": "mods/worfix-1.0.0.jar",
+   "local": "repo:_files/mods/worfix-1.0.0.jar",
+   "side": "server"
+  },
+  {
+   "path": "world/datapacks/wor-tweaks.zip",
+   "local": "repo:_files/world/datapacks/wor-tweaks.zip",
+   "side": "server"
   }
  ],
  "raw": {
-  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.13.\n"
+  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.14.\n"
  },
  "keep": [
   ".github",

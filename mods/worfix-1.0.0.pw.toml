@@ -1,0 +1,8 @@
+name = "worfix-1.0.0"
+filename = "worfix-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/mods/worfix-1.0.0.jar"
+hash-format = "sha1"
+hash = "a6d5bd08004b0efe57f452a19ba129535387fa24"

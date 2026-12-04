@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="worfix"
+version="1.0.0"
+displayName="WoR Fix"
+description='''Server only. Stops JoJo: Winds of Requiem bosses (ender dragon, wither, warden, DIO, Jotaro) from dropping a Stand Arrow on death.'''
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.worfix]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
