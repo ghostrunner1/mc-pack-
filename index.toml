@@ -492,6 +492,11 @@ hash = "6536ea29402edd089c88723aa13755f9aa609c5d8d505f878a2d803a401a6c69"
 metafile = true
 
 [[files]]
+file = "mods/mezz_config-1.20.1-forge-0.7.1.pw.toml"
+hash = "b59cc0fd35cfbac55d199816a466a51080ce6fa4ea528d094744f0a4b7efea6c"
+metafile = true
+
+[[files]]
 file = "mods/modernfix-forge-5.28.9+mc1.20.1.pw.toml"
 hash = "6764200feae0e0f95d7c0603f87123623bbc5daf95894047e2bd132dbdd5f02b"
 metafile = true

@@ -1,6 +1,6 @@
 {
  "name": "JJK Create",
- "version": "0.1.1",
+ "version": "0.1.2",
  "versions": {
   "minecraft": "1.20.1",
   "forge": "47.4.23"
@@ -987,6 +987,13 @@
    "path": "mods/unique_techniqueszx-1.0.4-forge-1.20.1.jar",
    "local": "repo:mods/unique_techniqueszx-1.0.4-forge-1.20.1.jar",
    "side": "both"
+  },
+  {
+   "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar",
+   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar",
+   "hash": "10e5446b633bd264e5e61de8e115f6dac4d8062d",
+   "side": "both",
+   "name": "MezzConfig"
   }
  ]
 }
