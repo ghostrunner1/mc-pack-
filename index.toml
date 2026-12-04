@@ -642,6 +642,11 @@ hash = "b23019a32fec2095acda38f4dade23defdf8a91a833e167a77c3ac01605a8d09"
 metafile = true
 
 [[files]]
+file = "mods/ldlib2-neoforge-1.21.1-2.2.48-all.pw.toml"
+hash = "f0f768b038c2d031c8cab824512ca605500a257945fef4dd8e9371a3e0be549b"
+metafile = true
+
+[[files]]
 file = "mods/lithium-neoforge-0.15.4+mc1.21.1.pw.toml"
 hash = "115a06cd96017ec4c96fa9d2de56fc33683fd69fd7f96de5d2af6f7a9de3be86"
 metafile = true
@@ -718,6 +723,11 @@ metafile = true
 [[files]]
 file = "mods/overpressure-0.1.7.4.pw.toml"
 hash = "adaa8cb978bdffda62c8a5c2026e139605ca887d7864370de0dfbbfcf8c5acea"
+metafile = true
+
+[[files]]
+file = "mods/photon-neoforge-1.21.1-2.2.11.a-all.pw.toml"
+hash = "5292f53d78c85a7046919d7a33d3367c7238c25559b68292542b44f13ba630fc"
 metafile = true
 
 [[files]]

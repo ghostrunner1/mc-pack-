@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "1.3.0",
+ "version": "1.3.1",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1245,6 +1245,18 @@
    "side": "both"
   },
   {
+   "path": "mods/ldlib2-neoforge-1.21.1-2.2.48-all.jar",
+   "url": "https://cdn.modrinth.com/data/B1CBVXHX/versions/3BaeQvDB/ldlib2-neoforge-1.21.1-2.2.48-all.jar",
+   "hash": "1996ca1f77bd9cf379972316e421067217c6ffa4",
+   "side": "both"
+  },
+  {
+   "path": "mods/photon-neoforge-1.21.1-2.2.11.a-all.jar",
+   "url": "https://cdn.modrinth.com/data/gzevkJbM/versions/AuO2sGZM/photon-neoforge-1.21.1-2.2.11.a-all.jar",
+   "hash": "844d444bcdb0fb1529a3624efce8275e1227f80c",
+   "side": "both"
+  },
+  {
    "path": "mods/mahoutsukai-1.21.1-v1.36.31.jar",
    "url": "https://cdn.modrinth.com/data/7jOxn6qJ/versions/GrYWbBFj/mahoutsukai-1.21.1-v1.36.31.jar",
    "hash": "f08478d0a4ca206b9ca7c298910567515440bcb7",
@@ -1252,7 +1264,7 @@
   }
  ],
  "raw": {
-  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.3.0.\n"
+  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.3.1.\n"
  },
  "keep": [
   ".github",
