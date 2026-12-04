@@ -984,6 +984,11 @@ file = "tacz/[eof]helldivers_gun_pack.zip"
 hash = "5fb9c3c7e99cfe8d2603a1469434f5a3542124a02d72303ddcc8484c997c0b9e"
 
 [[files]]
+file = "tacz/cyber_armorer-1.1.5.pw.toml"
+hash = "8720b13c0319e8bd598802cf4149430a8e8da59ca3e29390548fd637ea1387cc"
+metafile = true
+
+[[files]]
 file = "world/datapacks/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.pw.toml"
 hash = "816fd0005f4c3715c3a0a1b6d5926fd374554ca51ca78de713ad5759971f967f"
 metafile = true

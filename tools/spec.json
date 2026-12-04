@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "1.2.12",
+ "version": "1.2.13",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1246,10 +1246,16 @@
    "url": "https://mediafilez.forgecdn.net/files/10010/15/godwand-neoforge-1.8.3.jar",
    "hash": "7ef9fb0058ac3c7a83d2c4a93ade527e3aa3a516",
    "side": "both"
+  },
+  {
+   "path": "tacz/cyber_armorer-1.1.5.zip",
+   "url": "https://mediafilez.forgecdn.net/files/7320/211/Cyber%20Armorer-1.1.5_for114.zip",
+   "hash": "2a7f0f3868faae2fbca1a483f9d1ed3c56381283",
+   "side": "both"
   }
  ],
  "raw": {
-  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.12.\n"
+  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.13.\n"
  },
  "keep": [
   ".github",
