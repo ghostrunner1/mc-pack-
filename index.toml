@@ -452,8 +452,8 @@ hash = "41fc83951350cf80e64e1e33089feba255f13f158bc0c27466169341b0dcaf41"
 metafile = true
 
 [[files]]
-file = "mods/jei-1.20.1-forge-15.56.0.205.pw.toml"
-hash = "b5e08d5b711373e2d3e118025a1152021652583f588375dfe8cf5a2d79e7a7f3"
+file = "mods/jei-1.20.1-forge-15.75.0.244.pw.toml"
+hash = "02a852661023471f70cc6054d2178d9f58811bce5178dd36a394f12d36a512dc"
 metafile = true
 
 [[files]]

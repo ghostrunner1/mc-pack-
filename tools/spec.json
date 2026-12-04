@@ -1,6 +1,6 @@
 {
  "name": "JJK Create",
- "version": "0.1.0",
+ "version": "0.1.1",
  "versions": {
   "minecraft": "1.20.1",
   "forge": "47.4.23"
@@ -448,9 +448,9 @@
    "name": "Camera Overhaul"
   },
   {
-   "path": "mods/jei-1.20.1-forge-15.56.0.205.jar",
-   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/9jqubC9n/jei-1.20.1-forge-15.56.0.205.jar",
-   "hash": "7f64b7f8fde7f001ef054dabe3618a8780ba2650",
+   "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar",
+   "hash": "b937806f542099faf1b8df9b88ab425158a55183",
    "side": "both",
    "name": "Just Enough Items (JEI)"
   },
