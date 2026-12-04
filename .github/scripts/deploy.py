@@ -114,7 +114,25 @@ def strip_assets(data):
     return out.getvalue()
 
 
+_made_dirs = set()
+
+
+def ensure_parent(sid, rel):
+    # exaroton refuses uploads into a missing directory (e.g. world/datapacks after a world reset)
+    parts = rel.split("/")[:-1]
+    for i in range(1, len(parts) + 1):
+        d = "/".join(parts[:i])
+        if d in _made_dirs:
+            continue
+        try:
+            req("PUT", f"/servers/{sid}/files/data/{q(d)}", b"", "inode/directory")
+        except urllib.error.HTTPError:
+            pass  # already exists
+        _made_dirs.add(d)
+
+
 def upload(sid, rel, full):
+    ensure_parent(sid, rel)
     with open(full, "rb") as f:
         data = f.read()
     if len(data) > UPLOAD_LIMIT and rel.startswith("mods/") and rel.endswith(".jar"):
