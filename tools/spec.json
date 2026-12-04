@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "1.2.15",
+ "version": "1.3.0",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -937,20 +937,10 @@
    "side": "server"
   },
   {
-   "path": "world/datapacks/coe-nuclear.zip",
-   "local": "repo:_files/world/datapacks/coe-nuclear.zip",
-   "side": "server"
-  },
-  {
    "path": "mods/create_winery-2.0.3-neoforge-1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/zBuk6egG/versions/mbnef0lU/create_winery-2.0.3-neoforge-1.21.1.jar",
    "hash": "cc655c9e7a4f35587c72ee1a821b49f51e8d110e",
    "side": "both"
-  },
-  {
-   "path": "world/datapacks/winery-grapes.zip",
-   "local": "repo:_files/world/datapacks/winery-grapes.zip",
-   "side": "server"
   },
   {
    "path": "mods/Northstar-0.6.6+1.21.1.jar",
@@ -1044,11 +1034,6 @@
    "url": "https://cdn.modrinth.com/data/O3hKBfwC/versions/5CZzXBed/createcafe-1.4.3.jar",
    "hash": "2a9fe857d415bacae3635b19b01e0f5897d15bc7",
    "side": "both"
-  },
-  {
-   "path": "world/datapacks/respite-seeds.zip",
-   "local": "repo:_files/world/datapacks/respite-seeds.zip",
-   "side": "server"
   },
   {
    "path": "mods/spore_1.21.1_2.2.0j_neo.jar",
@@ -1274,10 +1259,22 @@
    "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
    "hash": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
    "side": "both"
+  },
+  {
+   "path": "mods/kaisencraft-3.5.2-neoforge-1.21.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8827/534/kaisencraft-3.5.2-neoforge-1.21.1.jar",
+   "hash": "75b4f7a021e3c0c5e37635f6536e7554683ee662",
+   "side": "both"
+  },
+  {
+   "path": "mods/mahoutsukai-1.21.1-v1.36.31.jar",
+   "url": "https://cdn.modrinth.com/data/7jOxn6qJ/versions/GrYWbBFj/mahoutsukai-1.21.1-v1.36.31.jar",
+   "hash": "f08478d0a4ca206b9ca7c298910567515440bcb7",
+   "side": "both"
   }
  ],
  "raw": {
-  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.2.15.\n"
+  "README.md": "# mc-pack\n\nPrivate modpack files (packwiz). Version 1.3.0.\n"
  },
  "keep": [
   ".github",

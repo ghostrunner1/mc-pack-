@@ -1,0 +1,8 @@
+name = "mahoutsukai-1.21.1-v1.36.31"
+filename = "mahoutsukai-1.21.1-v1.36.31.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7jOxn6qJ/versions/GrYWbBFj/mahoutsukai-1.21.1-v1.36.31.jar"
+hash-format = "sha1"
+hash = "f08478d0a4ca206b9ca7c298910567515440bcb7"

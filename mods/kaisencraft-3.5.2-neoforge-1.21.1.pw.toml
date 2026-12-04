@@ -1,0 +1,8 @@
+name = "kaisencraft-3.5.2-neoforge-1.21.1"
+filename = "kaisencraft-3.5.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8827/534/kaisencraft-3.5.2-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "75b4f7a021e3c0c5e37635f6536e7554683ee662"

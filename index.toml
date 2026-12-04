@@ -637,6 +637,11 @@ hash = "b33c70daefe22d38cded78aaf962f5bcbfbc64974206cc49f6eb8987aebd87b0"
 metafile = true
 
 [[files]]
+file = "mods/kaisencraft-3.5.2-neoforge-1.21.1.pw.toml"
+hash = "80bd3eeffe16a9d6dbd225700ff46b98f8c57dd82b32f54786b4cebc364ab567"
+metafile = true
+
+[[files]]
 file = "mods/kotlinforforge-5.12.0-all.pw.toml"
 hash = "b23019a32fec2095acda38f4dade23defdf8a91a833e167a77c3ac01605a8d09"
 metafile = true
@@ -649,6 +654,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched-1.8.1-neoforge-21.1.pw.toml"
 hash = "7f88b493c5a2baa9e2f8c48365d183f9afc65de22569453885d831af618c7912"
+metafile = true
+
+[[files]]
+file = "mods/mahoutsukai-1.21.1-v1.36.31.pw.toml"
+hash = "7081f612b73f346c0d779a5e8d2e67764f384f6a3bd2ea1458e61d7aa885dc5e"
 metafile = true
 
 [[files]]
@@ -1029,11 +1039,6 @@ hash = "00d1818f6f5553d432d2793d7e666a2312f35adfa0d253e511b1ccbcbcc814c0"
 metafile = true
 
 [[files]]
-file = "world/datapacks/coe-nuclear.pw.toml"
-hash = "de6b15dcd5687f6a7b8bf483188dcfbc7c72217179a9bfecd17fabfc0628774a"
-metafile = true
-
-[[files]]
 file = "world/datapacks/cultivation-climate-fix.pw.toml"
 hash = "ab1e3c2cd5653aa5159d86b0452a12c7e156b85b2f21e5b7d1d0cf9864e307fd"
 metafile = true
@@ -1064,11 +1069,6 @@ hash = "78e5e401187d48a3a8d5a86045032855822f35c8302d61351d4b3cc273411c0c"
 metafile = true
 
 [[files]]
-file = "world/datapacks/respite-seeds.pw.toml"
-hash = "03c1e9bf77efd91de8f4e5b8d0508329b40a124f91f497d8bd4c2678fb63c55e"
-metafile = true
-
-[[files]]
 file = "world/datapacks/server-tweaks.pw.toml"
 hash = "50ee873aa9ea65465b4aadae0fbd9b31f1ba2fb6cf6f2b239be716970a4e8dff"
 metafile = true
@@ -1076,11 +1076,6 @@ metafile = true
 [[files]]
 file = "world/datapacks/space-fluids.pw.toml"
 hash = "0880f0e1e116d484b0e0338ac342718ff98d40df9257ab215b20e5421c64b681"
-metafile = true
-
-[[files]]
-file = "world/datapacks/winery-grapes.pw.toml"
-hash = "6fa44eeeca33d3ac46359e24f654f9361695dc45a0d16d75e4015d0f8fdd6d37"
 metafile = true
 
 [[files]]
