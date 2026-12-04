@@ -1,0 +1,8 @@
+name = "Distant Horizons"
+filename = "DistantHorizons-3.4.0-1.20.1-fabric-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uCdwusMi/versions/2Y2KXD2Z/DistantHorizons-3.4.0-1.20.1-fabric-forge.jar"
+hash-format = "sha1"
+hash = "fc312ef06df33afd56c7c883e024cacb2a63b72c"

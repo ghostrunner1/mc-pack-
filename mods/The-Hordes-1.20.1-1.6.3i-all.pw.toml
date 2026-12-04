@@ -1,0 +1,8 @@
+name = "The Hordes"
+filename = "The-Hordes-1.20.1-1.6.3i-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/O3HDffUR/versions/WMyMpstF/The-Hordes-1.20.1-1.6.3i-all.jar"
+hash-format = "sha1"
+hash = "cb28f5be21577618c05cef203b1eb06ecddb3cb1"

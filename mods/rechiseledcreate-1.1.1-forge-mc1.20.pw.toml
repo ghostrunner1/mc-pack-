@@ -1,0 +1,8 @@
+name = "Rechiseled: Create"
+filename = "rechiseledcreate-1.1.1-forge-mc1.20.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/E6867niZ/versions/y67Ftzhj/rechiseledcreate-1.1.1-forge-mc1.20.jar"
+hash-format = "sha1"
+hash = "e5b7ac2e58ef763d67ff9ab1c3a455707b77be50"

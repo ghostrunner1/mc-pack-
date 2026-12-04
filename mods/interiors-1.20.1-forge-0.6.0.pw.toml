@@ -1,0 +1,8 @@
+name = "Create: Interiors"
+filename = "interiors-1.20.1-forge-0.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/r4Knci2k/versions/3Gpm5qDT/interiors-1.20.1-forge-0.6.0.jar"
+hash-format = "sha1"
+hash = "3371c5ab69a1169f74bee7ab6349bc0f5d6e69bb"

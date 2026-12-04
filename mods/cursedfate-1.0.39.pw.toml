@@ -1,0 +1,8 @@
+name = "Jujutsu Kaisen: Cursed Fate"
+filename = "cursedfate-1.0.39.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qlYgxL0E/versions/inwhvlLh/cursedfate-1.0.39.jar"
+hash-format = "sha1"
+hash = "dab137467b334691c7ffbaeeaeececfb94986ded"

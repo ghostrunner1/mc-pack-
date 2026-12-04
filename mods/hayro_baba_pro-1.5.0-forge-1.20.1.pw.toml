@@ -1,0 +1,8 @@
+name = "Cursed Fate: Projection Sorcery"
+filename = "hayro_baba_pro-1.5.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CHI5pbkh/versions/WTQq6rMn/hayro_baba_pro-1.5.0-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "f25aea431bb862195045fb5eed19f68b15780a95"

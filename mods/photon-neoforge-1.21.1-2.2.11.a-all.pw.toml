@@ -1,8 +1,0 @@
-name = "photon-neoforge-1.21.1-2.2.11.a-all"
-filename = "photon-neoforge-1.21.1-2.2.11.a-all.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/gzevkJbM/versions/AuO2sGZM/photon-neoforge-1.21.1-2.2.11.a-all.jar"
-hash-format = "sha1"
-hash = "844d444bcdb0fb1529a3624efce8275e1227f80c"

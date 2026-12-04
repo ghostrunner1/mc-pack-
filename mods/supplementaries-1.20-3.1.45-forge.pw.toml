@@ -1,0 +1,8 @@
+name = "Supplementaries"
+filename = "supplementaries-1.20-3.1.45-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/geO7x6Vi/supplementaries-1.20-3.1.45-forge.jar"
+hash-format = "sha1"
+hash = "cca362c149570e3926aac82be199d66aaf94928a"

@@ -1,0 +1,8 @@
+name = "PlayerRevive"
+filename = "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ABIMzABM/versions/fUdn8MeF/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar"
+hash-format = "sha1"
+hash = "84c039f20b8f048c835c429c2c4a9fd82a5e65f6"

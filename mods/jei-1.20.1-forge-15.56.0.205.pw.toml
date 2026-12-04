@@ -1,0 +1,8 @@
+name = "Just Enough Items (JEI)"
+filename = "jei-1.20.1-forge-15.56.0.205.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/9jqubC9n/jei-1.20.1-forge-15.56.0.205.jar"
+hash-format = "sha1"
+hash = "7f64b7f8fde7f001ef054dabe3618a8780ba2650"

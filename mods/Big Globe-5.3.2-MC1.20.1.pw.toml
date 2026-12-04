@@ -1,0 +1,8 @@
+name = "Big Globe"
+filename = "Big Globe-5.3.2-MC1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xsng1aJf/versions/PHDI0Kvp/Big%20Globe-5.3.2-MC1.20.1.jar"
+hash-format = "sha1"
+hash = "37c196ec5e0b99692ff496dc59a849cbb4f2da51"

@@ -1,8 +1,0 @@
-name = "air-density"
-filename = "air-density.zip"
-side = "server"
-
-[download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/world/datapacks/air-density.zip"
-hash-format = "sha1"
-hash = "3caa24312252ef73b2188b57196fdafd5a6e283a"

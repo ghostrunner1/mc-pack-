@@ -1,0 +1,8 @@
+name = "Create: Numismatics"
+filename = "CreateNumismatics-1.1.0+forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Jdbbtt0i/versions/OYnlR0GB/CreateNumismatics-1.1.0%2Bforge-mc1.20.1.jar"
+hash-format = "sha1"
+hash = "3072ba4530ab590b81265dfa6e58da3dcb58f929"

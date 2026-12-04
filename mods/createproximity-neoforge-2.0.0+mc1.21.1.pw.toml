@@ -1,8 +1,0 @@
-name = "createproximity-neoforge-2.0.0+mc1.21.1"
-filename = "createproximity-neoforge-2.0.0+mc1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/xUAwyqU0/versions/ZroFLPi3/createproximity-neoforge-2.0.0%2Bmc1.21.1.jar"
-hash-format = "sha1"
-hash = "b268787f9978d99dc92fa2fc929dec29db91eb26"

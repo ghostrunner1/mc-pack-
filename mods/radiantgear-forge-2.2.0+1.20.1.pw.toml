@@ -1,0 +1,8 @@
+name = "Radiant Gear"
+filename = "radiantgear-forge-2.2.0+1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/AtT9wm5O/versions/dQfDugX5/radiantgear-forge-2.2.0%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "525b3ebccece23ed6bf4945a1c054c21599fc083"

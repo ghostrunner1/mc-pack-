@@ -1,0 +1,8 @@
+name = "Naturalist"
+filename = "naturalist-5.0pre2+forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/F8BQNPWX/versions/LbtmTtvK/naturalist-5.0pre2%2Bforge-1.20.1.jar"
+hash-format = "sha1"
+hash = "e0ddee72643c92f2b4754fa4d24c16d79eba343a"
