@@ -36,11 +36,6 @@ hash = "093fbc8e70e4d3d9e1a5ab4699f6eb243ad65db2b650b2e7274ab3a5abc464d5"
 metafile = true
 
 [[files]]
-file = "mods/Chunky-1.3.146.pw.toml"
-hash = "a4d05bbfbcd269e1114875eacefc2bd8acda333ef39f3c79b323247759184da7"
-metafile = true
-
-[[files]]
 file = "mods/Clumps-forge-1.20.1-12.0.0.4.pw.toml"
 hash = "457cec92256afb47e3a70ce78882c6c06afb0a55069f2360ed1cbf11ebc30937"
 metafile = true
