@@ -1,6 +1,6 @@
 {
  "name": "JJK Create",
- "version": "0.1.2",
+ "version": "0.1.3",
  "versions": {
   "minecraft": "1.20.1",
   "forge": "47.4.23"
@@ -574,9 +574,9 @@
    "name": "Dynamic FPS"
   },
   {
-   "path": "mods/DistantHorizons-3.4.0-1.20.1-fabric-forge.jar",
-   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/2Y2KXD2Z/DistantHorizons-3.4.0-1.20.1-fabric-forge.jar",
-   "hash": "fc312ef06df33afd56c7c883e024cacb2a63b72c",
+   "path": "mods/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
+   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/6UnEfsRQ/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
+   "hash": "5447c4716571bfdba817c85278a9ce0d411573ec",
    "side": "both",
    "name": "Distant Horizons"
   },
