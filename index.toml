@@ -164,6 +164,10 @@ hash = "24184cf71a2e324fcaaa44824e05a29be43d2eb475cb310fe1bd801d5d615488"
 metafile = true
 
 [[files]]
+file = "mods/blockandboard-forge-1.20.1-0.6.1.jar"
+hash = "e7c464a6caf6abf6b59207077839c337bd7889b4a43fa6b95a870f6d5de6d868"
+
+[[files]]
 file = "mods/born_in_chaos_[Forge]1.20.1_1.7.5.pw.toml"
 hash = "4d8abc2593e647a0cb93f44747bfb81c94cee687400116f3579a475deb7b0eaa"
 metafile = true
