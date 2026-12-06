@@ -585,6 +585,11 @@ hash = "cfedf66001b480e0c684ce8b1cf3a01e4cf9486ff4d51469b35add5873c2712d"
 metafile = true
 
 [[files]]
+file = "mods/skinrestorer-2.11.1+1.20-forge.pw.toml"
+hash = "822f8ba4eaa1b1940ab7a586f809eff33340c8b87a93e9bc22377ee4bec4d2cf"
+metafile = true
+
+[[files]]
 file = "mods/sliceanddice-forge-3.6.0.pw.toml"
 hash = "71053c3f0f94ff878d62cf39ae891cc8dc40fb28c7b7bba0c7796ec43c0af797"
 metafile = true
