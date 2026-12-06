@@ -698,6 +698,11 @@ hash = "1ec95661499ec770d57c07d7d8cd0cf3db54b121ef6a1a728c1fa6f9618660e3"
 metafile = true
 
 [[files]]
+file = "shaderpacks/BSL_v10.1.8.pw.toml"
+hash = "13fdad633e414bffe368aa8213536f40af0ef8f1fb27fd4e774b157909e6c8c2"
+metafile = true
+
+[[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.pw.toml"
 hash = "df0352e9fb17fd636dd94805a81d798038903c28c7ace17d844682e3342c02b0"
 metafile = true
