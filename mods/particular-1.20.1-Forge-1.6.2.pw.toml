@@ -1,6 +1,6 @@
 name = "Particular ✨ Reforged"
 filename = "particular-1.20.1-Forge-1.6.2.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/6DSHr27W/particular-1.20.1-Forge-1.6.2.jar"
