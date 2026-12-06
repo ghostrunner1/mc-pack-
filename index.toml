@@ -711,6 +711,7 @@ metafile = true
 file = "shaderpacks/BSL_v10.1.8.zip.txt.pw.toml"
 hash = "c6254b849440597ae2c7975f01cf97ff22cb84e71f6b26fa93a5b19915c3a530"
 metafile = true
+preserve = true
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.pw.toml"

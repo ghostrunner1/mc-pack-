@@ -30,7 +30,7 @@ def build(spec,repo):
             meta=os.path.join(d,re.sub(r'\.(jar|zip)$','',fn)+'.pw.toml')
             txt=f'name = {tq(name)}\nfilename = {tq(fn)}\nside = {tq(e.get("side","both"))}\n\n[download]\nurl = {tq(e["url"])}\nhash-format = "{e.get("hash_format","sha1")}"\nhash = {tq(e["hash"])}\n'
             open(os.path.join(repo,meta),'w').write(txt)
-            files.append({'file':meta,'metafile':True})
+            files.append({'file':meta,'metafile':True,'preserve':bool(e.get('preserve'))})
         else:
             shutil.copyfile(e['local'],os.path.join(repo,path))
             f={'file':path}

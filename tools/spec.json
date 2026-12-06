@@ -1021,7 +1021,7 @@
   },
   {
    "path": "shaderpacks/BSL_v10.1.8.zip.txt",
-   "local": "repo:shaderpacks/BSL_v10.1.8.zip.txt",
+   "local": "repo:_files/shaderpacks/BSL_v10.1.8.zip.txt",
    "side": "client",
    "preserve": true
   }
