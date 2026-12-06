@@ -1,8 +1,0 @@
-name = "kcfix-1.0.0"
-filename = "kcfix-1.0.0.jar"
-side = "server"
-
-[download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/mods/kcfix-1.0.0.jar"
-hash-format = "sha1"
-hash = "a47fd07e49fb4bf4494e4de8fe900e62edff8c3a"

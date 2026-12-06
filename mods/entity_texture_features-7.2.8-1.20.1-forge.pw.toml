@@ -1,0 +1,8 @@
+name = "[ETF] Entity Texture Features"
+filename = "entity_texture_features-7.2.8-1.20.1-forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/8746skVG/entity_texture_features-7.2.8-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "eb22661b5f1c25b6d61270120793aadc92966861"

@@ -1,8 +1,0 @@
-name = "godwand-neoforge-1.8.3"
-filename = "godwand-neoforge-1.8.3.jar"
-side = "both"
-
-[download]
-url = "https://mediafilez.forgecdn.net/files/10010/15/godwand-neoforge-1.8.3.jar"
-hash-format = "sha1"
-hash = "7ef9fb0058ac3c7a83d2c4a93ade527e3aa3a516"

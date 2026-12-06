@@ -1,0 +1,8 @@
+name = "Create: Winery"
+filename = "create_winery-2.0.3-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zBuk6egG/versions/5H926JU3/create_winery-2.0.3-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "b1a25114dc32c4e9197f18a2c53bbe2203c6f1c1"

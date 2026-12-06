@@ -1,13 +1,13 @@
-name = "Create Aeronautics"
+name = "JJK Create"
 author = "ghostrunner1"
-version = "1.3.1"
+version = "0.1.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f60938becec1f0f06dad2b7c718f61e9b1fb8f85776a81f065129e99a3cd8b2d"
+hash = "dadde5550a494f8a04c02939f484034384229db6a6c8d51c3874c43730d117c5"
 
 [versions]
-minecraft = "1.21.1"
-neoforge = "21.1.266"
+minecraft = "1.20.1"
+forge = "47.4.23"

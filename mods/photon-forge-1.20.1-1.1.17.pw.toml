@@ -1,0 +1,8 @@
+name = "Photon Editor"
+filename = "photon-forge-1.20.1-1.1.17.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gzevkJbM/versions/a7chTVuf/photon-forge-1.20.1-1.1.17.jar"
+hash-format = "sha1"
+hash = "184dc6f77da9382f0d70e89c4d47364230fb63c7"

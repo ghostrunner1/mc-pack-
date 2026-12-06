@@ -1,0 +1,8 @@
+name = "Create Slice & Dice"
+filename = "sliceanddice-forge-3.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GmjmRQ0A/versions/KWLI8Ng7/sliceanddice-forge-3.6.0.jar"
+hash-format = "sha1"
+hash = "a4e47dbf4382ebe092b6c2cb71919e412b456d84"

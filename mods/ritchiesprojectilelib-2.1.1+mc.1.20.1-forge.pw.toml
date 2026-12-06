@@ -1,0 +1,8 @@
+name = "Ritchie's Projectile Library"
+filename = "ritchiesprojectilelib-2.1.1+mc.1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B3pb093D/versions/PdGBsNte/ritchiesprojectilelib-2.1.1%2Bmc.1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "3e13ad86b2cc4107b8a18eec1d980ed19cdc37aa"

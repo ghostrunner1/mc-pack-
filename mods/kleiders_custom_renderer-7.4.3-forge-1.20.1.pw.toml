@@ -1,0 +1,8 @@
+name = "Kleiders Custom Renderer API"
+filename = "kleiders_custom_renderer-7.4.3-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oaG6aa1j/versions/B0HF0jj8/kleiders_custom_renderer-7.4.3-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "5e1ec1f466e11d39e7ee9b1b7b05d2f1a972bd80"

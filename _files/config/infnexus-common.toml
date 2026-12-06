@@ -1,7 +1,0 @@
-#Seeded by mc-pack deploy (only uploaded if the server has no such file yet).
-#Nexus is an admin event: summon it with /infnexus summon, never automatically.
-[autospawn]
-	enabled = false
-
-[phases]
-	autoEscalate = false

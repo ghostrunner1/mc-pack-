@@ -1,0 +1,8 @@
+name = "Create: New Age"
+filename = "create-new-age-1.2.0+forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FTeXqI9v/versions/7vnwbouk/create-new-age-1.2.0%2Bforge-mc1.20.1.jar"
+hash-format = "sha1"
+hash = "d84322b22219888a55ad0520150ad3ef784d208a"

@@ -1,0 +1,8 @@
+name = "Cursed Perfection"
+filename = "cursedperfection-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/g0prdWbx/versions/6I7KroMj/cursedperfection-1.0.0.jar"
+hash-format = "sha1"
+hash = "a062c99a100b4ad7e447305c56d3a2bad4b51b24"

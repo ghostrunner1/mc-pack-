@@ -1,0 +1,8 @@
+name = "Create: Proximity"
+filename = "createproximity-forge-2.0.0+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xUAwyqU0/versions/4zdinRmf/createproximity-forge-2.0.0%2Bmc1.20.1.jar"
+hash-format = "sha1"
+hash = "7561f1d92a56f3e464de630edd3007e3cb223a9d"

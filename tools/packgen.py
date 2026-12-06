@@ -46,7 +46,7 @@ def build(spec,repo):
         if f.get('preserve'): idx+='preserve = true\n'
     open(os.path.join(repo,'index.toml'),'w').write(idx)
     v=spec['versions']
-    pack=f'name = {tq(spec["name"])}\nauthor = "ghostrunner1"\nversion = {tq(spec["version"])}\npack-format = "packwiz:1.1.0"\n\n[index]\nfile = "index.toml"\nhash-format = "sha256"\nhash = {tq(sha(os.path.join(repo,"index.toml"),"sha256"))}\n\n[versions]\nminecraft = {tq(v["minecraft"])}\nneoforge = {tq(v["neoforge"])}\n'
+    pack=f'name = {tq(spec["name"])}\nauthor = "ghostrunner1"\nversion = {tq(spec["version"])}\npack-format = "packwiz:1.1.0"\n\n[index]\nfile = "index.toml"\nhash-format = "sha256"\nhash = {tq(sha(os.path.join(repo,"index.toml"),"sha256"))}\n\n[versions]\nminecraft = {tq(v["minecraft"])}\nforge = {tq(v["forge"])}\n'
     open(os.path.join(repo,'pack.toml'),'w').write(pack)
     print('entries',len(files))
 if __name__=='__main__':

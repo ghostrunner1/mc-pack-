@@ -1,0 +1,8 @@
+name = "Create: Framed"
+filename = "createframed-1.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/15fFZ3f4/versions/k1du8nDj/createframed-1.7.1.jar"
+hash-format = "sha1"
+hash = "2751ff7b421f12ea8da28e0169bb1db2f08f8b40"

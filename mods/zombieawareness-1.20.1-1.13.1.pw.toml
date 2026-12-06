@@ -1,0 +1,8 @@
+name = "Zombie Awareness"
+filename = "zombieawareness-1.20.1-1.13.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mMTOWOaA/versions/vmo9rLxO/zombieawareness-1.20.1-1.13.1.jar"
+hash-format = "sha1"
+hash = "173c30c8918da57be9398b3687ea19a81455c2c1"

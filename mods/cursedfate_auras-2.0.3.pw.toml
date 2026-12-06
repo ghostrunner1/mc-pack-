@@ -1,0 +1,8 @@
+name = "Cursed Fate: Auras"
+filename = "cursedfate_auras-2.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7WD1lwNJ/versions/y5XnZkT8/cursedfate_auras-2.0.3.jar"
+hash-format = "sha1"
+hash = "26801d81c6a52b8945c2b0cd3e4bca762c93d026"

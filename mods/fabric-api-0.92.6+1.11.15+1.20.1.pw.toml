@@ -1,0 +1,8 @@
+name = "Forgified Fabric API"
+filename = "fabric-api-0.92.6+1.11.15+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Aqlf1Shp/versions/g0MxcWXy/fabric-api-0.92.6%2B1.11.15%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "a37689ff8da8a32f82304ea4a1011873bb4c7eca"

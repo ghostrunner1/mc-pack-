@@ -1,0 +1,8 @@
+name = "Camera Overhaul"
+filename = "CameraOverhaul-v2.1.2-forge+mc[1.20-1.20.5].jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/m0oRwcZx/versions/Apl3bbtA/CameraOverhaul-v2.1.2-forge%2Bmc%5B1.20-1.20.5%5D.jar"
+hash-format = "sha1"
+hash = "2b9e4499b00449e670a9dd399dddbb9cd7c0e531"

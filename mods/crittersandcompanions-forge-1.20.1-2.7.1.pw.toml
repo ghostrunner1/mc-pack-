@@ -1,0 +1,8 @@
+name = "Critters and Companions"
+filename = "crittersandcompanions-forge-1.20.1-2.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/HurxN6RE/crittersandcompanions-forge-1.20.1-2.7.1.jar"
+hash-format = "sha1"
+hash = "914802e55d21ffb6221875e47838f8175bc28f2f"

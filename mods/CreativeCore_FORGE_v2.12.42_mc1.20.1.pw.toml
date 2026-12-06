@@ -1,0 +1,8 @@
+name = "CreativeCore"
+filename = "CreativeCore_FORGE_v2.12.42_mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/HGkNDl47/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar"
+hash-format = "sha1"
+hash = "1df289c0ac3ffb4b924eb73dc3d673af961479a8"

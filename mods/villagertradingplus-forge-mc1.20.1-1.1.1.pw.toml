@@ -1,0 +1,8 @@
+name = "VillagersTradingPlus"
+filename = "villagertradingplus-forge-mc1.20.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DhOXUfnP/versions/TGuBx5Qt/villagertradingplus-forge-mc1.20.1-1.1.1.jar"
+hash-format = "sha1"
+hash = "e5ff2f088cc2b8a257bd6cb496ce577bfe3634db"

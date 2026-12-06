@@ -1,0 +1,8 @@
+name = "Create: Connected"
+filename = "create_connected-1.2.4-mc1.20.1-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vg5TIO6d/versions/WVKJEmNH/create_connected-1.2.4-mc1.20.1-all.jar"
+hash-format = "sha1"
+hash = "d3146ba73db1f28517e0f4eaf6cc277662322336"
