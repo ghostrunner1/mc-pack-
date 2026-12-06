@@ -88,7 +88,7 @@ def set_config(sid):
 
     for key, value in zip(keys, values):
         _, bare = split_key(key)
-        if not re.fullmatch(r"[A-Za-z0-9_.\- ?',:()]+", bare) or not re.fullmatch(r"[A-Za-z0-9_.\-\"]+", value):
+        if not re.fullmatch(r"[A-Za-z0-9_.\- ?',:()]+", bare) or not re.fullmatch(r"[A-Za-z0-9_.\-\":\\]+", value):
             sys.exit(f"bad key/value: {key!r} = {value!r}")
     text = (req("GET", f"/servers/{sid}/files/data/{q(path)}", raw=True) or b"").decode()
     if not text and not props:
