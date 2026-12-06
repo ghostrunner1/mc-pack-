@@ -3,6 +3,6 @@ filename = "nuclear-easy.zip"
 side = "server"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/world/datapacks/nuclear-easy.zip"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-1.21.1/_files/world/datapacks/nuclear-easy.zip"
 hash-format = "sha1"
 hash = "499295e9b40de3b42bf09b9986144b4ae46cb1cc"

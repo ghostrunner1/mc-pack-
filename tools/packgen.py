@@ -4,7 +4,7 @@ def sha(p,algo):
     with open(p,'rb') as f:
         for b in iter(lambda:f.read(1<<20),b''): h.update(b)
     return h.hexdigest()
-RAW='https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/'
+RAW='https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-1.21.1/'
 def tq(s): return json.dumps(s,ensure_ascii=False)
 def build(spec,repo):
     import tempfile

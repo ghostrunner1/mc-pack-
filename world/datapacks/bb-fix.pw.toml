@@ -3,6 +3,6 @@ filename = "bb-fix.zip"
 side = "server"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/world/datapacks/bb-fix.zip"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-1.21.1/_files/world/datapacks/bb-fix.zip"
 hash-format = "sha1"
 hash = "064221e267654f7481c8b7f0021490fa5e8607aa"
