@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/thirst/item_settings.toml"
+hash = "a63af25861db506a842cdcdbd17a4ae8ec86a23c3c7f51d5cc0092cbf7fb2c4a"
+
+[[files]]
 file = "config/uniquetechniqueszx.toml"
 hash = "52bd73aa232ea72dc3fdb65383ad52d01d32573e48c9d7355d3ec33045f03ddd"
 
