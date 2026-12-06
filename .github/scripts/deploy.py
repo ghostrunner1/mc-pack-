@@ -185,7 +185,7 @@ def main():
         for fn in files:
             full = os.path.join(root, fn)
             rel = os.path.relpath(full, LOCAL).replace(os.sep, "/")
-            if rel.split("/")[0] in ("mods", "tacz") or rel.startswith("world/datapacks/"):
+            if rel.split("/")[0] in ("mods", "tacz") or rel.startswith("world/datapacks/") or rel.startswith("config/"):
                 target[rel] = full
 
     old_manifest = {}
@@ -205,6 +205,8 @@ def main():
 
     to_delete = set()
     for p in remote:
+        if p.startswith("mods/.connector/"):  # Sinytra Connector remap cache, rebuilt by the server
+            continue
         top = p.split("/")[0]
         if top in OWNED_DIRS and p not in target:
             to_delete.add(p)
