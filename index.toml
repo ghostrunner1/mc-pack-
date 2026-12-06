@@ -163,6 +163,16 @@ hash = "3d439fe61e6909035de9ea6dd7af0b3f8ab7bf0f58e581877317f928485c5dde"
 metafile = true
 
 [[files]]
+file = "mods/armor_visibility-forge-9.0.1+1.20.1.pw.toml"
+hash = "1af050b9e8db7fe0a57c61ed6592c1d42a6017d93df19aae8b7b7d481ca99b0d"
+metafile = true
+
+[[files]]
+file = "mods/ash_api-forge-3.0.2+1.20.1.pw.toml"
+hash = "40ef24c8e14e1d60bda1e3fbe6a492eeef75b577a5730410c43c2110c4d33eef"
+metafile = true
+
+[[files]]
 file = "mods/big-globe-born-in-chaos-compatibility-1.0.2.pw.toml"
 hash = "bc8adbc0ae389de345d13cf961b7c91cfa9c10cb45bd181f7afa83e68bc30e5b"
 metafile = true

@@ -1,6 +1,6 @@
 {
  "name": "JJK Create",
- "version": "0.1.14",
+ "version": "0.1.15",
  "versions": {
   "minecraft": "1.20.1",
   "forge": "47.4.23"
@@ -1042,6 +1042,20 @@
    "hash": "187977cf09972df5773c92b8af5fd342a9d726cb",
    "side": "both",
    "name": "Spartan Weaponry"
+  },
+  {
+   "path": "mods/armor_visibility-forge-9.0.1+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/kvPlmCLX/versions/9QkNF4Jt/armor_visibility-forge-9.0.1%2B1.20.1.jar",
+   "hash": "89c892a149f630c8f7cabf197816b781dd246ab0",
+   "side": "client",
+   "name": "Armor Visibility"
+  },
+  {
+   "path": "mods/ash_api-forge-3.0.2+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/Q8xUICr6/versions/mfSxdCmQ/ash_api-forge-3.0.2%2B1.20.1.jar",
+   "hash": "83d898e31472b099301710e7b677556cc94eca7b",
+   "side": "client",
+   "name": "Ash API"
   }
  ]
 }
