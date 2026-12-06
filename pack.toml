@@ -1,12 +1,12 @@
 name = "JJK Create"
 author = "ghostrunner1"
-version = "0.1.11"
+version = "0.1.12"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3939568bc8c104848a247654e1393d6e957098084efac7b7c7a81dd8afc9760b"
+hash = "aa23913b9844ecc28325de3eb81b4c06d49ad66867e41783ec78cc9fca507aab"
 
 [versions]
 minecraft = "1.20.1"

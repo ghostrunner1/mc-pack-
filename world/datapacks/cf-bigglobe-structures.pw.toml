@@ -1,0 +1,8 @@
+name = "Cursed Fate structures for Big Globe"
+filename = "cf-bigglobe-structures.zip"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/world/datapacks/cf-bigglobe-structures.zip"
+hash-format = "sha1"
+hash = "ae5fd11e5f4e4fda222c10f26f710ef19f15c718"

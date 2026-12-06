@@ -727,3 +727,8 @@ metafile = true
 file = "shaderpacks/MakeUp-UltraFast-9.6b.pw.toml"
 hash = "30f07ac6832f0875850b6682970117c7cdac3d7cf1c6b76de42babad5f4a6ac0"
 metafile = true
+
+[[files]]
+file = "world/datapacks/cf-bigglobe-structures.pw.toml"
+hash = "7cbe655230ec5d902a9bb40e3d4d8de660aa740205e23bb1468d99f5d1840a46"
+metafile = true
