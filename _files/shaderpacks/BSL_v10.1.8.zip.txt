@@ -1,0 +1,9 @@
+shadowMapResolution=1536
+shadowDistance=128.0
+SHADOW_LOD=false
+SHADOW_VEGETATION=false
+CLOUDS=1
+REFLECTION_ROUGH=false
+PARALLAX=false
+SELF_SHADOW=false
+WATER_PARALLAX=false
