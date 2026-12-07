@@ -1,0 +1,8 @@
+name = "ComplementaryReimagined_r5.10.1.zip.txt"
+filename = "ComplementaryReimagined_r5.10.1.zip.txt"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
+hash-format = "sha1"
+hash = "366f62cbf5cfa7158e26dd301a822a0189067e71"

@@ -738,7 +738,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/BSL_v10.1.8.zip.txt.pw.toml"
-hash = "c6254b849440597ae2c7975f01cf97ff22cb84e71f6b26fa93a5b19915c3a530"
+hash = "d738a3019ad45e7c2b40c800f61324a11a92e65de364b2baf44d954cda28ab74"
 metafile = true
 preserve = true
 
@@ -748,14 +748,21 @@ hash = "df0352e9fb17fd636dd94805a81d798038903c28c7ace17d844682e3342c02b0"
 metafile = true
 
 [[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt.pw.toml"
+hash = "2aafd3e128149f65b1ff098b49c42947137a1ce8ae72dca061aa302befe5426f"
+metafile = true
+preserve = true
+
+[[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10.1.pw.toml"
 hash = "4ed2803c2aebb28584908c9d95df27d2b31a08a8fd45b8ee221ae88119341d53"
 metafile = true
 
 [[files]]
-file = "shaderpacks/MakeUp-UltraFast-9.6b.pw.toml"
-hash = "30f07ac6832f0875850b6682970117c7cdac3d7cf1c6b76de42babad5f4a6ac0"
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt.pw.toml"
+hash = "3e7b13a02d80803cc5611afbb6b65755fda17835ef0d4cc8056a01dc831c7499"
 metafile = true
+preserve = true
 
 [[files]]
 file = "world/datapacks/cf-bigglobe-structures.pw.toml"

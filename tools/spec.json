@@ -1,6 +1,6 @@
 {
  "name": "JJK Create",
- "version": "0.1.18",
+ "version": "0.1.19",
  "versions": {
   "minecraft": "1.20.1",
   "forge": "47.4.23"
@@ -404,13 +404,6 @@
    "hash": "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5",
    "side": "client",
    "name": "Complementary Shaders - Unbound"
-  },
-  {
-   "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
-   "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
-   "hash": "a9c8a6e6282baa102002a59a848430346ea81996",
-   "side": "client",
-   "name": "MakeUp - Ultra Fast"
   },
   {
    "path": "mods/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
@@ -1023,6 +1016,18 @@
   {
    "path": "shaderpacks/BSL_v10.1.8.zip.txt",
    "local": "repo:_files/shaderpacks/BSL_v10.1.8.zip.txt",
+   "side": "client",
+   "preserve": true
+  },
+  {
+   "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
+   "local": "repo:_files/shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
+   "side": "client",
+   "preserve": true
+  },
+  {
+   "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
+   "local": "repo:_files/shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
    "side": "client",
    "preserve": true
   },
