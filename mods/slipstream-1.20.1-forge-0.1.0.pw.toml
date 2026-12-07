@@ -1,0 +1,8 @@
+name = "Slipstream (macOS)"
+filename = "slipstream-1.20.1-forge-0.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XDGYMuZ6/versions/fWGL9N6n/slipstream-1.20.1-forge-0.1.0.jar"
+hash-format = "sha1"
+hash = "f3e4be46477d7f4c369e9f903583c2cb1a5b6403"

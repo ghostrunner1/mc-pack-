@@ -30,24 +30,26 @@ def build(spec,repo):
             meta=os.path.join(d,re.sub(r'\.(jar|zip)$','',fn)+'.pw.toml')
             txt=f'name = {tq(name)}\nfilename = {tq(fn)}\nside = {tq(e.get("side","both"))}\n\n[download]\nurl = {tq(e["url"])}\nhash-format = "{e.get("hash_format","sha1")}"\nhash = {tq(e["hash"])}\n'
             open(os.path.join(repo,meta),'w').write(txt)
-            files.append({'file':meta,'metafile':True,'preserve':bool(e.get('preserve'))})
+            files.append({'file':meta,'metafile':True,'preserve':bool(e.get('preserve')),'variant':e.get('variant')})
         else:
             shutil.copyfile(e['local'],os.path.join(repo,path))
-            f={'file':path}
+            f={'file':path,'variant':e.get('variant')}
             if e.get('preserve'): f['preserve']=True
             files.append(f)
     # extra raw files (README etc) not in index
     for rel,content in spec.get('raw',{}).items():
         os.makedirs(os.path.dirname(os.path.join(repo,rel)) or repo,exist_ok=True); open(os.path.join(repo,rel),'w').write(content)
-    idx='hash-format = "sha256"\n'
-    for f in sorted(files,key=lambda x:x['file']):
-        idx+=f'\n[[files]]\nfile = {tq(f["file"])}\nhash = {tq(sha(os.path.join(repo,f["file"]),"sha256"))}\n'
-        if f.get('metafile'): idx+='metafile = true\n'
-        if f.get('preserve'): idx+='preserve = true\n'
-    open(os.path.join(repo,'index.toml'),'w').write(idx)
     v=spec['versions']
-    pack=f'name = {tq(spec["name"])}\nauthor = "ghostrunner1"\nversion = {tq(spec["version"])}\npack-format = "packwiz:1.1.0"\n\n[index]\nfile = "index.toml"\nhash-format = "sha256"\nhash = {tq(sha(os.path.join(repo,"index.toml"),"sha256"))}\n\n[versions]\nminecraft = {tq(v["minecraft"])}\nforge = {tq(v["forge"])}\n'
-    open(os.path.join(repo,'pack.toml'),'w').write(pack)
+    # main pack (everyone + server) and mac pack (main + entries with variant "mac")
+    for suffix,keep in (("",lambda f: not f.get('variant')),("-mac",lambda f: f.get('variant') in (None,'mac'))):
+        idx='hash-format = "sha256"\n'
+        for f in sorted([f for f in files if keep(f)],key=lambda x:x['file']):
+            idx+=f'\n[[files]]\nfile = {tq(f["file"])}\nhash = {tq(sha(os.path.join(repo,f["file"]),"sha256"))}\n'
+            if f.get('metafile'): idx+='metafile = true\n'
+            if f.get('preserve'): idx+='preserve = true\n'
+        open(os.path.join(repo,f'index{suffix}.toml'),'w').write(idx)
+        pack=f'name = {tq(spec["name"]+(" (macOS)" if suffix else ""))}\nauthor = "ghostrunner1"\nversion = {tq(spec["version"])}\npack-format = "packwiz:1.1.0"\n\n[index]\nfile = "index{suffix}.toml"\nhash-format = "sha256"\nhash = {tq(sha(os.path.join(repo,f"index{suffix}.toml"),"sha256"))}\n\n[versions]\nminecraft = {tq(v["minecraft"])}\nforge = {tq(v["forge"])}\n'
+        open(os.path.join(repo,f'pack{suffix}.toml'),'w').write(pack)
     print('entries',len(files))
 if __name__=='__main__':
     repo=sys.argv[2] if len(sys.argv)>2 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

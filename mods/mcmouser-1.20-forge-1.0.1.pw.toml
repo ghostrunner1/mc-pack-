@@ -1,0 +1,8 @@
+name = "McMouser (macOS)"
+filename = "mcmouser-1.20-forge-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/aXReRvgU/versions/kra98POb/mcmouser-1.20-forge-1.0.1.jar"
+hash-format = "sha1"
+hash = "fc3a23e52e9450a1e50ac032ab2f41ad75e468f4"
