@@ -604,6 +604,11 @@ hash = "f19f7c02bb61f4a30b88dab312dcfed5eb7ce69960618466ee28a4e412e5e7ae"
 metafile = true
 
 [[files]]
+file = "mods/resourcefulconfig-forge-1.20.1-2.1.3.pw.toml"
+hash = "48879f32f2980e8228c25ec5c94601565cbf2e0e0966ad7de1461112b8ed7c2d"
+metafile = true
+
+[[files]]
 file = "mods/resourcefullib-forge-1.20.1-2.1.29.pw.toml"
 hash = "fc9cb0931c953dff9e07909c7c8349b8763aeb90d2d998f4bb19ea029fdf5f57"
 metafile = true
@@ -676,6 +681,11 @@ metafile = true
 [[files]]
 file = "mods/spark-1.10.53-forge.pw.toml"
 hash = "dc3d3188aa1cb600b0a5fd30d229b2b0d6022615c19b56973d956131c8cfb9e8"
+metafile = true
+
+[[files]]
+file = "mods/structure_layout_optimizer-forge-1.0.12.pw.toml"
+hash = "aa563e43131f5c007ec0b7755334d316bc648259b2e58bc905f27b9976badc49"
 metafile = true
 
 [[files]]
