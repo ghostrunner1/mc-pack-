@@ -1,12 +1,12 @@
 name = "JJK Create (macOS)"
 author = "ghostrunner1"
-version = "0.1.17"
+version = "0.1.18"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index-mac.toml"
 hash-format = "sha256"
-hash = "7ca332ab5203e68fbbd24f571cdd3d73e512b403fd998c4551c248cf47ec7440"
+hash = "f05a9d89d3b6753dde45a0caa260daa14d13d34be2fdfd0590f55c68c0707e22"
 
 [versions]
 minecraft = "1.20.1"

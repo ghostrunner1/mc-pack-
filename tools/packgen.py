@@ -40,8 +40,8 @@ def build(spec,repo):
     for rel,content in spec.get('raw',{}).items():
         os.makedirs(os.path.dirname(os.path.join(repo,rel)) or repo,exist_ok=True); open(os.path.join(repo,rel),'w').write(content)
     v=spec['versions']
-    # main pack (everyone + server) and mac pack (main + entries with variant "mac")
-    for suffix,keep in (("",lambda f: not f.get('variant')),("-mac",lambda f: f.get('variant') in (None,'mac'))):
+    # main pack (everyone + server; entries without variant or with "no-mac") and mac pack (entries without variant or with "mac")
+    for suffix,keep in (("",lambda f: f.get('variant') in (None,'no-mac')),("-mac",lambda f: f.get('variant') in (None,'mac'))):
         idx='hash-format = "sha256"\n'
         for f in sorted([f for f in files if keep(f)],key=lambda x:x['file']):
             idx+=f'\n[[files]]\nfile = {tq(f["file"])}\nhash = {tq(sha(os.path.join(repo,f["file"]),"sha256"))}\n'
