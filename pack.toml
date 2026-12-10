@@ -1,6 +1,6 @@
 name = "JJK Create"
 author = "ghostrunner1"
-version = "0.1.19"
+version = "0.1.20"
 pack-format = "packwiz:1.1.0"
 
 [index]
@@ -10,4 +10,4 @@ hash = "880520162aa35982acfbc79595f68373b980144280b1490bd93d847d3c16128b"
 
 [versions]
 minecraft = "1.20.1"
-forge = "47.4.23"
+forge = "47.4.28"

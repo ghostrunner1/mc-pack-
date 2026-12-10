@@ -1,9 +1,9 @@
 {
  "name": "JJK Create",
- "version": "0.1.19",
+ "version": "0.1.20",
  "versions": {
   "minecraft": "1.20.1",
-  "forge": "47.4.23"
+  "forge": "47.4.28"
  },
  "keep": [
   ".github",
