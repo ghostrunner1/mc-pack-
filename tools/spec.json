@@ -10,7 +10,7 @@
   "tools"
  ],
  "raw": {
-  "README.md": "# JJK Create — Forge 1.20.1\n\nВетка новой сборки (Cursed Fate + Create). pack.toml: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/forge-1.20.1/pack.toml\n\nГенератор: tools/packgen.py + tools/spec.json.\n"
+  "README.md": "# JJK Create — Forge 1.20.1\n\nСборка Cursed Fate + Create.\n\npack.toml: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack.toml\nmacOS: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac.toml\n\nГенератор: tools/packgen.py + tools/spec.json.\n"
  },
  "entries": [
   {
