@@ -119,7 +119,8 @@ def analyse(threads, sources):
                     mods = mods + (src,)
             child = sum(nodes[c]["t"] for c in n["refs"])
             self_t = max(0.0, n["t"] - child)
-            if self_t and not n["m"].startswith(IDLE):
+            idle = n["m"].startswith(IDLE) or (n["cls"].startswith("native") and any(x in n["cls"] + n["m"] for x in ("libc.so", "libpthread", "vdso", "syscall", "clock_gettime")))
+            if self_t and not idle:
                 who = mod or "vanilla/java"
                 blame[g][who] += self_t
                 for m in mods or ("vanilla/java",):
@@ -141,7 +142,9 @@ def main():
     print("busy (non-idle) sampled time by thread group, s:")
     for g, t in sorted(busy.items(), key=lambda x: -x[1])[:12]:
         print(f"  {t / 1000:8.1f}  {g}")
-    for g, _ in sorted(busy.items(), key=lambda x: -x[1])[:4]:
+    shown = [g for g in ("Server thread", "Worker-Main*") if g in busy]
+    shown += [g for g, _ in sorted(busy.items(), key=lambda x: -x[1]) if g not in shown][:3]
+    for g in shown:
         tot = busy[g] or 1
         print(f"\n--- {g}: blame (deepest mod frame), % of busy ---")
         for m, t in sorted(blame[g].items(), key=lambda x: -x[1])[:top]:
