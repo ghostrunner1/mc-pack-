@@ -155,6 +155,10 @@ def fetch(sid):
     with open(os.path.join("out", os.path.basename(path)), "wb") as f:
         f.write(data)
     print(f"fetched {path}: {len(data)} bytes -> artifact")
+    if path.endswith(".sparkprofile"):
+        import subprocess
+        subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "sparkreport.py"),
+                        os.path.join("out", os.path.basename(path)), os.environ.get("CONFIG_VALUE", "").strip() or "15"])
 
 
 sid = find_server()
