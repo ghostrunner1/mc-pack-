@@ -75,7 +75,7 @@ metafile = true
 
 [[files]]
 file = "mods/DistantHorizons-3.3.3-1.20.1-fabric-forge.pw.toml"
-hash = "a3431a583c7100dfbcf1e00ab9d8365f2dc4e44e860972220a64ab6b376b38b6"
+hash = "367cd761d62604eedf7791e96c4e79ebfd29cfd354a257fc6a0f79fb7dad2080"
 metafile = true
 
 [[files]]
