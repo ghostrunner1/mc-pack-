@@ -28,7 +28,7 @@ def print_log(sid):
         print(UUID.sub("<uuid>", IP.sub("<ip>", l))[:400])
 
 
-CHECK_CMDS = ["datapack list enabled", "datapack list available", "neoforge tps", "list"]
+CHECK_CMDS = ["datapack list enabled", "datapack list available", "forge tps", "list"]
 CHECK_KEEP = re.compile(r"(data pack|datapack|TPS|Mean tick|players online|There are)", re.I)
 
 
@@ -115,9 +115,59 @@ def set_config(sid):
         print("verify:", key, [l.strip() for l in check[a:b].splitlines() if re.match(rf'\s*"?{re.escape(bare)}"?\s*=', l)])
 
 
+# console: CONFIG_KEY holds commands separated by "|"; only these prefixes are sent to the server.
+# "sleep N" waits N seconds between commands. CONFIG_VALUE = seconds to wait before reading the log (default 30).
+CONSOLE_ALLOWED = ("spark ", "forceload ", "forge tps", "list")
+
+
+def console(sid):
+    cmds = [c.strip() for c in os.environ.get("CONFIG_KEY", "").split("|") if c.strip()]
+    for c in cmds:
+        if not (c.startswith("sleep ") or c == "list" or c.startswith(CONSOLE_ALLOWED)):
+            sys.exit(f"command not allowed: {c!r}")
+    wait = int(os.environ.get("CONFIG_VALUE", "").strip() or 30)
+    log = lambda: ((req("GET", f"/servers/{sid}/logs/").get("data") or {}).get("content") or "").splitlines()
+    start = len(log())
+    for c in cmds:
+        if c.startswith("sleep "):
+            print(f"> {c}")
+            time.sleep(int(c.split()[1]))
+            continue
+        print(f"> {c}")
+        req("POST", f"/servers/{sid}/command/", json.dumps({"command": c}).encode(), "application/json")
+        time.sleep(2)
+    time.sleep(wait)
+    print("--- console output ---")
+    for l in log()[max(0, start - 2):]:
+        if not DROP.search(l) or "spark" in l.lower():
+            print(UUID.sub("<uuid>", IP.sub("<ip>", l))[:3000])
+
+
+# fetch: copy one server file (config/spark/... only) into out/ so the workflow uploads it as an artifact
+def fetch(sid):
+    path = os.environ.get("CONFIG_PATH", "").strip().strip("/")
+    if not path.startswith("config/spark/") or ".." in path:
+        sys.exit("fetch only under config/spark/")
+    data = req("GET", f"/servers/{sid}/files/data/{q(path)}", raw=True)
+    if data is None:
+        sys.exit(f"{path} not found")
+    os.makedirs("out", exist_ok=True)
+    with open(os.path.join("out", os.path.basename(path)), "wb") as f:
+        f.write(data)
+    print(f"fetched {path}: {len(data)} bytes -> artifact")
+
+
 sid = find_server()
 s = server(sid)
 print("before:", status_line(s))
+
+if ACTION == "console":
+    if s["status"] != 1:
+        sys.exit("server is not online")
+    console(sid)
+
+if ACTION == "fetch":
+    fetch(sid)
 
 if ACTION == "stop":
     if s["status"] != 1:

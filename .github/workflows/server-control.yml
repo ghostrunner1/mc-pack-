@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "status | start | logs | logsearch | crash | check | setconfig | ls | grep | mobs | stop"
+        description: "status | start | logs | logsearch | crash | check | setconfig | ls | grep | mobs | console | fetch | stop"
         default: "status"
         required: true
       wait_minutes:
@@ -44,3 +44,11 @@ jobs:
           CONFIG_KEY: ${{ inputs.config_key }}
           CONFIG_VALUE: ${{ inputs.config_value }}
         run: python3 .github/scripts/server.py
+      - name: Upload fetched file
+        if: inputs.action == 'fetch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: fetched
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 3
