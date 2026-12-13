@@ -74,11 +74,6 @@ hash = "4614cb56a1c068daceca29c1ab1af485944892f0a1a43303d5e927ce9d910558"
 metafile = true
 
 [[files]]
-file = "mods/DistantHorizons-3.3.3-1.20.1-fabric-forge.pw.toml"
-hash = "367cd761d62604eedf7791e96c4e79ebfd29cfd354a257fc6a0f79fb7dad2080"
-metafile = true
-
-[[files]]
 file = "mods/FarmersDelight-1.20.1-1.3.4.pw.toml"
 hash = "38af1c34bb21da56f432115529e322d1087922af6bddb109693fe26ea7e9b170"
 metafile = true

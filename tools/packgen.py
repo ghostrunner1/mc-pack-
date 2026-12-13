@@ -40,9 +40,9 @@ def build(spec,repo):
     for rel,content in spec.get('raw',{}).items():
         os.makedirs(os.path.dirname(os.path.join(repo,rel)) or repo,exist_ok=True); open(os.path.join(repo,rel),'w').write(content)
     v=spec['versions']
-    # variant tokens (comma-separated): "no-mac" = main + mac-intel, "mac" = Apple Silicon pack, "intel" = Intel Mac pack; no variant = every pack
+    # variant tokens (comma-separated): "main" = main pack only, "no-mac" = main + mac-intel, "mac" = Apple Silicon pack, "intel" = Intel Mac pack; no variant = every pack
     def tokens(f): return set((f.get('variant') or '').replace(' ','').split(',')) - {''}
-    packs=(("","",lambda t: not t or 'no-mac' in t),
+    packs=(("","",lambda t: not t or 'main' in t or 'no-mac' in t),
            ("-mac"," (macOS)",lambda t: not t or 'mac' in t),
            ("-mac-intel"," (macOS Intel)",lambda t: not t or 'intel' in t or 'no-mac' in t))
     for suffix,label,keep in packs:
