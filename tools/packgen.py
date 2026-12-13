@@ -40,15 +40,19 @@ def build(spec,repo):
     for rel,content in spec.get('raw',{}).items():
         os.makedirs(os.path.dirname(os.path.join(repo,rel)) or repo,exist_ok=True); open(os.path.join(repo,rel),'w').write(content)
     v=spec['versions']
-    # main pack (everyone + server; entries without variant or with "no-mac") and mac pack (entries without variant or with "mac")
-    for suffix,keep in (("",lambda f: f.get('variant') in (None,'no-mac')),("-mac",lambda f: f.get('variant') in (None,'mac'))):
+    # variant tokens (comma-separated): "no-mac" = main + mac-intel, "mac" = Apple Silicon pack, "intel" = Intel Mac pack; no variant = every pack
+    def tokens(f): return set((f.get('variant') or '').replace(' ','').split(',')) - {''}
+    packs=(("","",lambda t: not t or 'no-mac' in t),
+           ("-mac"," (macOS)",lambda t: not t or 'mac' in t),
+           ("-mac-intel"," (macOS Intel)",lambda t: not t or 'intel' in t or 'no-mac' in t))
+    for suffix,label,keep in packs:
         idx='hash-format = "sha256"\n'
-        for f in sorted([f for f in files if keep(f)],key=lambda x:x['file']):
+        for f in sorted([f for f in files if keep(tokens(f))],key=lambda x:x['file']):
             idx+=f'\n[[files]]\nfile = {tq(f["file"])}\nhash = {tq(sha(os.path.join(repo,f["file"]),"sha256"))}\n'
             if f.get('metafile'): idx+='metafile = true\n'
             if f.get('preserve'): idx+='preserve = true\n'
         open(os.path.join(repo,f'index{suffix}.toml'),'w').write(idx)
-        pack=f'name = {tq(spec["name"]+(" (macOS)" if suffix else ""))}\nauthor = "ghostrunner1"\nversion = {tq(spec["version"])}\npack-format = "packwiz:1.1.0"\n\n[index]\nfile = "index{suffix}.toml"\nhash-format = "sha256"\nhash = {tq(sha(os.path.join(repo,f"index{suffix}.toml"),"sha256"))}\n\n[versions]\nminecraft = {tq(v["minecraft"])}\nforge = {tq(v["forge"])}\n'
+        pack=f'name = {tq(spec["name"]+label)}\nauthor = "ghostrunner1"\nversion = {tq(spec["version"])}\npack-format = "packwiz:1.1.0"\n\n[index]\nfile = "index{suffix}.toml"\nhash-format = "sha256"\nhash = {tq(sha(os.path.join(repo,f"index{suffix}.toml"),"sha256"))}\n\n[versions]\nminecraft = {tq(v["minecraft"])}\nforge = {tq(v["forge"])}\n'
         open(os.path.join(repo,f'pack{suffix}.toml'),'w').write(pack)
     print('entries',len(files))
 if __name__=='__main__':

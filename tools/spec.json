@@ -1,6 +1,6 @@
 {
  "name": "JJK Create",
- "version": "0.1.21",
+ "version": "0.1.22",
  "versions": {
   "minecraft": "1.20.1",
   "forge": "47.4.28"
@@ -10,7 +10,7 @@
   "tools"
  ],
  "raw": {
-  "README.md": "# JJK Create — Forge 1.20.1\n\nСборка Cursed Fate + Create.\n\npack.toml: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack.toml\nmacOS: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac.toml\n\nГенератор: tools/packgen.py + tools/spec.json.\n"
+  "README.md": "# JJK Create — Forge 1.20.1\n\nСборка Cursed Fate + Create.\n\npack.toml: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack.toml\nmacOS (Apple Silicon, macOS 15.4+): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac.toml\nmacOS (Intel): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac-intel.toml\n\nГенератор: tools/packgen.py + tools/spec.json.\n"
  },
  "entries": [
   {
@@ -1077,7 +1077,7 @@
    "hash": "f3e4be46477d7f4c369e9f903583c2cb1a5b6403",
    "side": "client",
    "name": "Slipstream (macOS)",
-   "variant": "mac"
+   "variant": "mac,intel"
   },
   {
    "path": "mods/renderscale-2.0.0-beta.1-forge+1.20.1.jar",
@@ -1085,7 +1085,7 @@
    "hash": "12b5c402029e05558939987a8353d20b8ee6f139",
    "side": "client",
    "name": "RenderScale",
-   "variant": "mac"
+   "variant": "mac,intel"
   },
   {
    "path": "mods/mcmouser-1.20-forge-1.0.1.jar",
@@ -1093,7 +1093,7 @@
    "hash": "fc3a23e52e9450a1e50ac032ab2f41ad75e468f4",
    "side": "client",
    "name": "McMouser (macOS)",
-   "variant": "mac"
+   "variant": "mac,intel"
   },
   {
    "path": "mods/structure_layout_optimizer-forge-1.0.12.jar",

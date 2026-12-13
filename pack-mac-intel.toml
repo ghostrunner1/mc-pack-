@@ -1,0 +1,13 @@
+name = "JJK Create (macOS Intel)"
+author = "ghostrunner1"
+version = "0.1.22"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index-mac-intel.toml"
+hash-format = "sha256"
+hash = "4b930e2044044d3d422bfd8eeecfec087570c3aa936efd4083ecd1be45e987fc"
+
+[versions]
+minecraft = "1.20.1"
+forge = "47.4.28"

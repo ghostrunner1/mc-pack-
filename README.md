@@ -3,6 +3,7 @@
 Сборка Cursed Fate + Create.
 
 pack.toml: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack.toml
-macOS: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac.toml
+macOS (Apple Silicon, macOS 15.4+): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac.toml
+macOS (Intel): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac-intel.toml
 
 Генератор: tools/packgen.py + tools/spec.json.
