@@ -24,7 +24,7 @@ def build(spec,repo):
             hosted='_files/'+path
             os.makedirs(os.path.join(repo,os.path.dirname(hosted)),exist_ok=True)
             shutil.copyfile(e['local'],os.path.join(repo,hosted))
-            e=dict(e,url=RAW+hosted,hash=sha(os.path.join(repo,hosted),'sha1'))
+            e=dict(e,url=spec.get("raw_base",RAW)+hosted,hash=sha(os.path.join(repo,hosted),'sha1'))
         if 'url' in e:
             name=e.get('name',re.sub(r'\.(jar|zip)$','',fn))
             meta=os.path.join(d,re.sub(r'\.(jar|zip)$','',fn)+'.pw.toml')
@@ -52,7 +52,7 @@ def build(spec,repo):
             if f.get('metafile'): idx+='metafile = true\n'
             if f.get('preserve'): idx+='preserve = true\n'
         open(os.path.join(repo,f'index{suffix}.toml'),'w').write(idx)
-        pack=f'name = {tq(spec["name"]+label)}\nauthor = "ghostrunner1"\nversion = {tq(spec["version"])}\npack-format = "packwiz:1.1.0"\n\n[index]\nfile = "index{suffix}.toml"\nhash-format = "sha256"\nhash = {tq(sha(os.path.join(repo,f"index{suffix}.toml"),"sha256"))}\n\n[versions]\nminecraft = {tq(v["minecraft"])}\nforge = {tq(v["forge"])}\n'
+        pack=f'name = {tq(spec["name"]+label)}\nauthor = "ghostrunner1"\nversion = {tq(spec["version"])}\npack-format = "packwiz:1.1.0"\n\n[index]\nfile = "index{suffix}.toml"\nhash-format = "sha256"\nhash = {tq(sha(os.path.join(repo,f"index{suffix}.toml"),"sha256"))}\n\n[versions]\n'+"".join(f'{k} = {tq(val)}\n' for k,val in v.items())
         open(os.path.join(repo,f'pack{suffix}.toml'),'w').write(pack)
     print('entries',len(files))
 if __name__=='__main__':

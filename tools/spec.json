@@ -1,1113 +1,928 @@
 {
- "name": "JJK Create",
- "version": "0.1.23",
+ "name": "Create Aeronautics",
+ "version": "2.0.0-alpha.1",
  "versions": {
-  "minecraft": "1.20.1",
-  "forge": "47.4.28"
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.266"
  },
  "keep": [
   ".github",
   "tools"
  ],
+ "raw_base": "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/",
  "raw": {
-  "README.md": "# JJK Create — Forge 1.20.1\n\nСборка Cursed Fate + Create.\n\npack.toml: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack.toml\nmacOS (Apple Silicon, macOS 15.4+): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac.toml\nmacOS (Intel): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac-intel.toml\n\nГенератор: tools/packgen.py + tools/spec.json.\n"
+  "README.md": "# Create Aeronautics — NeoForge 1.21.1 (новая сборка, черновик)\n\nCreate + физика (Sable / Create Aeronautics). Ветка в разработке, на сервер не залита.\n\npack.toml: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/pack.toml\nmacOS (Apple Silicon, macOS 15.4+): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/pack-mac.toml\nmacOS (Intel): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/pack-mac-intel.toml\n\nГенератор: tools/packgen.py + tools/spec.json.\n"
  },
  "entries": [
   {
-   "path": "mods/cursedfate-1.0.39.jar",
-   "url": "https://cdn.modrinth.com/data/qlYgxL0E/versions/inwhvlLh/cursedfate-1.0.39.jar",
-   "hash": "dab137467b334691c7ffbaeeaeececfb94986ded",
-   "side": "both",
-   "name": "Jujutsu Kaisen: Cursed Fate"
+   "path": "mods/aeronauticscompat-1.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/aLVC5usA/versions/j10zlI9h/aeronauticscompat-1.1.3.jar",
+   "hash": "4d1aea2d6e27705e284d4603aa3422d84464e406",
+   "side": "both"
   },
   {
-   "path": "mods/hayro_baba_pro-1.5.0-forge-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/CHI5pbkh/versions/WTQq6rMn/hayro_baba_pro-1.5.0-forge-1.20.1.jar",
-   "hash": "f25aea431bb862195045fb5eed19f68b15780a95",
-   "side": "both",
-   "name": "Cursed Fate: Projection Sorcery"
+   "path": "mods/aeroworks-1.5.0.jar",
+   "url": "https://cdn.modrinth.com/data/P26k79kP/versions/6kk7ruR3/aeroworks-1.5.0.jar",
+   "hash": "0dffcd74781e2f7d0495c4aad1165eb3473476ec",
+   "side": "both"
   },
   {
-   "path": "mods/cursedperfection-1.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/g0prdWbx/versions/6I7KroMj/cursedperfection-1.0.0.jar",
-   "hash": "a062c99a100b4ad7e447305c56d3a2bad4b51b24",
-   "side": "both",
-   "name": "Cursed Perfection"
+   "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
+   "hash": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
+   "side": "both"
   },
   {
-   "path": "mods/cursedfate_auras-2.0.3.jar",
-   "url": "https://cdn.modrinth.com/data/7WD1lwNJ/versions/y5XnZkT8/cursedfate_auras-2.0.3.jar",
-   "hash": "26801d81c6a52b8945c2b0cd3e4bca762c93d026",
-   "side": "both",
-   "name": "Cursed Fate: Auras"
+   "path": "mods/architectury-13.0.12-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+   "hash": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+   "side": "both"
   },
   {
-   "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
-   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar",
-   "hash": "ca68c29d37e658d25e4281194b2b94d980268d89",
-   "side": "both",
-   "name": "Geckolib"
+   "path": "mods/azimuth-1.4.10.jar",
+   "url": "https://cdn.modrinth.com/data/RpH8tmT1/versions/dxtZVosY/azimuth-1.4.10.jar",
+   "hash": "911e255bd09a6bcb2ca85ea172d1812e0f4665f1",
+   "side": "both"
   },
   {
-   "path": "mods/kleiders_custom_renderer-7.4.3-forge-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/oaG6aa1j/versions/B0HF0jj8/kleiders_custom_renderer-7.4.3-forge-1.20.1.jar",
-   "hash": "5e1ec1f466e11d39e7ee9b1b7b05d2f1a972bd80",
-   "side": "both",
-   "name": "Kleiders Custom Renderer API"
+   "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "hash": "80bcb46057b0f7b8c0e4995f5408d894af994257",
+   "side": "client"
   },
   {
-   "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
-   "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar",
-   "hash": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a",
-   "side": "both",
-   "name": "playerAnimator"
+   "path": "mods/bits_n_bobs-2.3.5.jar",
+   "url": "https://cdn.modrinth.com/data/T8bvmqVZ/versions/g9Lmjjc5/bits_n_bobs-2.3.5.jar",
+   "hash": "50119ba6849f2b165ab692ab312dbe4867444ac0",
+   "side": "both"
   },
   {
-   "path": "mods/irons_spellbooks-1.20.1-3.16.4.jar",
-   "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/cBUZsds9/irons_spellbooks-1.20.1-3.16.4.jar",
-   "hash": "7b41fc23ef37f9fa6f1ba747e5d24dae8ac4c3ed",
-   "side": "both",
-   "name": "Iron's Spells 'n Spellbooks"
+   "path": "mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar",
+   "hash": "bc86c776779b16dec386f4b667ff46d9e2ecb88d",
+   "side": "both"
   },
   {
-   "path": "mods/Big Globe-5.3.2-MC1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/xsng1aJf/versions/PHDI0Kvp/Big%20Globe-5.3.2-MC1.20.1.jar",
-   "hash": "37c196ec5e0b99692ff496dc59a849cbb4f2da51",
-   "side": "both",
-   "name": "Big Globe"
+   "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
+   "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar",
+   "hash": "2ceb0d9284525b6cb2a214c88cf6511cab91f601",
+   "side": "both"
   },
   {
-   "path": "mods/Connector-1.0.0-beta.49+1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/u58R1TMW/versions/1MQDrKN7/Connector-1.0.0-beta.49%2B1.20.1.jar",
-   "hash": "2b167110353c0622939a674b80ae35b1ed6b5625",
-   "side": "both",
-   "name": "Sinytra Connector"
+   "path": "mods/cc-tweaked-1.21.1-forge-1.121.0.jar",
+   "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/KNdTEfUA/cc-tweaked-1.21.1-forge-1.121.0.jar",
+   "hash": "946c83390aadfe0d8077198fcf22804cee206637",
+   "side": "both"
   },
   {
-   "path": "mods/fabric-api-0.92.6+1.11.15+1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/g0MxcWXy/fabric-api-0.92.6%2B1.11.15%2B1.20.1.jar",
-   "hash": "a37689ff8da8a32f82304ea4a1011873bb4c7eca",
-   "side": "both",
-   "name": "Forgified Fabric API"
+   "path": "mods/cccbridge-mc1.21.1-v1.7.3-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/fXt291FO/versions/MKK6cYI5/cccbridge-mc1.21.1-v1.7.3-neoforge.jar",
+   "hash": "2f0df007d6ed849266a505f0854ab07f55a58b41",
+   "side": "both"
   },
   {
-   "path": "mods/mowziesmobs-1.8.2.jar",
-   "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/acYEfsJa/mowziesmobs-1.8.2.jar",
-   "hash": "25ffcd175cc03650e38e60d3cb7b3e038d9d3345",
-   "side": "both",
-   "name": "Mowzie's Mobs"
+   "path": "mods/Chunky-NeoForge-1.4.23.jar",
+   "url": "https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar",
+   "hash": "ab0c74743a653020fe2dfc4986b43e893947f3e9",
+   "side": "server"
   },
   {
-   "path": "mods/born_in_chaos_[Forge]1.20.1_1.7.5.jar",
-   "url": "https://cdn.modrinth.com/data/1kcHy4de/versions/8wmEhUSt/born_in_chaos_%5BForge%5D1.20.1_1.7.5.jar",
-   "hash": "4d616e1ccef4c55e14b04ca63228d826f4fdda5e",
-   "side": "both",
-   "name": "Born in Chaos"
+   "path": "mods/climbable_ropes-2.2.3.jar",
+   "url": "https://cdn.modrinth.com/data/jImqv1M5/versions/MQNJGin9/climbable_ropes-2.2.3.jar",
+   "hash": "33c67a1602e84f23fc9e54786738b2110df93d27",
+   "side": "both"
   },
   {
-   "path": "mods/big-globe-born-in-chaos-compatibility-1.0.2.jar",
-   "url": "https://cdn.modrinth.com/data/hHoUi04V/versions/dJqPTJvi/big-globe-born-in-chaos-compatibility-1.0.2.jar",
-   "hash": "0f81b5dc0ce2ad331c787a19887f458e44375f60",
-   "side": "both",
-   "name": "Big Globe - Born In Chaos Compatibility"
+   "path": "mods/cloth-config-15.0.166-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
+   "hash": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+   "side": "client"
   },
   {
-   "path": "mods/eternal_hunts-0.1.0.jar",
-   "url": "https://cdn.modrinth.com/data/Nm28WokL/versions/qrRmyUiD/eternal_hunts-0.1.0.jar",
-   "hash": "cebe05c6755165299d1ba614ef603fa597eecb74",
-   "side": "both",
-   "name": "Eternal Hunts [Cataclysm & Mowzie's Mobs & Born in Chaos]"
+   "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+   "hash": "fa2576297c7bd12b28aa7070e8141792bd66da4c",
+   "side": "both"
   },
   {
-   "path": "mods/deeperdarker-forge-1.20.1-1.3.3.jar",
-   "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/e2oirgc2/deeperdarker-forge-1.20.1-1.3.3.jar",
-   "hash": "12f95fa85c62123140d1962702a97a3bb746bbf5",
-   "side": "both",
-   "name": "Deeper and Darker"
+   "path": "mods/colorwheel-neoforge-1.3.3+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/BzHgFoGz/versions/jDPIQMH7/colorwheel-neoforge-1.3.3%2Bmc1.21.1.jar",
+   "hash": "e23a8b2ca78420b438d48a945c9e9e5ae4351f65",
+   "side": "client"
   },
   {
-   "path": "mods/graveyard-FORGE-4.0.1+mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/U1jdQuSf/versions/MSk4YVNp/graveyard-FORGE-4.0.1%2Bmc1.20.1.jar",
-   "hash": "e11d7055d8bfab6ea477e1f61b7252fa8ef04b68",
-   "side": "both",
-   "name": "The Graveyard (Forge)"
+   "path": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
+   "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar",
+   "hash": "64b06920d5af018ae39f95fb32543e25f620e093",
+   "side": "client"
   },
   {
-   "path": "mods/citadel-2.6.3-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/jJfV67b1/versions/lTAAe4sZ/citadel-2.6.3-1.20.1.jar",
-   "hash": "fb0b1fa96ce28e4be77b38ad95d83c3da7ec8316",
-   "side": "both",
-   "name": "Citadel"
+   "path": "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/zLlVJXf0/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar",
+   "hash": "020a921b43794bb2172d48a5e6ec4a4f56a681b9",
+   "side": "both"
   },
   {
-   "path": "mods/curios-forge-5.14.1+1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar",
-   "hash": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
-   "side": "both",
-   "name": "Curios API"
+   "path": "mods/corpse-neoforge-1.21.1-1.1.22.jar",
+   "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/SElnDbg1/corpse-neoforge-1.21.1-1.1.22.jar",
+   "hash": "0d73e082e4d5c0f185aa8030bcefb68c259d1107",
+   "side": "both"
   },
   {
-   "path": "mods/create-1.20.1-6.0.8.jar",
-   "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar",
-   "hash": "b13d912b9247a38d66d11598c121442585a1c1e9",
-   "side": "both",
-   "name": "Create"
+   "path": "mods/create-1.21.1-6.0.10.jar",
+   "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar",
+   "hash": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+   "side": "both"
   },
   {
-   "path": "mods/createaddition-1.20.1-1.3.3.jar",
-   "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/9LgyB6Yb/createaddition-1.20.1-1.3.3.jar",
-   "hash": "c7d464c451fdc2979bc29a67d7eec2a30858af12",
-   "side": "both",
-   "name": "Create Crafts & Additions"
+   "path": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+   "url": "https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+   "hash": "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3",
+   "side": "both"
   },
   {
-   "path": "mods/create-new-age-1.2.0+forge-mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/FTeXqI9v/versions/7vnwbouk/create-new-age-1.2.0%2Bforge-mc1.20.1.jar",
-   "hash": "d84322b22219888a55ad0520150ad3ef784d208a",
-   "side": "both",
-   "name": "Create: New Age"
+   "path": "mods/create-aeronautics-rechiseled-compat-1.21.1-1.2.2.jar",
+   "url": "https://cdn.modrinth.com/data/ub0jAGhg/versions/b6O6XLL6/create-aeronautics-rechiseled-compat-1.21.1-1.2.2.jar",
+   "hash": "80083f94d278ddba23d43a92cd8a0de584a5a087",
+   "side": "both"
   },
   {
-   "path": "mods/create_ultimate_factory-2.2.4-forge-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/N9QToVpw/versions/PYJJQvb8/create_ultimate_factory-2.2.4-forge-1.20.1.jar",
-   "hash": "10f24a41f17d7d2fe8925548a5014074c7c2900a",
-   "side": "both",
-   "name": "Create: Ultimate Factory"
+   "path": "mods/create-central-kitchen-2.6.2b.jar",
+   "url": "https://cdn.modrinth.com/data/btq68HMO/versions/qZxkZR8W/create-central-kitchen-2.6.2b.jar",
+   "hash": "796355e592455c84c4eee8b7cd998734a9500c0d",
+   "side": "both"
   },
   {
-   "path": "mods/createoreexcavation-1.20-1.6.6.jar",
-   "url": "https://cdn.modrinth.com/data/ResbpANg/versions/J3rjB9Lq/createoreexcavation-1.20-1.6.6.jar",
-   "hash": "d9a7a2298bfe79ce9cdbaebf22e58454414105eb",
-   "side": "both",
-   "name": "Create Ore Excavation"
+   "path": "mods/create-confectionery1.21.1_v1.1.3b.jar",
+   "url": "https://cdn.modrinth.com/data/WPE5gRs9/versions/ndnETBEN/create-confectionery1.21.1_v1.1.3b.jar",
+   "hash": "47e235efa862c5cbea53fdf8346d4c499674defa",
+   "side": "both"
   },
   {
-   "path": "mods/create_power_loader-2.0.3-mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/wPQ6GgFE/versions/gQuz8jcV/create_power_loader-2.0.3-mc1.20.1.jar",
-   "hash": "6b638fb67730d8429ec64fb43e20ad651f2e49b6",
-   "side": "both",
-   "name": "Create: Power Loader"
+   "path": "mods/create-enchantment-industry-2.4.2.jar",
+   "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/qUpvzZ83/create-enchantment-industry-2.4.2.jar",
+   "hash": "4ad5c181c805a548e15892500b07c0c0f88f0734",
+   "side": "both"
   },
   {
-   "path": "mods/create_factory_logistics-1.20.1-1.4.7.jar",
-   "url": "https://cdn.modrinth.com/data/QMGO17gm/versions/cFuYsO3r/create_factory_logistics-1.20.1-1.4.7.jar",
-   "hash": "bf67707d1645197f27cd9a4abea13159fa0fef1e",
-   "side": "both",
-   "name": "Create Factory Logistics"
+   "path": "mods/create-extended-wrenches-1.21.1-2.0.2.jar",
+   "url": "https://cdn.modrinth.com/data/WNRCHiE5/versions/g0PyoRas/create-extended-wrenches-1.21.1-2.0.2.jar",
+   "hash": "fbb77bc688c8ec0d9d2bccb6e6e31b0b8600a927",
+   "side": "both"
   },
   {
-   "path": "mods/create_pattern_schematics-1.3.3.jar",
-   "url": "https://cdn.modrinth.com/data/cpqKG67r/versions/Rfwgb1aK/create_pattern_schematics-1.3.3.jar",
-   "hash": "54ad9320a644dbcde87118e82a6dfcc81cd4757b",
-   "side": "both",
-   "name": "Create: Pattern Schematics"
+   "path": "mods/create-integrated-farming-1.4.4.jar",
+   "url": "https://cdn.modrinth.com/data/9k1pAsfR/versions/3WTN4xaW/create-integrated-farming-1.4.4.jar",
+   "hash": "5d20fe07527602f1475a26e387d32c813cba71a7",
+   "side": "both"
+  },
+  {
+   "path": "mods/create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/FTeXqI9v/versions/IwtuwMZy/create-new-age-1.2.0%2Bneoforge-mc1.21.1.jar",
+   "hash": "849df57070ffa75c2446b9c460d03f6b49fa089e",
+   "side": "both"
+  },
+  {
+   "path": "mods/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar",
+   "url": "https://cdn.modrinth.com/data/aq9qUUQG/versions/jsZVY2a0/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar",
+   "hash": "20b78216fcc33c0b3e7fc4b572c7d3c0cb07a26c",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_aeronautics_transmission_linkage-0.2.9.jar",
+   "url": "https://cdn.modrinth.com/data/Y1dq5ioE/versions/WoUjC6d4/create_aeronautics_transmission_linkage-0.2.9.jar",
+   "hash": "408317e1fe8b44512007df662a342888acf67871",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_avionics-neoforge-1.21.1-0.7.0.jar",
+   "url": "https://cdn.modrinth.com/data/h4nsLvjf/versions/5ONoEedX/create_avionics-neoforge-1.21.1-0.7.0.jar",
+   "hash": "47c260cb1536ab85410241f89c0127ec060898c6",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_connected-1.3.4-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/nu0SRAzo/create_connected-1.3.4-mc1.21.1.jar",
+   "hash": "62d5040bc2411dda50b09187d721388255b285a1",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_cultivation-0.1.6.jar",
+   "url": "https://cdn.modrinth.com/data/U49XmbvZ/versions/KU7u7TtF/create_cultivation-0.1.6.jar",
+   "hash": "3184d689a572af8146bbcb364aa86246999a6b87",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_factory_logistics-1.21.1-1.6.1-all.jar",
+   "url": "https://cdn.modrinth.com/data/QMGO17gm/versions/6lav8Nc5/create_factory_logistics-1.21.1-1.6.1-all.jar",
+   "hash": "4bc1f1a2241e37152e19143f86843837827c0a7c",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_pattern_schematics-2.0.10.jar",
+   "url": "https://cdn.modrinth.com/data/cpqKG67r/versions/VSJhIkG2/create_pattern_schematics-2.0.10.jar",
+   "hash": "e3dea574c3b3d590444796a42e8f7456280b1063",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_power_loader-2.0.5-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/wPQ6GgFE/versions/3Y4r0ItR/create_power_loader-2.0.5-mc1.21.1.jar",
+   "hash": "5bd3ecef6fc66985e6fdf416706c98fb774ba03d",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_submarine-3.4.8.jar",
+   "url": "https://cdn.modrinth.com/data/mva5q4qZ/versions/ZL3n46XL/create_submarine-3.4.8.jar",
+   "hash": "5c1ae9efd408e8be0d373b36e37a0416ba4b2a19",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/N9QToVpw/versions/AEMRNsNS/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
+   "hash": "ed0ff71df9bfe3b66b97c51a2834031084300a65",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_winery-2.0.3-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/zBuk6egG/versions/mbnef0lU/create_winery-2.0.3-neoforge-1.21.1.jar",
+   "hash": "cc655c9e7a4f35587c72ee1a821b49f51e8d110e",
+   "side": "both"
+  },
+  {
+   "path": "mods/createaddition-1.7.2.jar",
+   "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar",
+   "hash": "8e7158d3144b1ee97e58092fe006675b0e09f6d8",
+   "side": "both"
+  },
+  {
+   "path": "mods/createautomatics-1.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/UEmUkPnV/versions/UggaJy6l/createautomatics-1.0.1.jar",
+   "hash": "988feb5e8eca8457657f3b3379f8c9ec8965514a",
+   "side": "both"
+  },
+  {
+   "path": "mods/createcafe-1.4.3.jar",
+   "url": "https://cdn.modrinth.com/data/O3hKBfwC/versions/5CZzXBed/createcafe-1.4.3.jar",
+   "hash": "2a9fe857d415bacae3635b19b01e0f5897d15bc7",
+   "side": "both"
+  },
+  {
+   "path": "mods/createdeco-2.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar",
+   "hash": "93d9eff58b46c6953e907d071e6be4e3ce07be38",
+   "side": "both"
   },
   {
    "path": "mods/CreateDragonsPlus-1.11.9.jar",
-   "url": "https://cdn.modrinth.com/data/dzb1a5WV/versions/eMalpJtP/CreateDragonsPlus-1.11.9.jar",
-   "hash": "cb249347ad15914619a81371b4cfa35f74f575ed",
-   "side": "both",
-   "name": "Create: Dragons Plus"
-  },
-  {
-   "path": "mods/create_connected-1.2.4-mc1.20.1-all.jar",
-   "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/WVKJEmNH/create_connected-1.2.4-mc1.20.1-all.jar",
-   "hash": "d3146ba73db1f28517e0f4eaf6cc277662322336",
-   "side": "both",
-   "name": "Create: Connected"
-  },
-  {
-   "path": "mods/bits_n_bobs-0.0.41.jar",
-   "url": "https://cdn.modrinth.com/data/T8bvmqVZ/versions/KhetYQ7p/bits_n_bobs-0.0.41.jar",
-   "hash": "2751db3792cdcc1aba598ed1b7d4c07e579815e9",
-   "side": "both",
-   "name": "Create: Bits 'n' Bobs"
-  },
-  {
-   "path": "mods/create-extended-wrenches-1.20.1-2.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/WNRCHiE5/versions/xQaVq4qA/create-extended-wrenches-1.20.1-2.0.0.jar",
-   "hash": "e2f488c52c81fb9f83cb1861bb362ed060b89c98",
-   "side": "both",
-   "name": "Create: Extended Wrenches"
-  },
-  {
-   "path": "mods/creategoggles-1.20.1-6.1.1-[FORGE].jar",
-   "url": "https://cdn.modrinth.com/data/L1RT5SJc/versions/Nc2Ag5HT/creategoggles-1.20.1-6.1.1-%5BFORGE%5D.jar",
-   "hash": "b4c33c5aef3af53d3bd2074034c6c011789eef65",
-   "side": "both",
-   "name": "Create Goggles"
-  },
-  {
-   "path": "mods/tfmg-1.0.2f.jar",
-   "url": "https://cdn.modrinth.com/data/USgVjXsk/versions/ZNOx0jhg/tfmg-1.0.2f.jar",
-   "hash": "48e6b058f0d515cbb0e673d823e6e4042f9b1d37",
-   "side": "both",
-   "name": "Create: The Factory Must Grow"
-  },
-  {
-   "path": "mods/Steam_Rails-1.7.3+forge-mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/ZzjhlDgM/versions/7Uk6lWkU/Steam_Rails-1.7.3%2Bforge-mc1.20.1.jar",
-   "hash": "5f904126d942cdbd272a5254ec6145851e5e1e7a",
-   "side": "both",
-   "name": "Create: Steam 'n' Rails"
-  },
-  {
-   "path": "mods/createbigcannons-5.11.4-mc.1.20.1-forge.jar",
-   "url": "https://cdn.modrinth.com/data/GWp4jCJj/versions/ZRgu5o3x/createbigcannons-5.11.4-mc.1.20.1-forge.jar",
-   "hash": "d9be0ace572fe54be904da1bb0b0cc8711db3b70",
-   "side": "both",
-   "name": "Create Big Cannons"
-  },
-  {
-   "path": "mods/createdeco-2.0.3-1.20.1-forge.jar",
-   "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/e9gaSRMd/createdeco-2.0.3-1.20.1-forge.jar",
-   "hash": "54c8ad5686b846310bca9e69982a455e668dede3",
-   "side": "both",
-   "name": "Create Deco"
-  },
-  {
-   "path": "mods/copycats-3.0.10+mc.1.20.1-forge.jar",
-   "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/LlMxIysb/copycats-3.0.10%2Bmc.1.20.1-forge.jar",
-   "hash": "939d4ca4ac42b93c05a5fb92e629fb8cff060dc9",
-   "side": "both",
-   "name": "Create: Copycats+"
-  },
-  {
-   "path": "mods/createframed-1.7.1.jar",
-   "url": "https://cdn.modrinth.com/data/15fFZ3f4/versions/k1du8nDj/createframed-1.7.1.jar",
-   "hash": "2751ff7b421f12ea8da28e0169bb1db2f08f8b40",
-   "side": "both",
-   "name": "Create: Framed"
-  },
-  {
-   "path": "mods/interiors-1.20.1-forge-0.6.0.jar",
-   "url": "https://cdn.modrinth.com/data/r4Knci2k/versions/3Gpm5qDT/interiors-1.20.1-forge-0.6.0.jar",
-   "hash": "3371c5ab69a1169f74bee7ab6349bc0f5d6e69bb",
-   "side": "both",
-   "name": "Create: Interiors"
-  },
-  {
-   "path": "mods/rechiseledcreate-1.1.1-forge-mc1.20.jar",
-   "url": "https://cdn.modrinth.com/data/E6867niZ/versions/y67Ftzhj/rechiseledcreate-1.1.1-forge-mc1.20.jar",
-   "hash": "e5b7ac2e58ef763d67ff9ab1c3a455707b77be50",
-   "side": "both",
-   "name": "Rechiseled: Create"
-  },
-  {
-   "path": "mods/sliceanddice-forge-3.6.0.jar",
-   "url": "https://cdn.modrinth.com/data/GmjmRQ0A/versions/KWLI8Ng7/sliceanddice-forge-3.6.0.jar",
-   "hash": "a4e47dbf4382ebe092b6c2cb71919e412b456d84",
-   "side": "both",
-   "name": "Create Slice & Dice"
-  },
-  {
-   "path": "mods/create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar",
-   "url": "https://cdn.modrinth.com/data/btq68HMO/versions/jMB94kRJ/create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar",
-   "hash": "0b086193c1df819730ca6c06d5de3c7a8ed3b4f3",
-   "side": "both",
-   "name": "Create: Central Kitchen"
-  },
-  {
-   "path": "mods/garnished-2.1.7.c+1.20.1-neoforged.jar",
-   "url": "https://cdn.modrinth.com/data/6e2SlzR4/versions/8juNVSLp/garnished-2.1.7.c%2B1.20.1-neoforged.jar",
-   "hash": "e3e1a01d7e8d3b927c8cc087c9d1b86025613df9",
-   "side": "both",
-   "name": "Create: Garnished"
-  },
-  {
-   "path": "mods/createcafe-1.3-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/O3hKBfwC/versions/2AcLaHRq/createcafe-1.3-1.20.1.jar",
-   "hash": "7e3070e7793143e36144792d46a9475dc1ede8ce",
-   "side": "both",
-   "name": "Create Cafe"
-  },
-  {
-   "path": "mods/create-confectionery1.20.1_v1.1.3.jar",
-   "url": "https://cdn.modrinth.com/data/WPE5gRs9/versions/3AaYpdLZ/create-confectionery1.20.1_v1.1.3.jar",
-   "hash": "0c9d9bf97c3eae00d45f71c1132c09c27c7c3353",
-   "side": "both",
-   "name": "Create Confectionery"
-  },
-  {
-   "path": "mods/create_winery-2.0.3-forge-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/zBuk6egG/versions/5H926JU3/create_winery-2.0.3-forge-1.20.1.jar",
-   "hash": "b1a25114dc32c4e9197f18a2c53bbe2203c6f1c1",
-   "side": "both",
-   "name": "Create: Winery"
-  },
-  {
-   "path": "mods/farmersrespite-1.20.1-2.1.2.jar",
-   "url": "https://cdn.modrinth.com/data/fasdaXH5/versions/kucmCxP0/farmersrespite-1.20.1-2.1.2.jar",
-   "hash": "9ae5bc246cb1a8f3573ab685a4e9ddfaf869e2de",
-   "side": "both",
-   "name": "Farmer's Respite"
-  },
-  {
-   "path": "mods/create_enchantment_industry-1.4.1-for-create-6.0.8.jar",
-   "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/caLmFTZ1/create_enchantment_industry-1.4.1-for-create-6.0.8.jar",
-   "hash": "253b76be7c97bd658d709c0a7418b8bca43c1221",
-   "side": "both",
-   "name": "Create: Enchantment Industry"
-  },
-  {
-   "path": "mods/CreateNumismatics-1.1.0+forge-mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/Jdbbtt0i/versions/OYnlR0GB/CreateNumismatics-1.1.0%2Bforge-mc1.20.1.jar",
-   "hash": "3072ba4530ab590b81265dfa6e58da3dcb58f929",
-   "side": "both",
-   "name": "Create: Numismatics"
-  },
-  {
-   "path": "mods/dynamicvillage-v0.4-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/YCPmkFAm/versions/IuAUxMSk/dynamicvillage-v0.4-1.20.1.jar",
-   "hash": "50286eccc1f5ace423fe3e334f2f33cd73892101",
-   "side": "both",
-   "name": "Create: Dynamic Village"
-  },
-  {
-   "path": "mods/createproximity-forge-2.0.0+mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/xUAwyqU0/versions/4zdinRmf/createproximity-forge-2.0.0%2Bmc1.20.1.jar",
-   "hash": "7561f1d92a56f3e464de630edd3007e3cb223a9d",
-   "side": "both",
-   "name": "Create: Proximity"
-  },
-  {
-   "path": "mods/create-stuff-additions_forge-1.20.1_v2.1.5a.jar",
-   "url": "https://cdn.modrinth.com/data/aq9qUUQG/versions/OVWuXdC3/create-stuff-additions_forge-1.20.1_v2.1.5a.jar",
-   "hash": "2f927d118474ee88753a9def7a5d371932f84c07",
-   "side": "both",
-   "name": "Create Stuff 'N Additions"
-  },
-  {
-   "path": "mods/sophisticatedbackpackscreateintegration-1.20.1-0.1.13.193.jar",
-   "url": "https://cdn.modrinth.com/data/s85zLEDe/versions/E16cU80t/sophisticatedbackpackscreateintegration-1.20.1-0.1.13.193.jar",
-   "hash": "fb6188627fe848157a627317c6eba223b23c29ef",
-   "side": "both",
-   "name": "Sophisticated Backpacks Create Integration"
-  },
-  {
-   "path": "mods/sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar",
-   "url": "https://cdn.modrinth.com/data/MJ0hdevs/versions/sER8pvs8/sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar",
-   "hash": "2b572420eb8f03c48da98d3d017d92304ed08182",
-   "side": "both",
-   "name": "Sophisticated Storage Create Integration"
-  },
-  {
-   "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
-   "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
-   "hash": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
-   "side": "client",
-   "name": "Complementary Shaders - Reimagined"
-  },
-  {
-   "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
-   "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
-   "hash": "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5",
-   "side": "client",
-   "name": "Complementary Shaders - Unbound"
-  },
-  {
-   "path": "mods/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/I156ee3A/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
-   "hash": "d27524e85bed0f0af83c03be46f9ca3eb02a1be9",
-   "side": "client",
-   "name": "Sodium Dynamic Lights"
-  },
-  {
-   "path": "mods/radiantgear-forge-2.2.0+1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/AtT9wm5O/versions/dQfDugX5/radiantgear-forge-2.2.0%2B1.20.1.jar",
-   "hash": "525b3ebccece23ed6bf4945a1c054c21599fc083",
-   "side": "client",
-   "name": "Radiant Gear"
-  },
-  {
-   "path": "mods/particular-1.20.1-Forge-1.6.2.jar",
-   "url": "https://cdn.modrinth.com/data/pYFUU6cq/versions/6DSHr27W/particular-1.20.1-Forge-1.6.2.jar",
-   "hash": "ac3121f0bc4a19a12e6c18bc445a4e9461477846",
-   "side": "both",
-   "name": "Particular ✨ Reforged"
-  },
-  {
-   "path": "mods/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/fM515JnW/versions/YOYpWGZg/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
-   "hash": "61f0bcbfd404de4aeb0627b5b83a72d069fb1825",
-   "side": "client",
-   "name": "AmbientSounds"
-  },
-  {
-   "path": "mods/CameraOverhaul-v2.1.2-forge+mc[1.20-1.20.5].jar",
-   "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/Apl3bbtA/CameraOverhaul-v2.1.2-forge%2Bmc%5B1.20-1.20.5%5D.jar",
-   "hash": "2b9e4499b00449e670a9dd399dddbb9cd7c0e531",
-   "side": "client",
-   "name": "Camera Overhaul"
-  },
-  {
-   "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
-   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar",
-   "hash": "b937806f542099faf1b8df9b88ab425158a55183",
-   "side": "both",
-   "name": "Just Enough Items (JEI)"
-  },
-  {
-   "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
-   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar",
-   "hash": "d08e64e66521d69e083c8525f1fc507f1c202384",
-   "side": "both",
-   "name": "Jade 🔍"
-  },
-  {
-   "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
-   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar",
-   "hash": "81919356f84eab14258db98924b66c3c38e372b1",
-   "side": "both",
-   "name": "AppleSkin"
-  },
-  {
-   "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
-   "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
-   "hash": "d751153e722a4e014691c83f39f5b07c6ec5333c",
-   "side": "client",
-   "name": "Mouse Tweaks"
-  },
-  {
-   "path": "mods/Controlling-forge-1.20.1-12.0.2.jar",
-   "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/LH6Bi6Am/Controlling-forge-1.20.1-12.0.2.jar",
-   "hash": "6195a3d1464f8fb641d7e165163aea1a857ce08e",
-   "side": "client",
-   "name": "Controlling"
-  },
-  {
-   "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
-   "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/PM9yAW1G/Searchables-forge-1.20.1-1.0.3.jar",
-   "hash": "5b976f6e76ec74cdef21865e31f56bcb11558db7",
-   "side": "client",
-   "name": "Searchables"
-  },
-  {
-   "path": "mods/polymorph-forge-0.49.11+1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/5lNATnbO/polymorph-forge-0.49.11%2B1.20.1.jar",
-   "hash": "4f464a183a2df82978c3f6cf55e714bde694af68",
-   "side": "both",
-   "name": "Polymorph"
-  },
-  {
-   "path": "mods/xaerominimap-forge-1.20.1-26.6.0.jar",
-   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar",
-   "hash": "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa",
-   "side": "both",
-   "name": "Xaero's Minimap"
-  },
-  {
-   "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
-   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar",
-   "hash": "6715c1d3758a3805589d82c41dc581537fe185cd",
-   "side": "both",
-   "name": "Xaero's World Map"
-  },
-  {
-   "path": "mods/carryon-forge-1.20.1-2.1.2.7.jar",
-   "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/edGQD16r/carryon-forge-1.20.1-2.1.2.7.jar",
-   "hash": "9999714ca3dd2f2401f0396ca44f3b27c3784c4f",
-   "side": "both",
-   "name": "Carry On"
-  },
-  {
-   "path": "mods/Clumps-forge-1.20.1-12.0.0.4.jar",
-   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar",
-   "hash": "8809c7aa6c71389e9c59abfe5def52c1cb8d4f1c",
-   "side": "both",
-   "name": "Clumps"
-  },
-  {
-   "path": "mods/corpse-forge-1.20.1-1.0.23.jar",
-   "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar",
-   "hash": "78a776f057588a84a86c57dbe376b9b26f69f2c4",
-   "side": "both",
-   "name": "Corpse"
-  },
-  {
-   "path": "mods/modernfix-forge-5.28.9+mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar",
-   "hash": "3bc9424f39067142bea6852c33cd6e88d8e9adf9",
-   "side": "both",
-   "name": "ModernFix"
-  },
-  {
-   "path": "mods/ferritecore-6.0.1-forge.jar",
-   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
-   "hash": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
-   "side": "both",
-   "name": "FerriteCore"
-  },
-  {
-   "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
-   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
-   "hash": "9eacd407b7dea636d375dc47335d92f616484ea2",
-   "side": "client",
-   "name": "ImmediatelyFast"
-  },
-  {
-   "path": "mods/entityculling-forge-1.12.2-mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar",
-   "hash": "f8f6564ad5a3861fbf6751438e8fd830c3da88d9",
-   "side": "client",
-   "name": "Entity Culling"
-  },
-  {
-   "path": "mods/BadOptimizations-3.0.1-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/o0bSalN4/BadOptimizations-3.0.1-1.20.1.jar",
-   "hash": "959ca433a73c221422109a0dd02fd0a6ec75fd3a",
-   "side": "client",
-   "name": "BadOptimizations"
-  },
-  {
-   "path": "mods/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
-   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/EjdIWWqG/dynamic-fps-3.11.4%2Bminecraft-1.20.0-forge.jar",
-   "hash": "43b3e0766a9e7a30651cc01756476657b865b7a2",
-   "side": "client",
-   "name": "Dynamic FPS"
-  },
-  {
-   "path": "mods/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
-   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/6UnEfsRQ/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
-   "hash": "5447c4716571bfdba817c85278a9ce0d411573ec",
-   "side": "client",
-   "variant": "main",
-   "name": "Distant Horizons"
-  },
-  {
-   "path": "mods/skinlayers3d-forge-1.11.4-mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/6NG8MGVh/skinlayers3d-forge-1.11.4-mc1.20.1.jar",
-   "hash": "7091528b7228e12602e097afa14f34629067afaf",
-   "side": "client",
-   "name": "3D Skin Layers"
-  },
-  {
-   "path": "mods/entity_texture_features-7.2.8-1.20.1-forge.jar",
-   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/8746skVG/entity_texture_features-7.2.8-1.20.1-forge.jar",
-   "hash": "eb22661b5f1c25b6d61270120793aadc92966861",
-   "side": "client",
-   "name": "[ETF] Entity Texture Features"
-  },
-  {
-   "path": "mods/entity_model_features-3.3.15-1.20.1-forge.jar",
-   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/brOw5TUQ/entity_model_features-3.3.15-1.20.1-forge.jar",
-   "hash": "0906b9e3ceff211bfe4678b92e28877128d373ec",
-   "side": "client",
-   "name": "[EMF] Entity Model Features"
-  },
-  {
-   "path": "mods/fallingleaves-1.20.1-2.1.2.jar",
-   "url": "https://cdn.modrinth.com/data/2JAUNCL4/versions/j5eND1ZA/fallingleaves-1.20.1-2.1.2.jar",
-   "hash": "b890536f44a5c0a49f2b1f4af91c17d948b4ef4d",
-   "side": "client",
-   "name": "Falling Leaves (NeoForge/Forge)"
-  },
-  {
-   "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
-   "hash": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
-   "side": "client",
-   "name": "Embeddium"
-  },
-  {
-   "path": "mods/oculus-mc1.20.1-1.8.0.jar",
-   "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
-   "hash": "984f774e71790deaec674c7587bd24e0711871b2",
-   "side": "client",
-   "name": "Oculus"
-  },
-  {
-   "path": "mods/canary-mc1.20.1-0.3.3.jar",
-   "url": "https://cdn.modrinth.com/data/qa2H4BS9/versions/lauzXB0n/canary-mc1.20.1-0.3.3.jar",
-   "hash": "898abd9e337ef1c677ce93f5589497a09c7e9850",
-   "side": "both",
-   "name": "Canary"
-  },
-  {
-   "path": "mods/mcw-doors-1.1.5-mc1.20.1forge.jar",
-   "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/n8BlIUm3/mcw-doors-1.1.5-mc1.20.1forge.jar",
-   "hash": "fe6a9eb2fbc78300a6286fd25854c9f087e689a6",
-   "side": "both",
-   "name": "Macaw's Doors"
-  },
-  {
-   "path": "mods/mcw-roofs-2.3.2-mc1.20.1forge.jar",
-   "url": "https://cdn.modrinth.com/data/B8jaH3P1/versions/31e80GhE/mcw-roofs-2.3.2-mc1.20.1forge.jar",
-   "hash": "2b02beb2bd177aa695dc6fc030fc3bb230ca96b1",
-   "side": "both",
-   "name": "Macaw's Roofs"
-  },
-  {
-   "path": "mods/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
-   "url": "https://cdn.modrinth.com/data/C7I0BCni/versions/SSIlzrPf/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
-   "hash": "214da89b2153d496343bde8626283975e358edbd",
-   "side": "both",
-   "name": "Macaw's Windows"
-  },
-  {
-   "path": "mods/mcw-bridges-3.1.2-mc1.20.1forge.jar",
-   "url": "https://cdn.modrinth.com/data/GURcjz8O/versions/KImk0Oo1/mcw-bridges-3.1.2-mc1.20.1forge.jar",
-   "hash": "24f30313977ec61520a2adab321188b51c208d16",
-   "side": "both",
-   "name": "Macaw's Bridges"
-  },
-  {
-   "path": "mods/handcrafted-forge-1.20.1-3.0.6.jar",
-   "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/N7wZwOFy/handcrafted-forge-1.20.1-3.0.6.jar",
-   "hash": "f1b9a009529134c736c59d6d192d53a4a25e5e5f",
-   "side": "both",
-   "name": "Handcrafted"
-  },
-  {
-   "path": "mods/supplementaries-1.20-3.1.45-forge.jar",
-   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/geO7x6Vi/supplementaries-1.20-3.1.45-forge.jar",
-   "hash": "cca362c149570e3926aac82be199d66aaf94928a",
-   "side": "both",
-   "name": "Supplementaries"
-  },
-  {
-   "path": "mods/rechiseled-1.2.6-forge-mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/B0g2vT6l/versions/H9XQzWIp/rechiseled-1.2.6-forge-mc1.20.1.jar",
-   "hash": "21d490e6aa8ba2ac7fad315d937b0b8f21b8c639",
-   "side": "both",
-   "name": "Rechiseled"
-  },
-  {
-   "path": "mods/effortless-1.20.1-3.4.0.jar",
-   "url": "https://cdn.modrinth.com/data/EF68hjiy/versions/OswWvyth/effortless-1.20.1-3.4.0.jar",
-   "hash": "22be4fe3debadc2f55f36a2a27c5f1ea6d9f7736",
-   "side": "both",
-   "name": "Effortless Structure"
-  },
-  {
-   "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
-   "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar",
-   "hash": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
-   "side": "both",
-   "name": "Farmer's Delight"
-  },
-  {
-   "path": "mods/BrewinAndChewin-1.20.1-3.2.1.jar",
-   "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/9myDFPCD/BrewinAndChewin-1.20.1-3.2.1.jar",
-   "hash": "b11a91386ef9da2569b69fd4c229b1c31dcc2eb9",
-   "side": "both",
-   "name": "Brewin' And Chewin'"
-  },
-  {
-   "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
-   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
-   "hash": "944b4673bcab118f411d050b2cd6b693262bb664",
-   "side": "both",
-   "name": "Sound Physics Remastered"
-  },
-  {
-   "path": "mods/naturalist-5.0pre2+forge-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/LbtmTtvK/naturalist-5.0pre2%2Bforge-1.20.1.jar",
-   "hash": "e0ddee72643c92f2b4754fa4d24c16d79eba343a",
-   "side": "both",
-   "name": "Naturalist"
-  },
-  {
-   "path": "mods/crittersandcompanions-forge-1.20.1-2.7.1.jar",
-   "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/HurxN6RE/crittersandcompanions-forge-1.20.1-2.7.1.jar",
-   "hash": "914802e55d21ffb6221875e47838f8175bc28f2f",
-   "side": "both",
-   "name": "Critters and Companions"
-  },
-  {
-   "path": "mods/spark-1.10.53-forge.jar",
-   "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar",
-   "hash": "231fb325368c0660954f47bfb03493f5246fa4d1",
-   "side": "both",
-   "name": "spark"
-  },
-  {
-   "path": "mods/ThirstWasTaken-1.20.1-1.4.0.jar",
-   "url": "https://cdn.modrinth.com/data/iUheEnjm/versions/v0d2UK5F/ThirstWasTaken-1.20.1-1.4.0.jar",
-   "hash": "de1c5adad2a77c7f6e168f2df6e7b82d9c3db719",
-   "side": "both",
-   "name": "Thirst Was Taken"
-  },
-  {
-   "path": "mods/The-Hordes-1.20.1-1.6.3i-all.jar",
-   "url": "https://cdn.modrinth.com/data/O3HDffUR/versions/WMyMpstF/The-Hordes-1.20.1-1.6.3i-all.jar",
-   "hash": "cb28f5be21577618c05cef203b1eb06ecddb3cb1",
-   "side": "both",
-   "name": "The Hordes"
-  },
-  {
-   "path": "mods/zombieawareness-1.20.1-1.13.1.jar",
-   "url": "https://cdn.modrinth.com/data/mMTOWOaA/versions/vmo9rLxO/zombieawareness-1.20.1-1.13.1.jar",
-   "hash": "173c30c8918da57be9398b3687ea19a81455c2c1",
-   "side": "both",
-   "name": "Zombie Awareness"
-  },
-  {
-   "path": "mods/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/ABIMzABM/versions/fUdn8MeF/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
-   "hash": "84c039f20b8f048c835c429c2c4a9fd82a5e65f6",
-   "side": "both",
-   "name": "PlayerRevive"
-  },
-  {
-   "path": "mods/weather2-1.20.1-2.8.3.jar",
-   "url": "https://cdn.modrinth.com/data/dv5SFk5T/versions/ZKVtwI5D/weather2-1.20.1-2.8.3.jar",
-   "hash": "4ec7a372945874dd734a20fa61574f08d2b6763a",
-   "side": "both",
-   "name": "Weather Storms & Tornadoes"
-  },
-  {
-   "path": "mods/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
-   "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/kHCIrzhV/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
-   "hash": "b12f2e549577922ece5472cd0f1996e37909d7ee",
-   "side": "both",
-   "name": "Sophisticated Backpacks"
-  },
-  {
-   "path": "mods/sophisticatedstorage-1.20.1-1.5.25.2254.jar",
-   "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/iEMYkZ1b/sophisticatedstorage-1.20.1-1.5.25.2254.jar",
-   "hash": "aa00e5eb885beb82830dcd83337dd2f8cb826c90",
-   "side": "both",
-   "name": "Sophisticated Storage"
-  },
-  {
-   "path": "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
-   "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
-   "hash": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
-   "side": "client",
-   "name": "Fresh Animations"
-  },
-  {
-   "path": "mods/relics-1.20.1-0.8.0.13.jar",
-   "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/C7tM1LJR/relics-1.20.1-0.8.0.13.jar",
-   "hash": "940358d190780a9a59a69dd7e75a5e7cf07e4209",
-   "side": "both",
-   "name": "Relics"
-  },
-  {
-   "path": "mods/[1.20.1] SecurityCraft v1.10.2.1.jar",
-   "url": "https://cdn.modrinth.com/data/v8jzRtAt/versions/PhNy7dJx/%5B1.20.1%5D%20SecurityCraft%20v1.10.2.1.jar",
-   "hash": "6184ca6af68a0a4e8ca4dd28a542b5d1a6c2e3ab",
-   "side": "both",
-   "name": "SecurityCraft"
-  },
-  {
-   "path": "mods/ParCool-1.20.1-4.0.2.0.jar",
-   "url": "https://cdn.modrinth.com/data/Fsvx2bdR/versions/MaD724Ko/ParCool-1.20.1-4.0.2.0.jar",
-   "hash": "41c6c1942042076368661fdae8aa6a64641563f5",
-   "side": "both",
-   "name": "ParCool!"
-  },
-  {
-   "path": "mods/ritchiesprojectilelib-2.1.1+mc.1.20.1-forge.jar",
-   "url": "https://cdn.modrinth.com/data/B3pb093D/versions/PdGBsNte/ritchiesprojectilelib-2.1.1%2Bmc.1.20.1-forge.jar",
-   "hash": "3e13ad86b2cc4107b8a18eec1d980ed19cdc37aa",
-   "side": "both",
-   "name": "Ritchie's Projectile Library"
-  },
-  {
-   "path": "mods/photon-forge-1.20.1-1.1.17.jar",
-   "url": "https://cdn.modrinth.com/data/gzevkJbM/versions/a7chTVuf/photon-forge-1.20.1-1.1.17.jar",
-   "hash": "184dc6f77da9382f0d70e89c4d47364230fb63c7",
-   "side": "both",
-   "name": "Photon Editor"
-  },
-  {
-   "path": "mods/irons_lib-1.20.1-2.4.0.jar",
-   "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/GxKHQobH/irons_lib-1.20.1-2.4.0.jar",
-   "hash": "30f90c83ac5a2c0f1ccc9a11666a1d5469b524c0",
-   "side": "both",
-   "name": "Iron's Lib"
-  },
-  {
-   "path": "mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
-   "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/ihWybkI9/AttributeFix-Forge-1.20.1-21.0.5.jar",
-   "hash": "76d6b2d0f2a3c9842587ad20666ba419cd8c1efa",
-   "side": "both",
-   "name": "AttributeFix"
-  },
-  {
-   "path": "mods/kotlinforforge-4.12.0-all.jar",
-   "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar",
-   "hash": "962fdb760409d6d71cbf079235f1ca94e3863a22",
-   "side": "both",
-   "name": "Kotlin for Forge"
-  },
-  {
-   "path": "mods/OctoLib-FORGE-0.5.0.2+1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/DIrIERJm/OctoLib-FORGE-0.5.0.2%2B1.20.1.jar",
-   "hash": "e963794076d2799db02eb91c4d61278ae8d4f179",
-   "side": "both",
-   "name": "ShatterLib | OctoLib"
-  },
-  {
-   "path": "mods/architectury-9.2.14-forge.jar",
-   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
-   "hash": "a52918a500ff421180a1cbd1a0cabee712134ec4",
-   "side": "both",
-   "name": "Architectury API"
-  },
-  {
-   "path": "mods/sophisticatedcore-1.20.1-1.5.42.2509.jar",
-   "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/XmhNqSlD/sophisticatedcore-1.20.1-1.5.42.2509.jar",
-   "hash": "6edc8208e2b888d5b77e1782bf2fe63d5001f36c",
-   "side": "both",
-   "name": "Sophisticated Core"
-  },
-  {
-   "path": "mods/coroutil-forge-1.20.1-1.3.7.jar",
-   "url": "https://cdn.modrinth.com/data/rLLJ1OZM/versions/6rPDKAT8/coroutil-forge-1.20.1-1.3.7.jar",
-   "hash": "7f5f0b62a638b6053c95919cbe8c2bea2e0c93d0",
-   "side": "both",
-   "name": "CoroUtil"
-  },
-  {
-   "path": "mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/HGkNDl47/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
-   "hash": "1df289c0ac3ffb4b924eb73dc3d673af961479a8",
-   "side": "both",
-   "name": "CreativeCore"
-  },
-  {
-   "path": "mods/Atlas Lib-1.20.1-1.1.12.jar",
-   "url": "https://cdn.modrinth.com/data/G6VHtQr4/versions/PKJi0BrP/Atlas%20Lib-1.20.1-1.1.12.jar",
-   "hash": "17534bfd6878afc2da5d990fe6fc348b2606530c",
-   "side": "both",
-   "name": "Atlas Lib"
-  },
-  {
-   "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
-   "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar",
-   "hash": "644731e321c53a35a0b3177a3cc6347fe38002f4",
-   "side": "both",
-   "name": "YetAnotherConfigLib (YACL)"
-  },
-  {
-   "path": "mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
-   "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/ZKor79dR/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
-   "hash": "f80f9eed728966adcfbcc848633e789645057281",
-   "side": "both",
-   "name": "SuperMartijn642's Config Lib"
-  },
-  {
-   "path": "mods/supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/IezBcT86/supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar",
-   "hash": "eaf6aab4c1168d3ed93f182c2974b0ac08e3f789",
-   "side": "both",
-   "name": "SuperMartijn642's Core Lib"
-  },
-  {
-   "path": "mods/fusion-1.3.17-forge-mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/s9BwVK9u/fusion-1.3.17-forge-mc1.20.1.jar",
-   "hash": "b39e99583d30acf9fabf72b74915c052094ff3ad",
-   "side": "client",
-   "name": "Fusion (Connected Textures)"
-  },
-  {
-   "path": "mods/moonlight-1.20-2.16.39-forge.jar",
-   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/rF6052yd/moonlight-1.20-2.16.39-forge.jar",
-   "hash": "12405de298c0d6c8ba53effdc5c8f28edee3aadc",
-   "side": "both",
-   "name": "Moonlight Lib"
-  },
-  {
-   "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
-   "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/OhsHaCcW/resourcefullib-forge-1.20.1-2.1.29.jar",
-   "hash": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
-   "side": "both",
-   "name": "Resourceful Lib"
-  },
-  {
-   "path": "mods/cloth-config-11.1.136-forge.jar",
-   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar",
-   "hash": "c65d07748acc57ceb45d53b3964368b84f34d54f",
-   "side": "both",
-   "name": "Cloth Config API"
-  },
-  {
-   "path": "mods/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/d0EFLitO/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
-   "hash": "7529fbf938787ed13a251cbf40936f8c29ec4b6c",
-   "side": "client",
-   "name": "Sodium Options API"
-  },
-  {
-   "path": "mods/villagertradingplus-forge-mc1.20.1-1.1.1.jar",
-   "url": "https://cdn.modrinth.com/data/DhOXUfnP/versions/TGuBx5Qt/villagertradingplus-forge-mc1.20.1-1.1.1.jar",
-   "hash": "e5ff2f088cc2b8a257bd6cb496ce577bfe3634db",
-   "side": "both",
-   "name": "VillagersTradingPlus"
-  },
-  {
-   "path": "mods/L_Enders_Cataclysm-3.31.jar",
-   "url": "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar",
-   "hash": "4f1165cb39521292e826b471b4808bb89f0f4f3f",
-   "side": "both",
-   "name": "L_Ender's Cataclysm"
-  },
-  {
-   "path": "mods/lionfishapi-3.0.jar",
-   "url": "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar",
-   "hash": "79d0404f87fa066480b18c844c1e0b1c5f5475f9",
-   "side": "both",
-   "name": "Lionfish-API"
-  },
-  {
-   "path": "mods/PassiveSkillTree-1.20.1-BETA-0.7.6e-all.jar",
-   "local": "repo:mods/PassiveSkillTree-1.20.1-BETA-0.7.6e-all.jar",
+   "url": "https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar",
+   "hash": "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb",
    "side": "both"
   },
   {
-   "path": "mods/calamity_spells-1.20.1-4.1.2.jar",
-   "local": "repo:mods/calamity_spells-1.20.1-4.1.2.jar",
+   "path": "mods/createframed-1.21.1-1.8.2.jar",
+   "url": "https://cdn.modrinth.com/data/15fFZ3f4/versions/yioQUGiO/createframed-1.21.1-1.8.2.jar",
+   "hash": "222c998ffc62cd734e1318134c7f182c68f2b527",
    "side": "both"
   },
   {
-   "path": "mods/cursed_spirit_manipulation-1.0.3-forge-1.20.1.jar",
-   "local": "repo:mods/cursed_spirit_manipulation-1.0.3-forge-1.20.1.jar",
+   "path": "mods/creategoggles-1.21.1-6.1.1-[NEOFORGE].jar",
+   "url": "https://cdn.modrinth.com/data/L1RT5SJc/versions/Co24W2FL/creategoggles-1.21.1-6.1.1-%5BNEOFORGE%5D.jar",
+   "hash": "e0285c31a2d2501439264c33c965409c422cd5b1",
    "side": "both"
   },
   {
-   "path": "mods/cursedfate_kashimo-2.5.4-forge-1.20.1.jar",
-   "local": "repo:mods/cursedfate_kashimo-2.5.4-forge-1.20.1.jar",
+   "path": "mods/CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Jdbbtt0i/versions/kVi3TESX/CreateNumismatics-1.1.0%2Bneoforge-mc1.21.1.jar",
+   "hash": "5cd4817442ae95f886a2d31534166e9883ed4bb2",
    "side": "both"
   },
   {
-   "path": "mods/twilightforest-1.20.1-4.3.2508-universal.jar",
-   "local": "repo:mods/twilightforest-1.20.1-4.3.2508-universal.jar",
+   "path": "mods/createoreexcavation-1.21-1.6.8.jar",
+   "url": "https://cdn.modrinth.com/data/ResbpANg/versions/tivxiPTo/createoreexcavation-1.21-1.6.8.jar",
+   "hash": "9a76b86ec7470d4bd7332f22d6e50a3693098c10",
    "side": "both"
   },
   {
-   "path": "mods/unique_techniqueszx-1.0.4-forge-1.20.1.jar",
-   "local": "repo:mods/unique_techniqueszx-1.0.4-forge-1.20.1.jar",
+   "path": "mods/createpropulsion-2.1.jar",
+   "url": "https://cdn.modrinth.com/data/ApkoHNO9/versions/wejNGLcX/createpropulsion-2.1.jar",
+   "hash": "102e89bb34be37f7e856d8f27903bcb67d08dc8e",
    "side": "both"
   },
   {
-   "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar",
-   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar",
-   "hash": "10e5446b633bd264e5e61de8e115f6dac4d8062d",
-   "side": "both",
-   "name": "MezzConfig"
-  },
-  {
-   "path": "config/uniquetechniqueszx.toml",
-   "local": "repo:config/uniquetechniqueszx.toml",
+   "path": "mods/createproximity-neoforge-2.0.0+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/xUAwyqU0/versions/ZroFLPi3/createproximity-neoforge-2.0.0%2Bmc1.21.1.jar",
+   "hash": "b268787f9978d99dc92fa2fc929dec29db91eb26",
    "side": "both"
   },
   {
-   "path": "mods/blockandboard-forge-1.20.1-0.6.1.jar",
-   "local": "repo:mods/blockandboard-forge-1.20.1-0.6.1.jar",
+   "path": "mods/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/7vkRUaIC/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+   "hash": "2ca5500e5dfb66a074dd80a7569fdfe866c18b24",
    "side": "both"
   },
   {
-   "path": "shaderpacks/BSL_v10.1.8.zip",
-   "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
-   "hash": "e89818c8827d0131c102fb480c3c3446624db0df",
+   "path": "mods/crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+   "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/zEJAY7PW/crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+   "hash": "ee830e3e94e401d4d2e4ac8d9e65f2f838e7fbb9",
+   "side": "both"
+  },
+  {
+   "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
+   "hash": "0655348ff267e114dff016332ea7ed4527b43284",
+   "side": "both"
+  },
+  {
+   "path": "mods/Design-n-Decor-1.21.1-2.2b.jar",
+   "url": "https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar",
+   "hash": "ff5f0411a3d82e15d69b65617128f6d54e818e1b",
+   "side": "both"
+  },
+  {
+   "path": "mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+   "hash": "6646ca07ee59ceb2545d3301e396a100401f4537",
    "side": "client",
-   "name": "BSL Shaders"
+   "variant": "main"
   },
   {
-   "path": "mods/skinrestorer-2.11.1+1.20-forge.jar",
-   "url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/1Z5DYMhm/skinrestorer-2.11.1%2B1.20-forge.jar",
-   "hash": "4ddcb28d5ce8c907a6760c7d51ee8611e46f091b",
-   "side": "server",
-   "name": "Skin Restorer"
-  },
-  {
-   "path": "shaderpacks/BSL_v10.1.8.zip.txt",
-   "local": "repo:_files/shaderpacks/BSL_v10.1.8.zip.txt",
-   "side": "client",
-   "preserve": true
-  },
-  {
-   "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
-   "local": "repo:_files/shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
-   "side": "client",
-   "preserve": true
-  },
-  {
-   "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
-   "local": "repo:_files/shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
-   "side": "client",
-   "preserve": true
-  },
-  {
-   "path": "world/datapacks/cf-bigglobe-structures.zip",
-   "local": "repo:_files/world/datapacks/cf-bigglobe-structures.zip",
-   "side": "server",
-   "name": "Cursed Fate structures for Big Globe"
-  },
-  {
-   "path": "config/thirst/item_settings.toml",
-   "local": "repo:config/thirst/item_settings.toml",
+   "path": "mods/dnd_aero_compat-1.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/KhnOEVjA/versions/Jhg0FhSv/dnd_aero_compat-1.0.0.jar",
+   "hash": "6013c41135d21bee109006e4abaa52452b680e5d",
    "side": "both"
   },
   {
-   "path": "mods/SpartanWeaponry-1.20.1-forge-3.2.1-all.jar",
-   "url": "https://cdn.modrinth.com/data/icU5P2Mk/versions/4U6gwadt/SpartanWeaponry-1.20.1-forge-3.2.1-all.jar",
-   "hash": "187977cf09972df5773c92b8af5fd342a9d726cb",
-   "side": "both",
-   "name": "Spartan Weaponry"
+   "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+   "hash": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e",
+   "side": "client"
   },
   {
-   "path": "mods/armor_visibility-forge-9.0.1+1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/kvPlmCLX/versions/9QkNF4Jt/armor_visibility-forge-9.0.1%2B1.20.1.jar",
-   "hash": "89c892a149f630c8f7cabf197816b781dd246ab0",
-   "side": "client",
-   "name": "Armor Visibility"
+   "path": "mods/dynamicvillage-v0.5.1-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/YCPmkFAm/versions/9maBydxx/dynamicvillage-v0.5.1-1.21.1.jar",
+   "hash": "98fc2adc502c0f34ee29cba48c1e733b88c94b1c",
+   "side": "both"
   },
   {
-   "path": "mods/ash_api-forge-3.0.2+1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/Q8xUICr6/versions/mfSxdCmQ/ash_api-forge-3.0.2%2B1.20.1.jar",
-   "hash": "83d898e31472b099301710e7b677556cc94eca7b",
-   "side": "client",
-   "name": "Ash API"
+   "path": "mods/effectual-neoforge-1.4.2-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/OoF97Pto/versions/BM24IMvt/effectual-neoforge-1.4.2-1.21.1.jar",
+   "hash": "50d6b3346e703334fa796c00ddf28378703044da",
+   "side": "client"
   },
   {
-   "path": "mods/gla-1.1.3.jar",
-   "url": "https://cdn.modrinth.com/data/I8Eiesvj/versions/rO6wdSTI/gla-1.1.3.jar",
-   "hash": "cb230db9302b262827ffc4b46311751fb04abc5b",
+   "path": "mods/effortless-1.21.1-4.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/EF68hjiy/versions/8XnDFStU/effortless-1.21.1-4.1.1.jar",
+   "hash": "e35e5371fb9d981ea331f0622dcb82d2d56a401b",
+   "side": "both"
+  },
+  {
+   "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
+   "hash": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
+   "side": "both"
+  },
+  {
+   "path": "mods/entity_model_features-3.3.16-1.21-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/aGnXZLgh/entity_model_features-3.3.16-1.21-neoforge.jar",
+   "hash": "9dc39cdc82d9aafc873674f066031eaa0da6da48",
+   "side": "client"
+  },
+  {
+   "path": "mods/entity_texture_features-7.2.9-1.21-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/ds8cqZB1/entity_texture_features-7.2.9-1.21-neoforge.jar",
+   "hash": "1a9aa04a0ea6ecb5df373da5e1ae4b9577b70f67",
+   "side": "client"
+  },
+  {
+   "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+   "hash": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+   "side": "client"
+  },
+  {
+   "path": "mods/fallingleaves-1.21.1-2.6.0.jar",
+   "url": "https://cdn.modrinth.com/data/2JAUNCL4/versions/ZTfOTZtM/fallingleaves-1.21.1-2.6.0.jar",
+   "hash": "c1ae4a2ca27be388d4c2fc75eff208059eaf4cc9",
+   "side": "client"
+  },
+  {
+   "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+   "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+   "hash": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+   "side": "both"
+  },
+  {
+   "path": "mods/farmersrespite-1.21.1-3.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/AioQLjKj/versions/aChm7DAW/farmersrespite-1.21.1-3.0.1.jar",
+   "hash": "9da31eaa6ac8fcfae8d4d53323aa04ad11f054b0",
+   "side": "both"
+  },
+  {
+   "path": "mods/ferritecore-7.0.3-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
+   "hash": "9563692efb708b6b568df27a01ec52f6311928ef",
+   "side": "both"
+  },
+  {
+   "path": "mods/flerovium-neoforge-1.21.1-1.1.2-all.jar",
+   "url": "https://cdn.modrinth.com/data/4Rh1Mobu/versions/oU1q3eIj/flerovium-neoforge-1.21.1-1.1.2-all.jar",
+   "hash": "31491e08947da57d4af6c48e8d3237cc6d4009c1",
+   "side": "client"
+  },
+  {
+   "path": "mods/fusion-1.3.17-neoforge-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/bMsje0Q7/fusion-1.3.17-neoforge-mc1.21.1.jar",
+   "hash": "bb9e84e5ba3effadc7f58ae7480ef1cf7f6d0ff8",
+   "side": "client"
+  },
+  {
+   "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+   "hash": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
+   "side": "both"
+  },
+  {
+   "path": "mods/garnished-2.1.9.2+1.21.1-neoforged.jar",
+   "url": "https://cdn.modrinth.com/data/6e2SlzR4/versions/EKUHxs6i/garnished-2.1.9.2%2B1.21.1-neoforged.jar",
+   "hash": "93f86f9a2e3e23c8c20761f8d7acdd625ad49a6f",
+   "side": "both"
+  },
+  {
+   "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+   "hash": "56a92ca535021e7ebcc55c51617500d708416ca0",
+   "side": "both"
+  },
+  {
+   "path": "mods/handcrafted-neoforge-1.21.1-4.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/JfqnpP2Z/handcrafted-neoforge-1.21.1-4.0.3.jar",
+   "hash": "8ecd27f1d66f9b742cfae3c8ffa773765f574b52",
+   "side": "both"
+  },
+  {
+   "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+   "hash": "f991166f7c82b493481c876e3c83c9fac4159671",
+   "side": "client"
+  },
+  {
+   "path": "mods/integrated_api-neoforge-1.21.1-1.10.1.jar",
+   "url": "https://cdn.modrinth.com/data/V6fKbpBN/versions/wXucvJM3/integrated_api-neoforge-1.21.1-1.10.1.jar",
+   "hash": "01880bf21699d2286ca83543e743a899116af132",
+   "side": "both"
+  },
+  {
+   "path": "mods/integrated_villages-1.4.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/o1qh5qIF/versions/dEgwYC3Z/integrated_villages-1.4.0%2B1.21.1-neoforge.jar",
+   "hash": "0914c0c8e3ed79b9c79cc17cc14c43d93d9e75e3",
+   "side": "both"
+  },
+  {
+   "path": "mods/interiors-1.21.1-neoforge-0.6.1.jar",
+   "url": "https://cdn.modrinth.com/data/r4Knci2k/versions/gBrfZy6S/interiors-1.21.1-neoforge-0.6.1.jar",
+   "hash": "a558777ef4510da2f4d32ca3da6ac7384c9a9940",
+   "side": "both"
+  },
+  {
+   "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+   "hash": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+   "side": "client"
+  },
+  {
+   "path": "mods/irisveil-0.4.0.jar",
+   "url": "https://cdn.modrinth.com/data/owQyCHo4/versions/hWItkPzn/irisveil-0.4.0.jar",
+   "hash": "16cf9ea1a129d8aeccdff75affcd722bd2753948",
+   "side": "client"
+  },
+  {
+   "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
+   "hash": "88ee316e68900080b017f60c12162e2731924cf8",
+   "side": "both"
+  },
+  {
+   "path": "mods/jei-1.21.1-neoforge-19.64.0.455.jar",
+   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/iv3KiVkE/jei-1.21.1-neoforge-19.64.0.455.jar",
+   "hash": "f6d6fc08d54c40752926b570a2220471e8c45c1a",
+   "side": "both"
+  },
+  {
+   "path": "mods/kotlinforforge-5.13.0-all.jar",
+   "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+   "hash": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+   "side": "both"
+  },
+  {
+   "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+   "hash": "97212e45c963730bbfc7c44780df99317814c21b",
+   "side": "both"
+  },
+  {
+   "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+   "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar",
+   "hash": "88cdded5b617e19b4d2676948b5550699de23578",
+   "side": "both"
+  },
+  {
+   "path": "mods/mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/GURcjz8O/versions/aQ7rY7ng/mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
+   "hash": "71ece28129789a2123cf07e79938f488d8675bb2",
+   "side": "both"
+  },
+  {
+   "path": "mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/u7BRX44F/mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+   "hash": "c127904f23db1a641dd9e065ec51c5c177cb4cd7",
+   "side": "both"
+  },
+  {
+   "path": "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/C7I0BCni/versions/rQUE4LCz/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+   "hash": "eb1d3c118acb450cc2fe14c2ce7ce247a1bca60c",
+   "side": "both"
+  },
+  {
+   "path": "mods/mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/B8jaH3P1/versions/jiXRXiSt/mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+   "hash": "05806ff152fab56f7c1b4b215d772ea73611283d",
+   "side": "both"
+  },
+  {
+   "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+   "hash": "394ceee6751bb4139972337828d6b2fb61272a85",
+   "side": "both"
+  },
+  {
+   "path": "mods/moonlight-1.21.1-3.9.6-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
+   "hash": "4b60db30bca9e3d032146256ba7553834997ec32",
+   "side": "both"
+  },
+  {
+   "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+   "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+   "hash": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+   "side": "client"
+  },
+  {
+   "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar",
+   "hash": "a7f9f6d9991880c377d2248af5c1ea05a0aa1039",
+   "side": "both"
+  },
+  {
+   "path": "mods/Neoforge-Aeronautics-Calibrated-1.4.0.jar",
+   "url": "https://cdn.modrinth.com/data/8kRLmPpH/versions/78Nl65uk/Neoforge-Aeronautics-Calibrated-1.4.0.jar",
+   "hash": "aeed0c4221ce765f7b6dc229c467550e27addf42",
+   "side": "both"
+  },
+  {
+   "path": "mods/Paxi-1.21.1-NeoForge-5.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/CU0PAyzb/versions/CLZfFbCx/Paxi-1.21.1-NeoForge-5.1.3.jar",
+   "hash": "7140974a26a2cd79cdc7b85ab4e834916eacc7f1",
+   "side": "client"
+  },
+  {
+   "path": "mods/polymorph-neoforge-1.1.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/VEburL70/polymorph-neoforge-1.1.0%2B1.21.1.jar",
+   "hash": "84f8c539fa326dc723ae62b7a6916d6b01982d07",
+   "side": "both"
+  },
+  {
+   "path": "mods/railways-0.2.1+neoforge-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/L3Jv0QZI/versions/HOPX5oro/railways-0.2.1%2Bneoforge-mc1.21.1.jar",
+   "hash": "f2d71927ef504b597a6c992d02118c1e6ee6e369",
+   "side": "both"
+  },
+  {
+   "path": "mods/rechiseled-1.3.0-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/B0g2vT6l/versions/khGc65S0/rechiseled-1.3.0-neoforge-mc1.21.jar",
+   "hash": "a8d379d12e783f87338a79e76223da48efcc34a3",
+   "side": "both"
+  },
+  {
+   "path": "mods/rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/E6867niZ/versions/VnOezhJR/rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
+   "hash": "6f7e53f39eb477d7cee8e21af215cd3db698deda",
+   "side": "both"
+  },
+  {
+   "path": "mods/reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/j25gmOs5/reeses-sodium-options-neoforge-2.2.9%2Bmc1.21.1.jar",
+   "hash": "baa73ea3ddfce10072d1a5f6aea91b23aa207e90",
+   "side": "client"
+  },
+  {
+   "path": "mods/regions-unexplored-0.6.3-neoforge-21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Tkikq67H/versions/M9SMxdTX/regions-unexplored-0.6.3-neoforge-21.1.jar",
+   "hash": "adf717dbb032ccaf7d100c0ba71bdea0fb21755a",
+   "side": "both"
+  },
+  {
+   "path": "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+   "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
+   "hash": "24389c8e48ff0e8594e4686b750c494c66a5f8df",
+   "side": "both"
+  },
+  {
+   "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
+   "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar",
+   "hash": "cf46f7e8c1511f170abcdbee739944f0540549bf",
+   "side": "both"
+  },
+  {
+   "path": "mods/sable_pathfinder-1.4.0.jar",
+   "url": "https://cdn.modrinth.com/data/AYL8Vuuk/versions/U5bZr5zH/sable_pathfinder-1.4.0.jar",
+   "hash": "1c3a333ae444e2117903344d4630af64d4660ab4",
+   "side": "both"
+  },
+  {
+   "path": "mods/sable_sa_compat-1.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/gsAqDfOu/versions/iGTmXDCM/sable_sa_compat-1.0.4.jar",
+   "hash": "a7c03400abd7b0ff4d56f3c9a7fa19ee22094ab8",
+   "side": "both"
+  },
+  {
+   "path": "mods/sablejade-1.3.0.jar",
+   "url": "https://cdn.modrinth.com/data/jCrJ4iGH/versions/cxUohR7A/sablejade-1.3.0.jar",
+   "hash": "beb78d81a4d5768780c8566fa869ced5dbe08263",
+   "side": "client"
+  },
+  {
+   "path": "mods/sablexaeromaps-1.21.1-1.4.2.jar",
+   "url": "https://cdn.modrinth.com/data/hqI03twF/versions/x8eDZf7t/sablexaeromaps-1.21.1-1.4.2.jar",
+   "hash": "1a8f809b7346448f9825db4d387a1e4a1439e243",
+   "side": "client"
+  },
+  {
+   "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+   "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar",
+   "hash": "5b8a0b43a474c066371b2e16f9bfb88622552a74",
+   "side": "client"
+  },
+  {
+   "path": "mods/servercore-neoforge-1.5.19+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/6N9hXiRa/servercore-neoforge-1.5.19%2B1.21.1.jar",
+   "hash": "62ce692654e09271b5c55cbb3a1ef7606d067132",
+   "side": "server"
+  },
+  {
+   "path": "mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+   "hash": "622a10b253360e032aacfc8fef2cab161547b737",
+   "side": "client"
+  },
+  {
+   "path": "mods/skinrestorer-2.11.1+1.21-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/VW4OYPBP/skinrestorer-2.11.1%2B1.21-neoforge.jar",
+   "hash": "1926e526d84143daab4afcc3bb109caa385261ae",
+   "side": "server"
+  },
+  {
+   "path": "mods/sliceanddice-4.3.4-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar",
+   "hash": "bfcb12d13465caf6743f200fbd755b72705011e4",
+   "side": "both"
+  },
+  {
+   "path": "mods/sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/EFEzBx1v/sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar",
+   "hash": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71",
+   "side": "client"
+  },
+  {
+   "path": "mods/sodium-neoforge-0.8.15+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
+   "hash": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
+   "side": "client"
+  },
+  {
+   "path": "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+   "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+   "hash": "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb",
+   "side": "both"
+  },
+  {
+   "path": "mods/sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar",
+   "url": "https://cdn.modrinth.com/data/s85zLEDe/versions/PWwbiDmx/sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar",
+   "hash": "911bc3a5c440dc6894920ebd5a848ae8a5c47ec3",
+   "side": "both"
+  },
+  {
+   "path": "mods/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+   "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+   "hash": "bfb645d12c0f498906beeba43227a92f8d4107ea",
+   "side": "both"
+  },
+  {
+   "path": "mods/sophisticatedstorage-1.21.1-1.6.28.2278.jar",
+   "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/lLMzujOC/sophisticatedstorage-1.21.1-1.6.28.2278.jar",
+   "hash": "c08f3a8f5fd729f49b3f1726743c38dd55cdcc24",
+   "side": "both"
+  },
+  {
+   "path": "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
+   "url": "https://cdn.modrinth.com/data/MJ0hdevs/versions/5zj70a5y/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
+   "hash": "b65e0dcce0bab4e979393f29b259fc2d859daf64",
+   "side": "both"
+  },
+  {
+   "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/85fA7L1W/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+   "hash": "f1903e867a71cbdc3078caf957372b9959482cfb",
+   "side": "both"
+  },
+  {
+   "path": "mods/spark-1.10.124-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar",
+   "hash": "9430cc2ab64ff89d698be593769fb9f9ee4efae6",
+   "side": "server"
+  },
+  {
+   "path": "mods/stickywheels-1.21.1-0.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/WHj1Nss6/versions/deDogNwF/stickywheels-1.21.1-0.0.3.jar",
+   "hash": "ef2b424a8caa259ecd548e027ed86789c31185bf",
+   "side": "both"
+  },
+  {
+   "path": "mods/struts-1.3.1.jar",
+   "url": "https://cdn.modrinth.com/data/sHO3MhQx/versions/BOTN7zzN/struts-1.3.1.jar",
+   "hash": "131663d29e0dd944e03299b35bda18aefacd1932",
+   "side": "both"
+  },
+  {
+   "path": "mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/qKL9jM75/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+   "hash": "07452242e389975e8a88b97066f4bae6a4ebe574",
+   "side": "both"
+  },
+  {
+   "path": "mods/supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/64HIDKO1/supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+   "hash": "292529a45b87eb3191196752cb1b9694b634ab57",
+   "side": "both"
+  },
+  {
+   "path": "mods/supplementaries-1.21.1-4.1.6-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/VhF1pW23/supplementaries-1.21.1-4.1.6-neoforge.jar",
+   "hash": "be89c538c4509a03ec82989119dd0109094a0f04",
+   "side": "both"
+  },
+  {
+   "path": "mods/tectonic-3.0.28-neoforge-21.1.jar",
+   "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/n4iyW7aB/tectonic-3.0.28-neoforge-21.1.jar",
+   "hash": "db15156eec4320c2997c4dd4948119472de01224",
+   "side": "both"
+  },
+  {
+   "path": "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+   "hash": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224",
+   "side": "both"
+  },
+  {
+   "path": "mods/TireTracks-3.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/DRLhknEQ/versions/TmfuMNnB/TireTracks-3.2.0.jar",
+   "hash": "025492730872807600eb6eafbcae2ab06f23462e",
+   "side": "both"
+  },
+  {
+   "path": "mods/tlib-neoforge-1.5.0-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/sBn7rVvc/versions/hRjgkoz4/tlib-neoforge-1.5.0-1.21.1.jar",
+   "hash": "1de22b1c2fe6b04bb4e10bd4e894c8faed668fda",
+   "side": "client"
+  },
+  {
+   "path": "mods/VS-Sable-HoseConnectors-0.2.3-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/YaZEkFmd/versions/uVHnUc6g/VS-Sable-HoseConnectors-0.2.3-1.21.1.jar",
+   "hash": "a3956526c73e8dfb18319ea6fb4657fdff249cd2",
+   "side": "both"
+  },
+  {
+   "path": "mods/Who touched my train-1.4.0-Create6.0-beta.jar",
+   "url": "https://cdn.modrinth.com/data/HGhzofkm/versions/ZI94Ro0T/Who%20touched%20my%20train-1.4.0-Create6.0-beta.jar",
+   "hash": "cb8d7211b46aa08f8363d200d7e2931f295f8b86",
+   "side": "both"
+  },
+  {
+   "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+   "hash": "551e8e2aa3498b506cc949a74606cdc0380e5e00",
+   "side": "both"
+  },
+  {
+   "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+   "hash": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f",
+   "side": "both"
+  },
+  {
+   "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+   "hash": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
+   "side": "both"
+  },
+  {
+   "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+   "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+   "hash": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
+   "side": "both"
+  },
+  {
+   "path": "mods/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+   "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/D6aZn0Em/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+   "hash": "73a660c13063450e555e5e2c015ae24d606b32b4",
+   "side": "both"
+  },
+  {
+   "path": "mods/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/Go3nbneL/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+   "hash": "6a14e1d8201f068ca87ef8333e471c5378955906",
+   "side": "both"
+  },
+  {
+   "path": "mods/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/kidLKymU/versions/8U0dIfSM/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+   "hash": "5d06a5850af7c577612d4592706a8e156bbe1cbf",
+   "side": "both"
+  },
+  {
+   "path": "mods/aero_no_horizon-1.0.4.jar",
+   "local": "repo:mods/aero_no_horizon-1.0.4.jar"
+  },
+  {
+   "path": "mods/alltheleaks-1.1.13+1.21.1-neoforge.jar",
+   "local": "repo:mods/alltheleaks-1.1.13+1.21.1-neoforge.jar"
+  },
+  {
+   "path": "mods/blockui-1.0.212-1.21.1-snapshot.jar",
+   "local": "repo:mods/blockui-1.0.212-1.21.1-snapshot.jar"
+  },
+  {
+   "path": "mods/catalyst-0.17.0.jar",
+   "local": "repo:mods/catalyst-0.17.0.jar"
+  },
+  {
+   "path": "mods/create_colony_logistics-1.3.3.jar",
+   "local": "repo:mods/create_colony_logistics-1.3.3.jar"
+  },
+  {
+   "path": "mods/create_recycle_everything-1.0.1.jar",
+   "local": "repo:mods/create_recycle_everything-1.0.1.jar"
+  },
+  {
+   "path": "mods/domum-ornamentum-1.0.231-main.jar",
+   "local": "repo:mods/domum-ornamentum-1.0.231-main.jar"
+  },
+  {
+   "path": "mods/multipiston-1.2.58-1.21.1.jar",
+   "local": "repo:mods/multipiston-1.2.58-1.21.1.jar"
+  },
+  {
+   "path": "mods/structurize-1.0.839-1.21.1.jar",
+   "local": "repo:mods/structurize-1.0.839-1.21.1.jar"
+  },
+  {
+   "path": "mods/minecolonies-1.1.1403-1.21.1.jar",
+   "url": "https://edge.forgecdn.net/files/9058/295/minecolonies-1.1.1403-1.21.1.jar",
+   "hash": "3be2b5521f45271c77671673e834c57c2296d3e4"
+  },
+  {
+   "path": "mods/blockandboard-neoforge-1.21.1-0.6.0.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9550/453/blockandboard-neoforge-1.21.1-0.6.0.jar",
+   "hash": "1e9fda633023498c892b7d44b5aff19d0325b74f",
+   "side": "both"
+  },
+  {
+   "path": "mods/gla-1.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/I8Eiesvj/versions/3y0lo8dU/gla-1.2.0.jar",
+   "hash": "a8e3f1e253557826516f78c3c2b294b20309265e",
    "side": "client",
-   "name": "GLA (macOS)",
    "variant": "mac"
   },
   {
-   "path": "mods/slipstream-1.20.1-forge-0.1.0.jar",
-   "url": "https://cdn.modrinth.com/data/XDGYMuZ6/versions/fWGL9N6n/slipstream-1.20.1-forge-0.1.0.jar",
-   "hash": "f3e4be46477d7f4c369e9f903583c2cb1a5b6403",
+   "path": "mods/slipstream-1.21.1-neoforge-0.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/XDGYMuZ6/versions/cWsuowVF/slipstream-1.21.1-neoforge-0.2.0.jar",
+   "hash": "187f5477c84d52a8e0a5892c6618bb7babb14bd6",
    "side": "client",
-   "name": "Slipstream (macOS)",
    "variant": "mac,intel"
   },
   {
-   "path": "mods/renderscale-2.0.0-beta.1-forge+1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/Va8PJBFX/versions/E7lWEtXn/renderscale-2.0.0-beta.1-forge%2B1.20.1.jar",
-   "hash": "12b5c402029e05558939987a8353d20b8ee6f139",
+   "path": "mods/renderscale-neoforge-1.21.1-1.2.jar",
+   "url": "https://cdn.modrinth.com/data/Va8PJBFX/versions/7OH5N3Tc/renderscale-neoforge-1.21.1-1.2.jar",
+   "hash": "85c3ba1418b8a653840eacf32aacd106701b000e",
    "side": "client",
-   "name": "RenderScale",
    "variant": "mac,intel"
   },
   {
-   "path": "mods/mcmouser-1.20-forge-1.0.1.jar",
-   "url": "https://cdn.modrinth.com/data/aXReRvgU/versions/kra98POb/mcmouser-1.20-forge-1.0.1.jar",
-   "hash": "fc3a23e52e9450a1e50ac032ab2f41ad75e468f4",
+   "path": "mods/mcmouser-1.21-neoforge-1.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/aXReRvgU/versions/Gb0f41Fx/mcmouser-1.21-neoforge-1.0.1.jar",
+   "hash": "66358ff8bb2dc2b06abb79a54b51a415e5365d1d",
    "side": "client",
-   "name": "McMouser (macOS)",
    "variant": "mac,intel"
-  },
-  {
-   "path": "mods/structure_layout_optimizer-forge-1.0.12.jar",
-   "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/h6AhmnSU/structure_layout_optimizer-forge-1.0.12.jar",
-   "hash": "0a2515c6c6109ae5caa36707e7e1806f3ad0cab0",
-   "side": "both",
-   "name": "Structure Layout Optimizer"
-  },
-  {
-   "path": "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
-   "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/DERs8u7v/resourcefulconfig-forge-1.20.1-2.1.3.jar",
-   "hash": "597d40920dcc935f963842c817dcc4901862ab14",
-   "side": "both",
-   "name": "Resourceful Config"
   }
  ]
 }

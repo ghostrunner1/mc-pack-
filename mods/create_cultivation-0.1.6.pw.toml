@@ -1,0 +1,8 @@
+name = "create_cultivation-0.1.6"
+filename = "create_cultivation-0.1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/U49XmbvZ/versions/KU7u7TtF/create_cultivation-0.1.6.jar"
+hash-format = "sha1"
+hash = "3184d689a572af8146bbcb364aa86246999a6b87"

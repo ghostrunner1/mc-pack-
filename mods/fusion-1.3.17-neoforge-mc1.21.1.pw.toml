@@ -1,0 +1,8 @@
+name = "fusion-1.3.17-neoforge-mc1.21.1"
+filename = "fusion-1.3.17-neoforge-mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/p19vrgc2/versions/bMsje0Q7/fusion-1.3.17-neoforge-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "bb9e84e5ba3effadc7f58ae7480ef1cf7f6d0ff8"

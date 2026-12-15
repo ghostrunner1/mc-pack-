@@ -1,0 +1,8 @@
+name = "integrated_villages-1.4.0+1.21.1-neoforge"
+filename = "integrated_villages-1.4.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/o1qh5qIF/versions/dEgwYC3Z/integrated_villages-1.4.0%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "0914c0c8e3ed79b9c79cc17cc14c43d93d9e75e3"

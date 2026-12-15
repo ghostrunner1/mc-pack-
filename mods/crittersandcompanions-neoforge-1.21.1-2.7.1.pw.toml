@@ -1,0 +1,8 @@
+name = "crittersandcompanions-neoforge-1.21.1-2.7.1"
+filename = "crittersandcompanions-neoforge-1.21.1-2.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/zEJAY7PW/crittersandcompanions-neoforge-1.21.1-2.7.1.jar"
+hash-format = "sha1"
+hash = "ee830e3e94e401d4d2e4ac8d9e65f2f838e7fbb9"

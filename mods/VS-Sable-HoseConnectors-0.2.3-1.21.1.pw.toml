@@ -1,0 +1,8 @@
+name = "VS-Sable-HoseConnectors-0.2.3-1.21.1"
+filename = "VS-Sable-HoseConnectors-0.2.3-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YaZEkFmd/versions/uVHnUc6g/VS-Sable-HoseConnectors-0.2.3-1.21.1.jar"
+hash-format = "sha1"
+hash = "a3956526c73e8dfb18319ea6fb4657fdff249cd2"

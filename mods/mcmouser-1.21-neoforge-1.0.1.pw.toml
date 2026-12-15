@@ -1,0 +1,8 @@
+name = "mcmouser-1.21-neoforge-1.0.1"
+filename = "mcmouser-1.21-neoforge-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/aXReRvgU/versions/Gb0f41Fx/mcmouser-1.21-neoforge-1.0.1.jar"
+hash-format = "sha1"
+hash = "66358ff8bb2dc2b06abb79a54b51a415e5365d1d"
