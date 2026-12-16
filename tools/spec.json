@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.9",
+ "version": "2.0.0-alpha.10",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1278,6 +1278,30 @@
    "url": "https://cdn.modrinth.com/data/WCR1qfos/versions/coJcFs0W/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.zip",
    "hash": "3d510ddad8f60e26a3106541b7b028cb508bc2d3",
    "side": "server"
+  },
+  {
+   "path": "mods/hapi-neoforge-1.21.1-1.2.1.jar",
+   "url": "https://cdn.modrinth.com/data/yv9f5EAG/versions/OtU8hJkr/hapi-neoforge-1.21.1-1.2.1.jar",
+   "hash": "5a0feb24c27ad239091b471ac9039464cbefbbb8",
+   "side": "both"
+  },
+  {
+   "path": "mods/hybrid_aquatic-neoforge-1.21.1-1.7.5.jar",
+   "url": "https://cdn.modrinth.com/data/HH4FjUqN/versions/pcVzvhyp/hybrid_aquatic-neoforge-1.21.1-1.7.5.jar",
+   "hash": "30dadd743f4c7625a4bd3a96a2eddc97ee4e4d42",
+   "side": "both"
+  },
+  {
+   "path": "mods/blueprint-1.21.1-8.2.5.jar",
+   "url": "https://cdn.modrinth.com/data/VsM5EDoI/versions/mXKFxfXV/blueprint-1.21.1-8.2.5.jar",
+   "hash": "9f001f624e0413f660ef9e1a2faa884c0e58f93d",
+   "side": "both"
+  },
+  {
+   "path": "mods/environmental-1.21.1-5.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/OqtiAZcV/versions/UAXIqjuS/environmental-1.21.1-5.1.1.jar",
+   "hash": "566b1ade77d0fa43779355b69bc498c39709ec47",
+   "side": "both"
   }
  ]
 }

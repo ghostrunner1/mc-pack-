@@ -1,0 +1,8 @@
+name = "environmental-1.21.1-5.1.1"
+filename = "environmental-1.21.1-5.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OqtiAZcV/versions/UAXIqjuS/environmental-1.21.1-5.1.1.jar"
+hash-format = "sha1"
+hash = "566b1ade77d0fa43779355b69bc498c39709ec47"

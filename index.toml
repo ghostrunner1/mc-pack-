@@ -227,6 +227,11 @@ file = "mods/blockui-1.0.212-1.21.1-snapshot.jar"
 hash = "b7bab58b5f3d8eb722609005d628a0094d9220eb3b7edf4e0acd4ee9d592dca4"
 
 [[files]]
+file = "mods/blueprint-1.21.1-8.2.5.pw.toml"
+hash = "dada96cc96107590e38d8c0f83474f6190a458d58e349df9f7f7ebc46050473a"
+metafile = true
+
+[[files]]
 file = "mods/carryon-neoforge-1.21.1-2.2.6.13.pw.toml"
 hash = "e0dd81433443a46c2ad5b2d7fac98afb9f66d2f2e9a0e3f4275e128bbbd4b7e5"
 metafile = true
@@ -543,6 +548,11 @@ hash = "d8416a5d16a8384e50c5fb269f10757dfd8d094ad6faa22b4e88b6bdc2045981"
 metafile = true
 
 [[files]]
+file = "mods/environmental-1.21.1-5.1.1.pw.toml"
+hash = "a51b2031aa4cf38f543b4ab7b9470ae32a0322127207879087a3ba58a7916b1f"
+metafile = true
+
+[[files]]
 file = "mods/expandeddelight-0.1.4.pw.toml"
 hash = "5e33294a9d50b1c3aa04bd16f4875741c7b8ca65e4805a98b2846f686be4ed27"
 metafile = true
@@ -600,6 +610,16 @@ metafile = true
 [[files]]
 file = "mods/handcrafted-neoforge-1.21.1-4.0.3.pw.toml"
 hash = "7962fc708ca22170f8dc49ab178708f60f5dcc6b14e0c6a6a75beee193a5b248"
+metafile = true
+
+[[files]]
+file = "mods/hapi-neoforge-1.21.1-1.2.1.pw.toml"
+hash = "4ada3ed9c51c3a3cb3dc2137eaefda7c3ebfb3495fc7d666c2b0908af86c933e"
+metafile = true
+
+[[files]]
+file = "mods/hybrid_aquatic-neoforge-1.21.1-1.7.5.pw.toml"
+hash = "d95123a1625266792e80debf475a59e5021adde4bf40d9976130270a8edfeb30"
 metafile = true
 
 [[files]]

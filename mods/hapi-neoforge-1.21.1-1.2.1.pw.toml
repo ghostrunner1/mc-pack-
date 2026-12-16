@@ -1,0 +1,8 @@
+name = "hapi-neoforge-1.21.1-1.2.1"
+filename = "hapi-neoforge-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yv9f5EAG/versions/OtU8hJkr/hapi-neoforge-1.21.1-1.2.1.jar"
+hash-format = "sha1"
+hash = "5a0feb24c27ad239091b471ac9039464cbefbbb8"
