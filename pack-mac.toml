@@ -1,12 +1,12 @@
 name = "Create Aeronautics (macOS)"
 author = "ghostrunner1"
-version = "2.0.0-alpha.16"
+version = "2.0.0-alpha.17"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index-mac.toml"
 hash-format = "sha256"
-hash = "4a668ed90f5e2dfe66089c600f951e2b90d68aa0f1a9f4278edc9cc4e0257520"
+hash = "cc7e218615de6c921b25391333eab42be0be740f449580acfb0854cf4360795e"
 
 [versions]
 minecraft = "1.21.1"

@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.16",
+ "version": "2.0.0-alpha.17",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -992,7 +992,7 @@
    "url": "https://cdn.modrinth.com/data/XDGYMuZ6/versions/cWsuowVF/slipstream-1.21.1-neoforge-0.2.0.jar",
    "hash": "187f5477c84d52a8e0a5892c6618bb7babb14bd6",
    "side": "client",
-   "variant": "mac,intel"
+   "variant": "intel"
   },
   {
    "path": "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
