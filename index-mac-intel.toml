@@ -877,6 +877,11 @@ hash = "ab1b3c1615304fedd64968ece05d9d062ce506c94c50969f3a75c6b771fa9ddf"
 metafile = true
 
 [[files]]
+file = "mods/serverlogger.pw.toml"
+hash = "de16e434086c95cdf7827e6438b145425e7403b797525089b716e1c41b905ce3"
+metafile = true
+
+[[files]]
 file = "mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.pw.toml"
 hash = "041bbfa6803c696f4d7c22f7a8f33d9299ca71d991314528caa6c079cdd3fdbc"
 metafile = true

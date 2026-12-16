@@ -1,0 +1,8 @@
+name = "serverlogger-1.0.0"
+filename = "serverlogger.jar"
+side = "server"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8312/660/serverlogger.jar"
+hash-format = "sha1"
+hash = "5fd0ed888d48f8840e1f04ad9f1b2167fb2e146c"

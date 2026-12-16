@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.11",
+ "version": "2.0.0-alpha.12",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1326,6 +1326,13 @@
    "url": "https://mediafilez.forgecdn.net/files/10118/842/ftb-xmod-compat-neoforge-21.1.15.jar",
    "hash": "8c5fe7c6f070ef82603a9a95ee84bd6bfac4e38f",
    "side": "both"
+  },
+  {
+   "path": "mods/serverlogger.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8312/660/serverlogger.jar",
+   "hash": "5fd0ed888d48f8840e1f04ad9f1b2167fb2e146c",
+   "side": "server",
+   "name": "serverlogger-1.0.0"
   }
  ]
 }
