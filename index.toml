@@ -1,6 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/paxi/resourcepacks/BlackPigs.pw.toml"
+hash = "32bd82c3e95be79b7d03dbedf042deaa6c8dfbe32b47eaaefb42a323b5883261"
+metafile = true
+
+[[files]]
+file = "mods/AutochefsDelight-1.21.1-NeoForge-2.0.3.pw.toml"
+hash = "b8ecaa864560ff9508ddb20d0fbc848e841cc35949bac58360373f50c359a2df"
+metafile = true
+
+[[files]]
 file = "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.pw.toml"
 hash = "8177f5b17777963e5ace88b64f1afd10eaad2910114559c3ad0bf02401b9435c"
 metafile = true
@@ -11,11 +21,6 @@ hash = "c9861f3c1926e16aa029f4b5782dc37aa4d4a3bf2dcb3001e157f2bb16f63c37"
 metafile = true
 
 [[files]]
-file = "mods/Chunky-NeoForge-1.4.23.pw.toml"
-hash = "dd073e1b545535d03b1fe0f66d9838bbbc962c510d6f0f09b2d25dd09fbd614a"
-metafile = true
-
-[[files]]
 file = "mods/Clumps-neoforge-1.21.1-19.0.0.1.pw.toml"
 hash = "4442c8b589bf87dbbcd62c0792d261eee8ce3eb253413691aa15a04820d01c91"
 metafile = true
@@ -23,6 +28,11 @@ metafile = true
 [[files]]
 file = "mods/Controlling-neoforge-1.21.1-19.0.7.pw.toml"
 hash = "86c82dafba6cbf9a081f51389a01f30379f534b3d015ea929b9194077a276808"
+metafile = true
+
+[[files]]
+file = "mods/Create-Structures-Arise-1.21.1-NeoForge-176.49.49.pw.toml"
+hash = "61b3e78314b27e46c4f155ea48e9e09cc4283eb5d119a8264b74f9f1b682bc1b"
 metafile = true
 
 [[files]]
@@ -51,6 +61,11 @@ hash = "e3e705107ea98f1f072455794dd092570be190b2813042b51b7c890c7fb48269"
 metafile = true
 
 [[files]]
+file = "mods/DnDesires-1.21.1-2.3a-BETA.pw.toml"
+hash = "6dd9f2500c3b46deebce6b856d170971227e876132a2f3089e5d35e38730885b"
+metafile = true
+
+[[files]]
 file = "mods/FarmersDelight-1.21.1-1.3.4.pw.toml"
 hash = "97a5875f20b9a163196d303cc4958b6f72124b973eda80d9bc6a429a3433e4af"
 metafile = true
@@ -71,6 +86,11 @@ hash = "e1a67be482e0be827847cd6c33bcce51a56520e1063c397f3f1143c2ec8cc50d"
 metafile = true
 
 [[files]]
+file = "mods/MyNethersDelight-1.21.1-1.10.4.1.pw.toml"
+hash = "5261325ceb09d0c9c876544e2b5eed965be810723d6999658d1c875dc6737bbb"
+metafile = true
+
+[[files]]
 file = "mods/Neoforge-Aeronautics-Calibrated-1.4.0.pw.toml"
 hash = "33e7cdf4a6b323b9ed8b89315dd7856525e1e266d6f99d31a3b67fa61dc87295"
 metafile = true
@@ -84,6 +104,10 @@ metafile = true
 file = "mods/Searchables-neoforge-1.21.1-1.0.2.pw.toml"
 hash = "26cef49e2ffc5a163af96bb89e8dd5fc515cb38962de5563aa9d2cb9c53223c1"
 metafile = true
+
+[[files]]
+file = "mods/TFMW-CE-2.1.2.jar"
+hash = "d2cce8b93379fd8d5fc3eabd948a0ed36e61d274ee27cfa149462f1d3e28ffaa"
 
 [[files]]
 file = "mods/Terralith_1.21.1_v2.6.2_Neoforge.pw.toml"
@@ -126,10 +150,6 @@ hash = "9d6a63c3290bb31beb6e5a911e5da92af5a82849c803a2836255696e3f2bd914"
 metafile = true
 
 [[files]]
-file = "mods/aero_no_horizon-1.0.4.jar"
-hash = "8e92cb3c84186134b5579369360dbf010abda8fedf82a9410c5e237c612760cc"
-
-[[files]]
 file = "mods/aeronauticscompat-1.1.3.pw.toml"
 hash = "a5bdb6eeba1e619ac0ed23d775a193f0193e118bd7ccee3adccceb7e87a9e625"
 metafile = true
@@ -159,8 +179,18 @@ hash = "203646311c36362ae0962f1c30e04246f434325b9b5cf4fcb9be777c2be8b4f9"
 metafile = true
 
 [[files]]
+file = "mods/bellsandwhistles-0.4.7-1.21.1.pw.toml"
+hash = "54e6b80cc30f1993ea4105c6f8c2db0cccc47d449651437356cd73de4fe422b0"
+metafile = true
+
+[[files]]
 file = "mods/bits_n_bobs-2.3.5.pw.toml"
 hash = "d8c9adbf210d35e4a83c077af0ba7e27651b7ee3c65e4e36f53a7eb17c133b54"
+metafile = true
+
+[[files]]
+file = "mods/bits_n_tracks-3.1.0.pw.toml"
+hash = "eee49fb8251b1f6c09a91c34bd5e6d59242b150ae389d0e608f03a19f5089991"
 metafile = true
 
 [[files]]
@@ -189,6 +219,11 @@ metafile = true
 [[files]]
 file = "mods/cccbridge-mc1.21.1-v1.7.3-neoforge.pw.toml"
 hash = "48a4375b851f84251e40e8e32ecf56afa1f2e8b7c09e3c90aa71f1a69a6d3bda"
+metafile = true
+
+[[files]]
+file = "mods/chefsdelight-1.0.6.pw.toml"
+hash = "72d6ee647ae737dfd726ada8f7d69bdb2a11b93c4baef6481ee92906ce891ffe"
 metafile = true
 
 [[files]]
@@ -247,18 +282,8 @@ hash = "9f2e67f406b3f2bca3569b81725b3c73227ea38c11b1c94443db968889169612"
 metafile = true
 
 [[files]]
-file = "mods/create-extended-wrenches-1.21.1-2.0.2.pw.toml"
-hash = "1dba6def201736aee6f96a89a8797dcd93d50f82d3033d93c56202e73e717821"
-metafile = true
-
-[[files]]
 file = "mods/create-integrated-farming-1.4.4.pw.toml"
 hash = "27e622e18081f1398ec19eb02091c37a50e6f742f3d1c037affa741fedd982e7"
-metafile = true
-
-[[files]]
-file = "mods/create-new-age-1.2.0+neoforge-mc1.21.1.pw.toml"
-hash = "6f702071382fc8fa0aa1607dacac8ce0d7c4b7a6a563f35d3b4163bd6bf7121a"
 metafile = true
 
 [[files]]
@@ -291,8 +316,23 @@ hash = "9653a6f243f86fd03df9fe96400c82cf91b32e6d399218049892a86e2a23719d"
 metafile = true
 
 [[files]]
+file = "mods/create_factory-0.7b-1.21.1.pw.toml"
+hash = "f15bfab7cbf953326d9e752a0f83081b796eebe78c4d640e02ce15971615aaeb"
+metafile = true
+
+[[files]]
 file = "mods/create_factory_logistics-1.21.1-1.6.1-all.pw.toml"
 hash = "13e4811be25609c5e3482f54f21945f4e198ad0f4d535b3a8747ca767512d8e5"
+metafile = true
+
+[[files]]
+file = "mods/create_hypertube-0.6.1-NEOFORGE.pw.toml"
+hash = "d95ad072c7d00b062faf3771a30d8ae9ca11092066f2235bf452ec22834c7d3a"
+metafile = true
+
+[[files]]
+file = "mods/create_ltab-4.1.1.pw.toml"
+hash = "2f5c04fa04676b8c741af194ab6d54cbdd4e8d7392904f14ccef142d5991a730"
 metafile = true
 
 [[files]]
@@ -310,8 +350,18 @@ file = "mods/create_recycle_everything-1.0.1.jar"
 hash = "eab61f8db8120443c30f062082cbbd0db1055d531051276add01f81be0532f8b"
 
 [[files]]
+file = "mods/create_rns-1.3.1-1.21.1-6.pw.toml"
+hash = "4cc6acf3d6e795c47421ecd55dcc18d791e087ba502f647d80ad0a8e9621c804"
+metafile = true
+
+[[files]]
 file = "mods/create_submarine-3.4.8.pw.toml"
 hash = "435cf20623eb6a62753465629caef73a32b28d953dbbb317a2ab1ff0301c0303"
+metafile = true
+
+[[files]]
+file = "mods/create_things_and_misc-4.1.1-neoforge-1.21.1.pw.toml"
+hash = "c35d59a3e16dbb44e0e62670817dcc889514b298e0c88c92378060d6c9d52ed4"
 metafile = true
 
 [[files]]
@@ -335,6 +385,11 @@ hash = "a370aa8d191e5fc0a0177f4f381eee8eceff7cd2ca9a8ed962e7aa8a720a69d1"
 metafile = true
 
 [[files]]
+file = "mods/createbetterfps-1.21.1-1.1.6.pw.toml"
+hash = "379288dde51ab5c6c384e2dcd20788267865e90e1f1b1ea0b1e620e58f116d61"
+metafile = true
+
+[[files]]
 file = "mods/createcafe-1.4.3.pw.toml"
 hash = "dcfb1bb2dd2c07a60a4749fbfc5e8627fbe8abd1ff3950b5b7f78f372b944846"
 metafile = true
@@ -342,6 +397,11 @@ metafile = true
 [[files]]
 file = "mods/createdeco-2.1.3.pw.toml"
 hash = "aa71524676ec878d39f52da708a15895fc8e986da81f41463f630c80f3c4e8d2"
+metafile = true
+
+[[files]]
+file = "mods/createfood-neoforge-1.21.1-3.2.0.pw.toml"
+hash = "7b07f255f4eb2e46dfb166fb10cc30ab0a58480c6cd550ccfaa6ae4a5e9efe43"
 metafile = true
 
 [[files]]
@@ -355,8 +415,8 @@ hash = "ecb2ab3aba8018e8cee9c59710803cf6ac7aeef51c8115ad86cf8cf507937727"
 metafile = true
 
 [[files]]
-file = "mods/createoreexcavation-1.21-1.6.8.pw.toml"
-hash = "9caf1ad54ab86f08e5bea09cdd7c4bc5e6ab590b222ffc099febb11e2a131bca"
+file = "mods/createliquidfuel-3.0.0-1.21.1.pw.toml"
+hash = "ee9646d7aa39472c0b12ca2eb85496fadb1d2b2c9b3b199ebd5059a88b656f23"
 metafile = true
 
 [[files]]
@@ -375,8 +435,28 @@ hash = "f60001267ae9ea257522f4f409bf9edc40abd170f0335195ca127e52668fecc1"
 metafile = true
 
 [[files]]
+file = "mods/culturaldelights-1.21.1-0.19.8.pw.toml"
+hash = "3e0fa82e57294b5ab30ddb0b3705e096b5130fb16a5bb7ebd2d8b47521d951a8"
+metafile = true
+
+[[files]]
 file = "mods/curios-neoforge-9.6.1+1.21.1.pw.toml"
 hash = "75b8fc4228ef999f5c58a8f083fdf7c855360f25917434f837431cf60da4da5e"
+metafile = true
+
+[[files]]
+file = "mods/dashpanels-2.1+neoforge1.21.1.pw.toml"
+hash = "0fb41e62da6ff51a9ef342243992ea1e983b32176bee1a22b2f98e5d5eeb89a4"
+metafile = true
+
+[[files]]
+file = "mods/delightfulcreators-1.2.1.pw.toml"
+hash = "0848a9874b92b414e55e4a451e552b6ecbc7e990b18a8b39d78ee3ad5f89bb4f"
+metafile = true
+
+[[files]]
+file = "mods/displaydelight-1.7.0.pw.toml"
+hash = "41a721455f64f0def47c59a282552f193c7f5568b55dd0120110bd722d752632"
 metafile = true
 
 [[files]]
@@ -414,6 +494,11 @@ hash = "3110e621006de87bf3247875e52b6c6531bb539eaa301930f43183b9fc177608"
 metafile = true
 
 [[files]]
+file = "mods/ends_delight-2.6.1+neoforge.1.21.1.pw.toml"
+hash = "939144a4999ce9f45127d1560317f7be6488520bfa4c111e373f3b49763ff820"
+metafile = true
+
+[[files]]
 file = "mods/entity_model_features-3.3.16-1.21-neoforge.pw.toml"
 hash = "8e3f1d48864f293df04674fadfcb764911f6195deea440af155a680f3e9f4510"
 metafile = true
@@ -426,6 +511,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling-neoforge-1.12.3-mc1.21.1.pw.toml"
 hash = "d8416a5d16a8384e50c5fb269f10757dfd8d094ad6faa22b4e88b6bdc2045981"
+metafile = true
+
+[[files]]
+file = "mods/expandeddelight-0.1.4.pw.toml"
+hash = "5e33294a9d50b1c3aa04bd16f4875741c7b8ca65e4805a98b2846f686be4ed27"
 metafile = true
 
 [[files]]
@@ -446,6 +536,11 @@ metafile = true
 [[files]]
 file = "mods/flerovium-neoforge-1.21.1-1.1.2-all.pw.toml"
 hash = "d95fc2cfe19d5d9617c18a42aeedcc978b4b53393947cb039430bd2af23e9328"
+metafile = true
+
+[[files]]
+file = "mods/fruitsdelight-1.2.14+2.pw.toml"
+hash = "2f7c70a5ee2493f3edb378edbf84692075f0abdcc96a3a474c0d2dbfbeda4016"
 metafile = true
 
 [[files]]
@@ -509,6 +604,11 @@ hash = "99920676b72027dd9ad914b4bfcb34fff7b34e919f64b31680816d62aedc9c58"
 metafile = true
 
 [[files]]
+file = "mods/let-it-walk-propulsion-fix-0.1.1.pw.toml"
+hash = "33dd9cf27fcd30acc59a96a2048ecaf22522b92ab7323eec887ac1f47d23205d"
+metafile = true
+
+[[files]]
 file = "mods/lithium-neoforge-0.15.4+mc1.21.1.pw.toml"
 hash = "115a06cd96017ec4c96fa9d2de56fc33683fd69fd7f96de5d2af6f7a9de3be86"
 metafile = true
@@ -516,6 +616,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched-1.8.1-neoforge-21.1.pw.toml"
 hash = "7f88b493c5a2baa9e2f8c48365d183f9afc65de22569453885d831af618c7912"
+metafile = true
+
+[[files]]
+file = "mods/lodestone-1.21.1-1.8.2.pw.toml"
+hash = "8c2f4bba9409566b337f95d7e54dea444cb22d0b120b2559c1add840b7d833b0"
 metafile = true
 
 [[files]]
@@ -544,6 +649,11 @@ hash = "105b44705b026264d184202bc4ec75f87c78547f4d17c7586f148a8674f1c888"
 metafile = true
 
 [[files]]
+file = "mods/minersdelight-1.21.1-1.4.5.pw.toml"
+hash = "8f462fc9f34c5965594728bb97744d4c41d93057c5ee064848f59908b1e17c2b"
+metafile = true
+
+[[files]]
 file = "mods/modernfix-neoforge-5.28.0+mc1.21.1.pw.toml"
 hash = "6d52e8aace4dee5fd11d682ea2d3c9a633454c1386ef60908f66121810659d29"
 metafile = true
@@ -563,8 +673,18 @@ hash = "7d3e5802c2e2c7c6101a7ba6f8d2b03c428137c7bc2c083353a853db54f7694f"
 metafile = true
 
 [[files]]
+file = "mods/oceansdelight-neoforge-1.0.4-1.21.1.pw.toml"
+hash = "3f4866e539a0a372304c64d2d991f7bc3bbaf81f7dae6641f9bb21595bdbdb4a"
+metafile = true
+
+[[files]]
 file = "mods/polymorph-neoforge-1.1.0+1.21.1.pw.toml"
 hash = "44f887cc4624489b374de5f7f4fb18c9200c9b9500e0774fe75cabae17bbac43"
+metafile = true
+
+[[files]]
+file = "mods/portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.pw.toml"
+hash = "c9b6f113618171bed5eca2c297af3556eb335059ef1361e35efe18f7caaa7251"
 metafile = true
 
 [[files]]
@@ -595,6 +715,11 @@ metafile = true
 [[files]]
 file = "mods/resourcefullib-neoforge-1.21-3.0.12.pw.toml"
 hash = "74e2059566525ce1444efd3e5454f77f38f4e41419ee1222e1199e5032d7a40b"
+metafile = true
+
+[[files]]
+file = "mods/rusticdelight-neoforge-1.21-1.7.1.pw.toml"
+hash = "27014e4992f7610731d4c7a2f46bb9e8d305b02218e393d6caf839952a47d44a"
 metafile = true
 
 [[files]]
@@ -722,8 +847,18 @@ hash = "d2f77d7c01f3deb1f4ab418a8b237bd5120c821afea05a33391aec8147bf71c5"
 metafile = true
 
 [[files]]
+file = "mods/tfmg-1.21.1-1.3.3a-community.pw.toml"
+hash = "8edc241f41df07f14ea7245ad85ea25cc039f1f926a08177c71ec973a52f0bbd"
+metafile = true
+
+[[files]]
 file = "mods/tlib-neoforge-1.5.0-1.21.1.pw.toml"
 hash = "424b07fb62b370c7dcd5182f88d828b307b23d6d49fef9b520c4b2618141760d"
+metafile = true
+
+[[files]]
+file = "mods/westernpump-0.0.14.pw.toml"
+hash = "e8c129b4828aed99e8b4b0826da7d7f66f1b149dce803080fb6bc2d27a28a5d9"
 metafile = true
 
 [[files]]
@@ -739,4 +874,44 @@ metafile = true
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.pw.toml"
 hash = "a11ef78c8c671a36abf9459b345bdb763b59b612db654be41de719dd8bcec3f4"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "e8042f3fec8e20c8ab37e0b783d96adf0e82f9696d931925ff1c83ecf3bbb193"
+preserve = true
+
+[[files]]
+file = "resourcepacks/FreshAnimations_v1.11.2_1.20+.pw.toml"
+hash = "a9c101b8da42fc7e82bd88d5c88f19a6b405b3afaced4663193c0dbe217f2986"
+metafile = true
+
+[[files]]
+file = "shaderpacks/BSL_v10.1.8.pw.toml"
+hash = "13fdad633e414bffe368aa8213536f40af0ef8f1fb27fd4e774b157909e6c8c2"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.pw.toml"
+hash = "df0352e9fb17fd636dd94805a81d798038903c28c7ace17d844682e3342c02b0"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.pw.toml"
+hash = "4ed2803c2aebb28584908c9d95df27d2b31a08a8fd45b8ee221ae88119341d53"
+metafile = true
+
+[[files]]
+file = "world/datapacks/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.pw.toml"
+hash = "816fd0005f4c3715c3a0a1b6d5926fd374554ca51ca78de713ad5759971f967f"
+metafile = true
+
+[[files]]
+file = "world/datapacks/cultivation-climate-fix.pw.toml"
+hash = "795d3fa4476baedc9ffa513d8ca1d2871aba694c9df891204386b2ca6734e96a"
+metafile = true
+
+[[files]]
+file = "world/datapacks/engine-fuels.pw.toml"
+hash = "02cf42d6384d0a938b2943a8cbc2155e0b55cb1348114f0e2e042a2deeefe95c"
 metafile = true

@@ -1,0 +1,8 @@
+name = "westernpump-0.0.14"
+filename = "westernpump-0.0.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/R5wLkBHg/versions/IG2fg4Dn/westernpump-0.0.14.jar"
+hash-format = "sha1"
+hash = "311c7b9c101cf865e966156932b61c5c05a1e13a"
