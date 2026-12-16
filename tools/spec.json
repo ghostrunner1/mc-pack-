@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.2",
+ "version": "2.0.0-alpha.3",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -646,9 +646,9 @@
    "side": "both"
   },
   {
-   "path": "mods/jei-1.21.1-neoforge-19.64.0.455.jar",
-   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/iv3KiVkE/jei-1.21.1-neoforge-19.64.0.455.jar",
-   "hash": "f6d6fc08d54c40752926b570a2220471e8c45c1a",
+   "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+   "hash": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
    "side": "both"
   },
   {
@@ -658,10 +658,24 @@
    "side": "both"
   },
   {
+   "path": "mods/legworks-1.0.0+mc1.21.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9108/516/legworks-1.0.0%2Bmc1.21.1.jar",
+   "hash": "c07375631bc05c3779600839db9359bd15cb20f4",
+   "side": "both",
+   "name": "Create Aeronautics: Landing Legs"
+  },
+  {
    "path": "mods/let-it-walk-propulsion-fix-0.1.1.jar",
    "url": "https://cdn.modrinth.com/data/eE9eJQ9A/versions/26rfOEL6/let-it-walk-propulsion-fix-0.1.1.jar",
    "hash": "d021c296aed39447d15933aec1ed9a0be75d783a",
    "side": "both"
+  },
+  {
+   "path": "mods/let_it_walk-1.0.0.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9867/986/let_it_walk-1.0.0.jar",
+   "hash": "dd12570531aa60466067c677ae0da29bb7200ca5",
+   "side": "both",
+   "name": "Let it Walk!"
   },
   {
    "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
@@ -710,6 +724,12 @@
    "path": "mods/mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
    "url": "https://cdn.modrinth.com/data/B8jaH3P1/versions/jiXRXiSt/mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
    "hash": "05806ff152fab56f7c1b4b215d772ea73611283d",
+   "side": "both"
+  },
+  {
+   "path": "mods/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/EhHegHg5/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+   "hash": "9ccf250d2fa167a4b12634a0b273510b26e4f2de",
    "side": "both"
   },
   {

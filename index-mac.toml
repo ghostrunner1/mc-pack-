@@ -599,8 +599,8 @@ hash = "694c44916dd074b3368f9f62bd88b73538b4f95ed4f014f7b3025832a0ffaf1f"
 metafile = true
 
 [[files]]
-file = "mods/jei-1.21.1-neoforge-19.64.0.455.pw.toml"
-hash = "e1d218c5bf0e5bbe4617204329021e074adad221bc69a109a4c67d516f68da31"
+file = "mods/jei-1.21.1-neoforge-19.76.1.484.pw.toml"
+hash = "018b17fa5bc2013e20d80dacbd34bf45ba1ab14d65cfdcbe4b6d19804103cc35"
 metafile = true
 
 [[files]]
@@ -609,8 +609,18 @@ hash = "99920676b72027dd9ad914b4bfcb34fff7b34e919f64b31680816d62aedc9c58"
 metafile = true
 
 [[files]]
+file = "mods/legworks-1.0.0+mc1.21.1.pw.toml"
+hash = "5f928bcfff3837227ad41489daeb26d0ea6629949b13d3060a49f60558612c71"
+metafile = true
+
+[[files]]
 file = "mods/let-it-walk-propulsion-fix-0.1.1.pw.toml"
 hash = "33dd9cf27fcd30acc59a96a2048ecaf22522b92ab7323eec887ac1f47d23205d"
+metafile = true
+
+[[files]]
+file = "mods/let_it_walk-1.0.0.pw.toml"
+hash = "878feefdbb560dcafdafb48d6a974230dedc7714ccd6b76dd600e54eb296926a"
 metafile = true
 
 [[files]]
@@ -651,6 +661,11 @@ metafile = true
 [[files]]
 file = "mods/mcw-roofs-2.3.2-mc1.21.1neoforge.pw.toml"
 hash = "016b8e9758abec9c6d518af014090d1836bf2f2b73acc65dcc3c9656da7091cf"
+metafile = true
+
+[[files]]
+file = "mods/mezz_config-1.21.1-neoforge-0.7.4-standalone.pw.toml"
+hash = "e9a861301381360b5f700d098f4607669c3d5f5f4a922c75c26159695d097c71"
 metafile = true
 
 [[files]]

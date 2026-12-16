@@ -1,0 +1,8 @@
+name = "Let it Walk!"
+filename = "let_it_walk-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9867/986/let_it_walk-1.0.0.jar"
+hash-format = "sha1"
+hash = "dd12570531aa60466067c677ae0da29bb7200ca5"
