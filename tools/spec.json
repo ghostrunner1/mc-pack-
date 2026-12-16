@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.13",
+ "version": "2.0.0-alpha.14",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1325,6 +1325,64 @@
    "path": "mods/ftb-xmod-compat-neoforge-21.1.15.jar",
    "url": "https://mediafilez.forgecdn.net/files/10118/842/ftb-xmod-compat-neoforge-21.1.15.jar",
    "hash": "8c5fe7c6f070ef82603a9a95ee84bd6bfac4e38f",
+   "side": "both"
+  },
+  {
+   "path": "mods/guardvillagers-2.4.14-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/H1sntfo8/versions/QsyeOCGv/guardvillagers-2.4.14-1.21.1.jar",
+   "hash": "56481369efaaa58369575972fa5dde6ba17006b2",
+   "side": "both"
+  },
+  {
+   "path": "mods/guardvillagerstaczsupport-1.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/QZMNYwRv/versions/G08B7415/guardvillagerstaczsupport-1.2.0.jar",
+   "hash": "211ec5480c7fb847c0c8776cf4c750b5492318e0",
+   "side": "both"
+  },
+  {
+   "path": "mods/create_pillagers_arise-neoforge-1.21.1-132.36.jar",
+   "url": "https://cdn.modrinth.com/data/VT2rW2wr/versions/dSpuz2DS/create_pillagers_arise%20NeoForge%201.21.1-132.36.jar",
+   "hash": "ffc083a957c3e527d9aabf3fb851b780ef443b5a",
+   "side": "both"
+  },
+  {
+   "path": "mods/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
+   "url": "https://cdn.modrinth.com/data/N4vy2cag/versions/7pJnGOUF/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
+   "hash": "4585980db799015b066d37f16beb1b9b62e4a017",
+   "side": "both"
+  },
+  {
+   "path": "mods/immersive_armors-1.7.7+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/eE2Db4YU/versions/LSCebAiM/immersive_armors-1.7.7%2B1.21.1-neoforge.jar",
+   "hash": "590dbb164c8a1a54fad3055dd220f9fbfa8ff13d",
+   "side": "both"
+  },
+  {
+   "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+   "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+   "hash": "b6094adde68bd4b909bc75c64901e1f3fb99ad8f",
+   "side": "both"
+  },
+  {
+   "path": "mods/enchantments-expansion-1.2.1.jar",
+   "url": "https://cdn.modrinth.com/data/mXL7Z0zq/versions/uEm4V8le/enchantments-expansion-1.2.1.jar",
+   "hash": "3a520538d94580d09582700345cafd41d3070b66",
+   "side": "both"
+  },
+  {
+   "path": "mods/enchanted_wands_tomes-1.0.4-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/9WSqjImP/versions/bpswTMpO/enchanted_wands_tomes-1.0.4-neoforge-1.21.1.jar",
+   "hash": "3c139bc5af8ac384a214a77036c3e58f6de4aa63",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/enchantments_expansion_tweaks.js",
+   "local": "repo:kubejs/server_scripts/enchantments_expansion_tweaks.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/wands_tomes_tweaks.js",
+   "local": "repo:kubejs/server_scripts/wands_tomes_tweaks.js",
    "side": "both"
   }
  ]

@@ -1,0 +1,8 @@
+name = "enchantments-expansion-1.2.1"
+filename = "enchantments-expansion-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mXL7Z0zq/versions/uEm4V8le/enchantments-expansion-1.2.1.jar"
+hash-format = "sha1"
+hash = "3a520538d94580d09582700345cafd41d3070b66"

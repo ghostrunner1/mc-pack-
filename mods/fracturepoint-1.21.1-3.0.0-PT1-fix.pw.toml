@@ -1,0 +1,8 @@
+name = "fracturepoint-1.21.1-3.0.0-PT1-fix"
+filename = "fracturepoint-1.21.1-3.0.0-PT1-fix.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/N4vy2cag/versions/7pJnGOUF/fracturepoint-1.21.1-3.0.0-PT1-fix.jar"
+hash-format = "sha1"
+hash = "4585980db799015b066d37f16beb1b9b62e4a017"

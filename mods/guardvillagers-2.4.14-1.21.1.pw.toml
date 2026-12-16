@@ -1,0 +1,8 @@
+name = "guardvillagers-2.4.14-1.21.1"
+filename = "guardvillagers-2.4.14-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H1sntfo8/versions/QsyeOCGv/guardvillagers-2.4.14-1.21.1.jar"
+hash-format = "sha1"
+hash = "56481369efaaa58369575972fa5dde6ba17006b2"

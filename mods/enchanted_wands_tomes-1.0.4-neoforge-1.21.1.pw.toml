@@ -1,0 +1,8 @@
+name = "enchanted_wands_tomes-1.0.4-neoforge-1.21.1"
+filename = "enchanted_wands_tomes-1.0.4-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9WSqjImP/versions/bpswTMpO/enchanted_wands_tomes-1.0.4-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "3c139bc5af8ac384a214a77036c3e58f6de4aa63"

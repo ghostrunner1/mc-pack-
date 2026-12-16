@@ -6,8 +6,16 @@ hash = "32bd82c3e95be79b7d03dbedf042deaa6c8dfbe32b47eaaefb42a323b5883261"
 metafile = true
 
 [[files]]
+file = "kubejs/server_scripts/enchantments_expansion_tweaks.js"
+hash = "bc0664f0edf24ee3bd7cd481bc27988da5d8163c61ac033cfa09682003b1c46e"
+
+[[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"
-hash = "d54ab8daab535a9d75e29faf3d493d59db09117ddfb9a0ba5e75c89bf5ebab5b"
+hash = "5875be58abeb0c8b3f1a26ebc764bb3f6825ea82ae8524a841f7012914cf0d5a"
+
+[[files]]
+file = "kubejs/server_scripts/wands_tomes_tweaks.js"
+hash = "e588c5ddf5bbb6e0ded0ebcd1c7805f2ab2590201e0d50a1b0b1a899a749a6da"
 
 [[files]]
 file = "mods/AutochefsDelight-1.21.1-NeoForge-2.0.3.pw.toml"
@@ -370,6 +378,11 @@ hash = "f195253cbfc1a792358bf4a74f1f31a12d89a233310fa7c63c6736682ebfca4f"
 metafile = true
 
 [[files]]
+file = "mods/create_pillagers_arise-neoforge-1.21.1-132.36.pw.toml"
+hash = "775e14b6097dfc5058aa2481cd331ec2c6f9dfed633a917f805f1cb85ddd919b"
+metafile = true
+
+[[files]]
 file = "mods/create_power_loader-2.0.5-mc1.21.1.pw.toml"
 hash = "53e911295f218755231d7d886b8be022aaf47f846f0e44527d860b8a4fc11c34"
 metafile = true
@@ -484,6 +497,11 @@ hash = "0fb41e62da6ff51a9ef342243992ea1e983b32176bee1a22b2f98e5d5eeb89a4"
 metafile = true
 
 [[files]]
+file = "mods/deeperdarker-neoforge-1.21.1-1.4.1.pw.toml"
+hash = "065eecd89ab109c14c5258df93b03754433365a21a2ac369c483ff3a1628041b"
+metafile = true
+
+[[files]]
 file = "mods/delightfulcreators-1.2.1.pw.toml"
 hash = "0848a9874b92b414e55e4a451e552b6ecbc7e990b18a8b39d78ee3ad5f89bb4f"
 metafile = true
@@ -525,6 +543,16 @@ metafile = true
 [[files]]
 file = "mods/emi-1.1.24+1.21.1+neoforge.pw.toml"
 hash = "3110e621006de87bf3247875e52b6c6531bb539eaa301930f43183b9fc177608"
+metafile = true
+
+[[files]]
+file = "mods/enchanted_wands_tomes-1.0.4-neoforge-1.21.1.pw.toml"
+hash = "e405fb9094e6f8c64f8f64117a3f32dbdbb50cde55a2024ce043042d05bc592d"
+metafile = true
+
+[[files]]
+file = "mods/enchantments-expansion-1.2.1.pw.toml"
+hash = "b20eb34a45930c8e1450c943757e7d759e5d7824a768449e01c0cfbbb1a651b5"
 metafile = true
 
 [[files]]
@@ -578,6 +606,11 @@ hash = "d95fc2cfe19d5d9617c18a42aeedcc978b4b53393947cb039430bd2af23e9328"
 metafile = true
 
 [[files]]
+file = "mods/fracturepoint-1.21.1-3.0.0-PT1-fix.pw.toml"
+hash = "c8706e37fecc3d1ce62051a8d30e69f9f96aef4551730a50b2c42d6a66602ff2"
+metafile = true
+
+[[files]]
 file = "mods/fruitsdelight-1.2.14+2.pw.toml"
 hash = "2f7c70a5ee2493f3edb378edbf84692075f0abdcc96a3a474c0d2dbfbeda4016"
 metafile = true
@@ -623,6 +656,16 @@ hash = "607a0c89b3c88886e9a87f6b483346c361bc5d52ac946b6aec225f120ff50f23"
 metafile = true
 
 [[files]]
+file = "mods/guardvillagers-2.4.14-1.21.1.pw.toml"
+hash = "171efc06570e9df4506dc7e0c09d1a1920e496e673aa3add8b17ce88632ef85c"
+metafile = true
+
+[[files]]
+file = "mods/guardvillagerstaczsupport-1.2.0.pw.toml"
+hash = "069a240c8779a611f08db4be5149a9f50a3b55692857b8b6fa9925f76afef5c9"
+metafile = true
+
+[[files]]
 file = "mods/gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.1.3.pw.toml"
 hash = "762e27676faee575b0285d8c30fb828220d052ea5d7ed3c4a5ae9153f36a5700"
 metafile = true
@@ -640,6 +683,11 @@ metafile = true
 [[files]]
 file = "mods/hybrid_aquatic-neoforge-1.21.1-1.7.5.pw.toml"
 hash = "d95123a1625266792e80debf475a59e5021adde4bf40d9976130270a8edfeb30"
+metafile = true
+
+[[files]]
+file = "mods/immersive_armors-1.7.7+1.21.1-neoforge.pw.toml"
+hash = "a3aa940ff17d0bd988de65cac302778079d60e4ea880dc26f27ed9fbdd5e7a6b"
 metafile = true
 
 [[files]]
