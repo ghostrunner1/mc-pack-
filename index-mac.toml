@@ -324,8 +324,8 @@ hash = "27e622e18081f1398ec19eb02091c37a50e6f742f3d1c037affa741fedd982e7"
 metafile = true
 
 [[files]]
-file = "mods/create-stuff-additions_neoforge-1.21.1_v2.1.5a.pw.toml"
-hash = "41ce63759e8cabe79e11024d5b6ee18175ec9e55e451476029498c544154a66a"
+file = "mods/create-stuff-additions1.21.1_v2.1.4b.pw.toml"
+hash = "79776ab94cf4e3c64b83600ca91f7ed8b376585b537d3b3813fac7ad26f8dda9"
 metafile = true
 
 [[files]]
