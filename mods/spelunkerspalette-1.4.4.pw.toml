@@ -1,0 +1,8 @@
+name = "spelunkerspalette-1.4.4"
+filename = "spelunkerspalette-1.4.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OWNJpWZE/versions/IEr3s4Qq/spelunkerspalette-1.4.4.jar"
+hash-format = "sha1"
+hash = "b6236df3bfc3801cfd30ddee2fae98b7255eff4a"
