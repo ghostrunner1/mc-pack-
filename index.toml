@@ -658,6 +658,11 @@ hash = "7f88b493c5a2baa9e2f8c48365d183f9afc65de22569453885d831af618c7912"
 metafile = true
 
 [[files]]
+file = "mods/loconautics-0.1.4BETA.pw.toml"
+hash = "cf85b50b56ee71eedd5a310d615d77130fdae9c466cc13189d4e0e6d1d9f50be"
+metafile = true
+
+[[files]]
 file = "mods/lodestone-1.21.1-1.8.2.pw.toml"
 hash = "8c2f4bba9409566b337f95d7e54dea444cb22d0b120b2559c1add840b7d833b0"
 metafile = true

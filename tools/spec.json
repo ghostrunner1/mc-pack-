@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.5",
+ "version": "2.0.0-alpha.6",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -722,6 +722,12 @@
    "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
    "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar",
    "hash": "88cdded5b617e19b4d2676948b5550699de23578",
+   "side": "both"
+  },
+  {
+   "path": "mods/loconautics-0.1.4BETA.jar",
+   "url": "https://cdn.modrinth.com/data/VeDZqxHa/versions/UFlwCsft/loconautics-0.1.4BETA.jar",
+   "hash": "d79a687e210fa889a62d5b282ad4e48604d9732d",
    "side": "both"
   },
   {
