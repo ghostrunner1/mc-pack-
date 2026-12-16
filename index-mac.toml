@@ -6,6 +6,10 @@ hash = "32bd82c3e95be79b7d03dbedf042deaa6c8dfbe32b47eaaefb42a323b5883261"
 metafile = true
 
 [[files]]
+file = "kubejs/server_scripts/tacz_disable_default_guns.js"
+hash = "d54ab8daab535a9d75e29faf3d493d59db09117ddfb9a0ba5e75c89bf5ebab5b"
+
+[[files]]
 file = "mods/AutochefsDelight-1.21.1-NeoForge-2.0.3.pw.toml"
 hash = "b8ecaa864560ff9508ddb20d0fbc848e841cc35949bac58360373f50c359a2df"
 metafile = true
