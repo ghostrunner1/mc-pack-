@@ -1,0 +1,8 @@
+name = "taczjs-neoforge-1.5.0-mc1.21.1"
+filename = "taczjs-neoforge-1.5.0-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pAcsgLW2/versions/zWUTgff5/taczjs-neoforge-1.5.0-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "76f40d26033144cf1c02dde0c9a81d62b5d09854"

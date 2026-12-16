@@ -184,6 +184,11 @@ hash = "54e6b80cc30f1993ea4105c6f8c2db0cccc47d449651437356cd73de4fe422b0"
 metafile = true
 
 [[files]]
+file = "mods/better-advanced-tooltips-2101.1.0-build.5.pw.toml"
+hash = "f7e8dece7d3119f1bd33a75d5d03ced8fb57159b0638b900e64daefc250948f9"
+metafile = true
+
+[[files]]
 file = "mods/bits_n_bobs-2.3.5.pw.toml"
 hash = "d8c9adbf210d35e4a83c077af0ba7e27651b7ee3c65e4e36f53a7eb17c133b54"
 metafile = true
@@ -445,6 +450,11 @@ hash = "75b8fc4228ef999f5c58a8f083fdf7c855360f25917434f837431cf60da4da5e"
 metafile = true
 
 [[files]]
+file = "mods/daffasarsenal-3.8.0.3_neoforge_neofix1.pw.toml"
+hash = "87c6dbea33db72fc0f0539a28993e3bd80dd508776afb13ccd9cd899f3851883"
+metafile = true
+
+[[files]]
 file = "mods/dashpanels-2.1+neoforge1.21.1.pw.toml"
 hash = "0fb41e62da6ff51a9ef342243992ea1e983b32176bee1a22b2f98e5d5eeb89a4"
 metafile = true
@@ -564,6 +574,11 @@ hash = "607a0c89b3c88886e9a87f6b483346c361bc5d52ac946b6aec225f120ff50f23"
 metafile = true
 
 [[files]]
+file = "mods/gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.1.3.pw.toml"
+hash = "762e27676faee575b0285d8c30fb828220d052ea5d7ed3c4a5ae9153f36a5700"
+metafile = true
+
+[[files]]
 file = "mods/handcrafted-neoforge-1.21.1-4.0.3.pw.toml"
 hash = "7962fc708ca22170f8dc49ab178708f60f5dcc6b14e0c6a6a75beee193a5b248"
 metafile = true
@@ -601,6 +616,16 @@ metafile = true
 [[files]]
 file = "mods/kotlinforforge-5.13.0-all.pw.toml"
 hash = "99920676b72027dd9ad914b4bfcb34fff7b34e919f64b31680816d62aedc9c58"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-create-neoforge-2101.3.1-build.18.pw.toml"
+hash = "de83d83d875d2b1267f83583100f9bce84b3d194ffd2c67af28d2ef53db2a9bf"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-neoforge-2101.7.2-build.381.pw.toml"
+hash = "df61aeaa8d976cc2cc09752e91392ebe6a42821704ff3b9e3c8d1411611a6f3b"
 metafile = true
 
 [[files]]
@@ -733,6 +758,11 @@ hash = "74e2059566525ce1444efd3e5454f77f38f4e41419ee1222e1199e5032d7a40b"
 metafile = true
 
 [[files]]
+file = "mods/rhino-2101.2.7-build.85.pw.toml"
+hash = "6b5ec9d3e6ddb011e5fa82837e04e631610d90c0dd3ec96df7534695a3659240"
+metafile = true
+
+[[files]]
 file = "mods/rusticdelight-neoforge-1.21-1.7.1.pw.toml"
 hash = "27014e4992f7610731d4c7a2f46bb9e8d305b02218e393d6caf839952a47d44a"
 metafile = true
@@ -854,6 +884,31 @@ metafile = true
 [[files]]
 file = "mods/supplementaries-1.21.1-4.1.6-neoforge.pw.toml"
 hash = "bed8a5f77dc39270070cfa2cd4c8db4cd600096cd9285c49807c3c5a7b06c7da"
+metafile = true
+
+[[files]]
+file = "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.pw.toml"
+hash = "0dffd94c9b57cc71dcb5cb2616c0ff4846f4d52af87d0e8e3d06960fc4ee9594"
+metafile = true
+
+[[files]]
+file = "mods/tacz_c-1.0.2+neoforge.1.21.1.pw.toml"
+hash = "bf97b585069092adce842a215594037e20e55c0a7edd57fc9d9e98fbbe84161f"
+metafile = true
+
+[[files]]
+file = "mods/tacz_x_guns_lights_addon-neoforge-1.21.1-2.8.2.pw.toml"
+hash = "b2ab02e807dee8d68cfdda8bb10e51d08b6c5dd70c113b14b01559eebcec73e6"
+metafile = true
+
+[[files]]
+file = "mods/taczaddon-1.2.0-hotfix2-neoforge-1.21.1.pw.toml"
+hash = "8106b14f10b2be2fe74fb75f9110091431875dd49e0eeeeae75e68a475bc931f"
+metafile = true
+
+[[files]]
+file = "mods/taczjs-neoforge-1.5.0-mc1.21.1.pw.toml"
+hash = "9104abefb43b55991b307c0a085070a13eb587e8ae3e3f0623a060696a1fdbed"
 metafile = true
 
 [[files]]
