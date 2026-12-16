@@ -1,0 +1,8 @@
+name = "reeses-sodium-options-neoforge-2.2.6+mc1.21.1"
+filename = "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Bh37bMuy/versions/nRS0RBpc/reeses-sodium-options-neoforge-2.2.6%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "2222aa3ad9aa9688b63f7640a6015467c06691c1"

@@ -380,8 +380,8 @@ hash = "a370aa8d191e5fc0a0177f4f381eee8eceff7cd2ca9a8ed962e7aa8a720a69d1"
 metafile = true
 
 [[files]]
-file = "mods/createbetterfps-1.21.1-1.1.6.pw.toml"
-hash = "379288dde51ab5c6c384e2dcd20788267865e90e1f1b1ea0b1e620e58f116d61"
+file = "mods/createbetterfps-1.21.1-1.1.5.pw.toml"
+hash = "0d8555eb0129da058170c77773f405acaba2b1a039840a3c38dfed819fa48a0c"
 metafile = true
 
 [[files]]
@@ -718,8 +718,8 @@ hash = "f09e53905e14e957e077d770e7a8bae9e7698dc85a609a3d88b0f46a62013423"
 metafile = true
 
 [[files]]
-file = "mods/reeses-sodium-options-neoforge-2.2.9+mc1.21.1.pw.toml"
-hash = "dc1069c600c72ad51f73cbd63622382ff3b3954a2c4f6c938a1797d3d7b3e292"
+file = "mods/reeses-sodium-options-neoforge-2.2.6+mc1.21.1.pw.toml"
+hash = "1e96ae8b16233a6c33ef322d9f16cfb0bf9cde607b34d95dc526f338116713a3"
 metafile = true
 
 [[files]]
@@ -793,13 +793,13 @@ hash = "9b30df3865835aff683a1072f5e024489fe65a23b8acce39d2d44c245943882a"
 metafile = true
 
 [[files]]
-file = "mods/sodium-extra-neoforge-0.9.7+mc1.21.1.pw.toml"
-hash = "4de43aa09f020491f034c2ca44e71ba6ca8aeffc3d8f78467100124d6ac33ec8"
+file = "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.pw.toml"
+hash = "0d3c66332d10fda0dc12fd3603f42a6bc09bc6a634affbff69e2f7cfb7647966"
 metafile = true
 
 [[files]]
-file = "mods/sodium-neoforge-0.8.15+mc1.21.1.pw.toml"
-hash = "b5e91e2b056a1a24b0b6c8483b556128b5604d1f996ebe16cfd0c835c70987db"
+file = "mods/sodium-neoforge-0.8.13+mc1.21.1.pw.toml"
+hash = "85ff8d94b59ab4fa8707694fe35ae1af69d40cbf5a52a2026b8d9fcf61faab08"
 metafile = true
 
 [[files]]

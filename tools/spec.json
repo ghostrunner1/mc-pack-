@@ -334,9 +334,9 @@
    "side": "both"
   },
   {
-   "path": "mods/createbetterfps-1.21.1-1.1.6.jar",
-   "url": "https://cdn.modrinth.com/data/lMYIHZNH/versions/Ky9tEdcm/createbetterfps-1.21.1-1.1.6.jar",
-   "hash": "7e3a3d09e96f79c010b4ab168b2f95c5739f4a68",
+   "path": "mods/createbetterfps-1.21.1-1.1.5.jar",
+   "url": "https://cdn.modrinth.com/data/lMYIHZNH/versions/dxmPYimo/createbetterfps-1.21.1-1.1.5.jar",
+   "hash": "c06111569e30af58d1cec4b4ee4b545f0021172a",
    "side": "client"
   },
   {
@@ -826,9 +826,9 @@
    "side": "both"
   },
   {
-   "path": "mods/reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/j25gmOs5/reeses-sodium-options-neoforge-2.2.9%2Bmc1.21.1.jar",
-   "hash": "baa73ea3ddfce10072d1a5f6aea91b23aa207e90",
+   "path": "mods/reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/nRS0RBpc/reeses-sodium-options-neoforge-2.2.6%2Bmc1.21.1.jar",
+   "hash": "2222aa3ad9aa9688b63f7640a6015467c06691c1",
    "side": "client"
   },
   {
@@ -924,15 +924,15 @@
    "variant": "mac,intel"
   },
   {
-   "path": "mods/sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/EFEzBx1v/sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar",
-   "hash": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71",
+   "path": "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/T819dLGI/sodium-extra-neoforge-0.9.5%2Bmc1.21.1.jar",
+   "hash": "6ca433df0ad08ce8413582e75dcae7619414a068",
    "side": "client"
   },
   {
-   "path": "mods/sodium-neoforge-0.8.15+mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
-   "hash": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
+   "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+   "hash": "1757289be21ed18db5b0d90703fa3db1b2de5693",
    "side": "client"
   },
   {
