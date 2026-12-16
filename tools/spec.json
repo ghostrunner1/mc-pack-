@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.7",
+ "version": "2.0.0-alpha.8",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1228,6 +1228,13 @@
    "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
    "hash": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
    "side": "client"
+  },
+  {
+   "path": "resourcepacks/Midnighttiggers-Default-Connected-Textures.zip",
+   "url": "https://cdn.modrinth.com/data/TjOXlt9Y/versions/UPBKvt5T/Midnighttigger%27s%20Default%20Connected%20Textures.zip",
+   "hash": "ccff4dd7354b7fdcc241e59ec770d194ccbd2ac7",
+   "side": "client",
+   "name": "Midnighttigger's Default Connected Textures (Fusion)"
   },
   {
    "path": "shaderpacks/BSL_v10.1.8.zip",

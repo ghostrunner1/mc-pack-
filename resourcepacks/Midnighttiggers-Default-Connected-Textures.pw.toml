@@ -1,0 +1,8 @@
+name = "Midnighttigger's Default Connected Textures (Fusion)"
+filename = "Midnighttiggers-Default-Connected-Textures.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TjOXlt9Y/versions/UPBKvt5T/Midnighttigger%27s%20Default%20Connected%20Textures.zip"
+hash-format = "sha1"
+hash = "ccff4dd7354b7fdcc241e59ec770d194ccbd2ac7"

@@ -987,12 +987,17 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "e8042f3fec8e20c8ab37e0b783d96adf0e82f9696d931925ff1c83ecf3bbb193"
+hash = "e48572981e80f1784fa039b3f091924527aa2ab0aec40e4c5748b217f72155db"
 preserve = true
 
 [[files]]
 file = "resourcepacks/FreshAnimations_v1.11.2_1.20+.pw.toml"
 hash = "a9c101b8da42fc7e82bd88d5c88f19a6b405b3afaced4663193c0dbe217f2986"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Midnighttiggers-Default-Connected-Textures.pw.toml"
+hash = "c90a53e8c03b33142c34b6eedcdfa97b0d4a1ca3533ef9db76e866eba5543ebf"
 metafile = true
 
 [[files]]
