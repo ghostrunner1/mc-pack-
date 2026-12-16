@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.15",
+ "version": "2.0.0-alpha.16",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1343,12 +1343,6 @@
    "path": "mods/create_pillagers_arise-neoforge-1.21.1-132.36.jar",
    "url": "https://cdn.modrinth.com/data/VT2rW2wr/versions/dSpuz2DS/create_pillagers_arise%20NeoForge%201.21.1-132.36.jar",
    "hash": "ffc083a957c3e527d9aabf3fb851b780ef443b5a",
-   "side": "both"
-  },
-  {
-   "path": "mods/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
-   "url": "https://cdn.modrinth.com/data/N4vy2cag/versions/7pJnGOUF/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
-   "hash": "4585980db799015b066d37f16beb1b9b62e4a017",
    "side": "both"
   },
   {
