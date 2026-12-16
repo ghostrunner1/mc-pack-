@@ -912,6 +912,11 @@ hash = "3baa27c304b7947a3e7d6f5910b3b9e6b9fda065284ca7f219072ccc62c6d2e1"
 metafile = true
 
 [[files]]
+file = "mods/spartan_weaponry_unofficial-1.2.4-1.21.1.pw.toml"
+hash = "b18ea8f73230f571caf37133f7b66fc67348b4f275f869897f4d2f3f9e5d5bbe"
+metafile = true
+
+[[files]]
 file = "mods/spelunkerspalette-1.4.4.pw.toml"
 hash = "2bd5b71912155a8da966432a982686274dea3dfb544ecac723d997eb76a29738"
 metafile = true

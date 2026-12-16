@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.8",
+ "version": "2.0.0-alpha.9",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1047,6 +1047,12 @@
    "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar",
    "hash": "9430cc2ab64ff89d698be593769fb9f9ee4efae6",
    "side": "server"
+  },
+  {
+   "path": "mods/spartan_weaponry_unofficial-1.2.4-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/w8V2GMiK/versions/oAeYGjm9/spartan_weaponry_unofficial-1.2.4-1.21.1.jar",
+   "hash": "15d546bd8446306d89c45a7e25a8cf88a12aeac9",
+   "side": "both"
   },
   {
    "path": "mods/spelunkerspalette-1.4.4.jar",

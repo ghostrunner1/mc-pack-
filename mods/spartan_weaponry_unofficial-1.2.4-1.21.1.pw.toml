@@ -1,0 +1,8 @@
+name = "spartan_weaponry_unofficial-1.2.4-1.21.1"
+filename = "spartan_weaponry_unofficial-1.2.4-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/w8V2GMiK/versions/oAeYGjm9/spartan_weaponry_unofficial-1.2.4-1.21.1.jar"
+hash-format = "sha1"
+hash = "15d546bd8446306d89c45a7e25a8cf88a12aeac9"
