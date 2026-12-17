@@ -853,6 +853,11 @@ hash = "3f4866e539a0a372304c64d2d991f7bc3bbaf81f7dae6641f9bb21595bdbdb4a"
 metafile = true
 
 [[files]]
+file = "mods/player-animation-lib-forge-2.0.4+1.21.1.pw.toml"
+hash = "ac6faccf5bc52408517fb501080325b13e8b6f9b727246162d6a740406440748"
+metafile = true
+
+[[files]]
 file = "mods/polymorph-neoforge-1.1.0+1.21.1.pw.toml"
 hash = "44f887cc4624489b374de5f7f4fb18c9200c9b9500e0774fe75cabae17bbac43"
 metafile = true

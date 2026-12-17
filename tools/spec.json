@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.38",
+ "version": "2.0.0-alpha.39",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1355,6 +1355,12 @@
    "path": "mods/zrikons_military_armor-1.0.2-neoforge-1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/TbpolJwJ/versions/pGTyY70z/zrikons_military_armor-1.0.2-neoforge-1.21.1.jar",
    "hash": "e05fdb408c9ed618a3efc454c5cb01c42be3606c",
+   "side": "both"
+  },
+  {
+   "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+   "hash": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
    "side": "both"
   },
   {
