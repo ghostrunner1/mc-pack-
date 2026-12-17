@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.22",
+ "version": "2.0.0-alpha.23",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -463,7 +463,7 @@
    "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
    "hash": "6646ca07ee59ceb2545d3301e396a100401f4537",
    "side": "client",
-   "variant": "main,mac"
+   "variant": "main"
   },
   {
    "path": "mods/dnd_aero_compat-1.0.0.jar",
@@ -1368,10 +1368,10 @@
    "side": "both"
   },
   {
-   "path": "config/DistantHorizons.toml",
-   "local": "repo:config/DistantHorizons.toml",
-   "preserve": true,
-   "variant": "mac"
+   "path": "mods/climbable_ropes-2.2.3.jar",
+   "url": "https://cdn.modrinth.com/data/jImqv1M5/versions/MQNJGin9/climbable_ropes-2.2.3.jar",
+   "hash": "33c67a1602e84f23fc9e54786738b2110df93d27",
+   "side": "both"
   }
  ]
 }

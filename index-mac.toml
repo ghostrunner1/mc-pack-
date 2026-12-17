@@ -1,11 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/DistantHorizons.toml"
-hash = "89fcae6094b26bc9c00f9a5bffb5447ed4285bb1343743d9bd1c116b51282053"
-preserve = true
-
-[[files]]
 file = "config/paxi/resourcepacks/BlackPigs.pw.toml"
 hash = "32bd82c3e95be79b7d03dbedf042deaa6c8dfbe32b47eaaefb42a323b5883261"
 metafile = true
@@ -75,11 +70,6 @@ metafile = true
 [[files]]
 file = "mods/DiagonalFences-v21.1.1-1.21.1-NeoForge.pw.toml"
 hash = "53d841759b8e04538054ffe246c33c62a4bba563cd984ec3241cab2aac7ddc86"
-metafile = true
-
-[[files]]
-file = "mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.pw.toml"
-hash = "e3e705107ea98f1f072455794dd092570be190b2813042b51b7c890c7fb48269"
 metafile = true
 
 [[files]]
@@ -266,6 +256,11 @@ metafile = true
 [[files]]
 file = "mods/chefsdelight-1.0.6.pw.toml"
 hash = "72d6ee647ae737dfd726ada8f7d69bdb2a11b93c4baef6481ee92906ce891ffe"
+metafile = true
+
+[[files]]
+file = "mods/climbable_ropes-2.2.3.pw.toml"
+hash = "d8bf678aba5a0e4104cf466fdd91b3cc3fa97d11d3c6d299590040bd20e5998c"
 metafile = true
 
 [[files]]

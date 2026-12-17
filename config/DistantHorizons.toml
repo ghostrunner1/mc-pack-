@@ -1,6 +1,0 @@
-# Distant Horizons: на macOS (OpenGL 4.1) шейдер SSAO не компилируется (dFdxFine),
-# DH падает в каждом кадре и рука от первого лица не рисуется. Остальные настройки DH заполнит сам.
-[client]
-	[client.advanced]
-		[client.advanced.graphics]
-			enableSsao = false
