@@ -1117,6 +1117,11 @@ hash = "a11ef78c8c671a36abf9459b345bdb763b59b612db654be41de719dd8bcec3f4"
 metafile = true
 
 [[files]]
+file = "mods/zrikons_military_armor-1.0.2-neoforge-1.21.1.pw.toml"
+hash = "cf22d3fab1edd977936893b3584c4786986cc3edb32a2c3d09a26b1e9c5b92d2"
+metafile = true
+
+[[files]]
 file = "options.txt"
 hash = "e48572981e80f1784fa039b3f091924527aa2ab0aec40e4c5748b217f72155db"
 preserve = true

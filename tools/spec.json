@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.37",
+ "version": "2.0.0-alpha.38",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1349,6 +1349,12 @@
    "path": "mods/immersive_armors-1.7.7+1.21.1-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/eE2Db4YU/versions/LSCebAiM/immersive_armors-1.7.7%2B1.21.1-neoforge.jar",
    "hash": "590dbb164c8a1a54fad3055dd220f9fbfa8ff13d",
+   "side": "both"
+  },
+  {
+   "path": "mods/zrikons_military_armor-1.0.2-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/TbpolJwJ/versions/pGTyY70z/zrikons_military_armor-1.0.2-neoforge-1.21.1.jar",
+   "hash": "e05fdb408c9ed618a3efc454c5cb01c42be3606c",
    "side": "both"
   },
   {
