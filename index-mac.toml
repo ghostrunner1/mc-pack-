@@ -651,6 +651,11 @@ hash = "607a0c89b3c88886e9a87f6b483346c361bc5d52ac946b6aec225f120ff50f23"
 metafile = true
 
 [[files]]
+file = "mods/gla-1.2.0.pw.toml"
+hash = "76a8148b8e1f00b8470fd03be72c12f33008814f38dac8bdeb225eda322ef11f"
+metafile = true
+
+[[files]]
 file = "mods/guardvillagers-2.4.14-1.21.1.pw.toml"
 hash = "171efc06570e9df4506dc7e0c09d1a1920e496e673aa3add8b17ce88632ef85c"
 metafile = true
@@ -872,11 +877,6 @@ metafile = true
 [[files]]
 file = "mods/regions-unexplored-0.6.3-neoforge-21.1.pw.toml"
 hash = "c9412fbaaeb5b82262a3ae0922cc5b979bd6480bf9e264be3f0fcb3c3144ac9c"
-metafile = true
-
-[[files]]
-file = "mods/renderscale-neoforge-1.21.1-1.2.pw.toml"
-hash = "c6b2cbefbc896f33e0dc1ef0c1c8f05e7dee7ea08b307509fb26b4389551fd45"
 metafile = true
 
 [[files]]

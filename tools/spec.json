@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.25",
+ "version": "2.0.0-alpha.26",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -884,13 +884,6 @@
    "side": "both"
   },
   {
-   "path": "mods/renderscale-neoforge-1.21.1-1.2.jar",
-   "url": "https://cdn.modrinth.com/data/Va8PJBFX/versions/7OH5N3Tc/renderscale-neoforge-1.21.1-1.2.jar",
-   "hash": "85c3ba1418b8a653840eacf32aacd106701b000e",
-   "side": "client",
-   "variant": "mac,intel"
-  },
-  {
    "path": "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
    "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
    "hash": "24389c8e48ff0e8594e4686b750c494c66a5f8df",
@@ -1370,6 +1363,13 @@
    "path": "config/DistantHorizons.toml",
    "local": "repo:config/DistantHorizons.toml",
    "preserve": true,
+   "variant": "mac"
+  },
+  {
+   "path": "mods/gla-1.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/I8Eiesvj/versions/3y0lo8dU/gla-1.2.0.jar",
+   "hash": "a8e3f1e253557826516f78c3c2b294b20309265e",
+   "side": "client",
    "variant": "mac"
   }
  ]

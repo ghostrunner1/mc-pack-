@@ -865,11 +865,6 @@ hash = "c9412fbaaeb5b82262a3ae0922cc5b979bd6480bf9e264be3f0fcb3c3144ac9c"
 metafile = true
 
 [[files]]
-file = "mods/renderscale-neoforge-1.21.1-1.2.pw.toml"
-hash = "c6b2cbefbc896f33e0dc1ef0c1c8f05e7dee7ea08b307509fb26b4389551fd45"
-metafile = true
-
-[[files]]
 file = "mods/resourcefullib-neoforge-1.21-3.0.12.pw.toml"
 hash = "74e2059566525ce1444efd3e5454f77f38f4e41419ee1222e1199e5032d7a40b"
 metafile = true

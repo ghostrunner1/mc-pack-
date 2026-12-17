@@ -1,8 +1,0 @@
-name = "renderscale-neoforge-1.21.1-1.2"
-filename = "renderscale-neoforge-1.21.1-1.2.jar"
-side = "client"
-
-[download]
-url = "https://cdn.modrinth.com/data/Va8PJBFX/versions/7OH5N3Tc/renderscale-neoforge-1.21.1-1.2.jar"
-hash-format = "sha1"
-hash = "85c3ba1418b8a653840eacf32aacd106701b000e"
