@@ -1,0 +1,2 @@
+# Flywheel: рендер Create. DEFAULT = Flywheel выбирает сам (instancing/indirect).
+backend = "DEFAULT"

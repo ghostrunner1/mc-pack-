@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.39",
+ "version": "2.0.0-alpha.40",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1438,6 +1438,11 @@
    "path": "config/graveyard.json5",
    "local": "repo:config/graveyard.json5",
    "side": "both"
+  },
+  {
+   "path": "config/flywheel-client.toml",
+   "local": "repo:config/flywheel-client.toml",
+   "side": "client"
   }
  ]
 }
