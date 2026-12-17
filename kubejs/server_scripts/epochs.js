@@ -244,12 +244,12 @@ function chooseGun(server, captain, defender) {
   const epoch = d.getInt('epoch')
   if (epoch <= 0) return null
   let e = epoch
-  if (!captain && !defender && epoch > 1) {
+  if (!captain && !defender) {
     const share = TRANSITION[Math.min(daysSinceStart(server), TRANSITION_DAYS - 1)]
-    if (Math.random() > share) e = epoch - 1
-  } else if (!captain && !defender && epoch === 1) {
-    const share = TRANSITION[Math.min(daysSinceStart(server), TRANSITION_DAYS - 1)]
-    if (Math.random() > share) return null
+    if (Math.random() > share) {
+      if (epoch === 1) return null
+      e = epoch - 1
+    }
   }
   const pools = POOLS[e]
   if (captain) return pickFrom(pools.captain)
@@ -290,37 +290,39 @@ ServerEvents.tick(event => {
   if (event.server.tickCount % 1200 === 0) updateEpoch(event.server)
 })
 
+function epochStatusCommand(ctx) {
+  try {
+    const srv = ctx.source.server
+    updateEpoch(srv)
+    const data = epochData(srv)
+    const cur = data.getInt('epoch')
+    ctx.source.sendSystemMessage(Text.of('Эпоха ' + cur + ' (' + EPOCH_NAMES[cur] + '), цель ' + data.getInt('epochTarget') + ', дней с начала: ' + daysSinceStart(srv)))
+  } catch (err) {
+    ctx.source.sendSystemMessage(Text.red('/epoch: ' + err))
+  }
+  return 1
+}
+
+function epochSetCommand(ctx) {
+  try {
+    const srv = ctx.source.server
+    const value = Math.max(0, Math.min(4, IntegerArgumentType.getInteger(ctx, 'value')))
+    const data = epochData(srv)
+    data.putInt('epochTarget', value)
+    data.putInt('epoch', value)
+    data.putLong('epochStart', Math.floor(dayTime(srv) - TRANSITION_DAYS * DAY_TICKS))
+    ctx.source.sendSystemMessage(Text.of('Эпоха установлена: ' + value + ' (' + EPOCH_NAMES[value] + ', переход завершён)'))
+  } catch (err) {
+    ctx.source.sendSystemMessage(Text.red('/epoch set: ' + err))
+  }
+  return 1
+}
+
 ServerEvents.commandRegistry(event => {
-  const { commands: Commands } = event
-  const status = ctx => {
-    try {
-      const server = ctx.source.server
-      updateEpoch(server)
-      const d = epochData(server)
-      const epoch = d.getInt('epoch')
-      ctx.source.sendSystemMessage(Text.of('Эпоха ' + epoch + ' (' + EPOCH_NAMES[epoch] + '), цель ' + d.getInt('epochTarget') + ', дней с начала: ' + daysSinceStart(server)))
-    } catch (e) {
-      ctx.source.sendSystemMessage(Text.red('/epoch: ' + e))
-    }
-    return 1
-  }
-  const setEpoch = ctx => {
-    try {
-      const server = ctx.source.server
-      const v = Math.max(0, Math.min(4, IntegerArgumentType.getInteger(ctx, 'value')))
-      const d = epochData(server)
-      d.putInt('epochTarget', v)
-      d.putInt('epoch', v)
-      d.putLong('epochStart', Math.floor(dayTime(server) - TRANSITION_DAYS * DAY_TICKS))
-      ctx.source.sendSystemMessage(Text.of('Эпоха установлена: ' + v + ' (' + EPOCH_NAMES[v] + ', переход завершён)'))
-    } catch (e) {
-      ctx.source.sendSystemMessage(Text.red('/epoch set: ' + e))
-    }
-    return 1
-  }
+  const Commands = event.commands
   event.register(Commands.literal('epoch')
     .requires(src => src.hasPermission(2))
-    .executes(status)
-    .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, 4)).executes(setEpoch)))
+    .executes(ctx => epochStatusCommand(ctx))
+    .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, 4)).executes(ctx => epochSetCommand(ctx))))
   )
 })
