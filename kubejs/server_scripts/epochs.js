@@ -222,7 +222,7 @@ function reachEpoch(server, epoch, player) {
 
 function pickWeighted(weights) {
   var r = Math.random()
-  for (const k in weights) {
+  for (var k in weights) {
     r -= weights[k]
     if (r <= 0) return k
   }
@@ -259,8 +259,10 @@ function chooseGun(server, captain, defender) {
 }
 
 PlayerEvents.inventoryChanged(event => {
+  var pl = event.player
+  if (pl.isCreative() || pl.isSpectator()) return
   var id = event.item.id
-  for (const epoch in EPOCH_TRIGGERS) {
+  for (var epoch in EPOCH_TRIGGERS) {
     if (EPOCH_TRIGGERS[epoch].indexOf(id) >= 0) {
       reachEpoch(event.server, parseInt(epoch), event.player)
     }

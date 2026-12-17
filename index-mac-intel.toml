@@ -15,7 +15,7 @@ hash = "bc0664f0edf24ee3bd7cd481bc27988da5d8163c61ac033cfa09682003b1c46e"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "6169cbef8d613d9ab2e0bf165e1d195b62403f6e57e9e3666e5cbc48e8d9bdb3"
+hash = "39935f33c7dca69ceb3b71a01fab4467f7fe97e73449115c4a27c7567b7d4f61"
 
 [[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"
