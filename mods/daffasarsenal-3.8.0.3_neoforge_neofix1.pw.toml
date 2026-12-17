@@ -1,8 +1,0 @@
-name = "daffasarsenal-3.8.0.3_neoforge_neofix1"
-filename = "daffasarsenal-3.8.0.3_neoforge_neofix1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/11K9aTv9/versions/2ljgpuYp/daffasarsenal-3.8.0.3_neoforge_neofix1.jar"
-hash-format = "sha1"
-hash = "84c26829e5facb6e046ef7d7c76970ce0d9ae37b"

@@ -11,7 +11,7 @@ hash = "bc0664f0edf24ee3bd7cd481bc27988da5d8163c61ac033cfa09682003b1c46e"
 
 [[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"
-hash = "5875be58abeb0c8b3f1a26ebc764bb3f6825ea82ae8524a841f7012914cf0d5a"
+hash = "25381fab239bf69cb99260cdab0d9d5ac9e6fdd38ca25c5d25aeeddb7c830b0b"
 
 [[files]]
 file = "kubejs/server_scripts/wands_tomes_tweaks.js"
@@ -479,11 +479,6 @@ metafile = true
 [[files]]
 file = "mods/curios-neoforge-9.6.1+1.21.1.pw.toml"
 hash = "75b8fc4228ef999f5c58a8f083fdf7c855360f25917434f837431cf60da4da5e"
-metafile = true
-
-[[files]]
-file = "mods/daffasarsenal-3.8.0.3_neoforge_neofix1.pw.toml"
-hash = "87c6dbea33db72fc0f0539a28993e3bd80dd508776afb13ccd9cd899f3851883"
 metafile = true
 
 [[files]]

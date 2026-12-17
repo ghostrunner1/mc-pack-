@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.18",
+ "version": "2.0.0-alpha.19",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -432,12 +432,6 @@
    "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
    "hash": "0655348ff267e114dff016332ea7ed4527b43284",
-   "side": "both"
-  },
-  {
-   "path": "mods/daffasarsenal-3.8.0.3_neoforge_neofix1.jar",
-   "url": "https://cdn.modrinth.com/data/11K9aTv9/versions/2ljgpuYp/daffasarsenal-3.8.0.3_neoforge_neofix1.jar",
-   "hash": "84c26829e5facb6e046ef7d7c76970ce0d9ae37b",
    "side": "both"
   },
   {
