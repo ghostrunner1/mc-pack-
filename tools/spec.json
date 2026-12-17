@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.20",
+ "version": "2.0.0-alpha.21",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1372,6 +1372,12 @@
    "path": "kubejs/server_scripts/wands_tomes_tweaks.js",
    "local": "repo:kubejs/server_scripts/wands_tomes_tweaks.js",
    "side": "both"
+  },
+  {
+   "path": "config/DistantHorizons.toml",
+   "local": "repo:config/DistantHorizons.toml",
+   "preserve": true,
+   "variant": "mac"
   }
  ]
 }

@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "89fcae6094b26bc9c00f9a5bffb5447ed4285bb1343743d9bd1c116b51282053"
+preserve = true
+
+[[files]]
 file = "config/paxi/resourcepacks/BlackPigs.pw.toml"
 hash = "32bd82c3e95be79b7d03dbedf042deaa6c8dfbe32b47eaaefb42a323b5883261"
 metafile = true
