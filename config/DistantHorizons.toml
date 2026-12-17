@@ -1,0 +1,9 @@
+# Distant Horizons на macOS (Apple Silicon, через GLA): шейдеры SSAO (dFdxFine) и Generic Rendering
+# не компилируются; после ошибки DH портит состояние OpenGL и пропадает рука от первого лица.
+# Остальные настройки DH заполнит сам.
+[client]
+	[client.advanced]
+		[client.advanced.graphics]
+			enableSsao = false
+			[client.advanced.graphics.genericRendering]
+				enableGenericRendering = false
