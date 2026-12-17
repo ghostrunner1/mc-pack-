@@ -1441,7 +1441,7 @@
   },
   {
    "path": "config/flywheel-client.toml",
-   "local": "repo:config/flywheel-client.toml",
+   "local": "repo:_files/config/flywheel-client.toml",
    "side": "client"
   },
   {

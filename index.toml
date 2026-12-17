@@ -35,6 +35,10 @@ file = "kubejs/server_scripts/wands_tomes_tweaks.js"
 hash = "e588c5ddf5bbb6e0ded0ebcd1c7805f2ab2590201e0d50a1b0b1a899a749a6da"
 
 [[files]]
+file = "kubejs/startup_scripts/zrikons_armor_fix.js"
+hash = "4bc48c34b6b998708801d73579e317eb593c0001cb676e5d154908f3195c47a0"
+
+[[files]]
 file = "mods/AutochefsDelight-1.21.1-NeoForge-2.0.3.pw.toml"
 hash = "b8ecaa864560ff9508ddb20d0fbc848e841cc35949bac58360373f50c359a2df"
 metafile = true
