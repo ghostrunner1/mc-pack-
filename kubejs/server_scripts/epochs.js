@@ -176,7 +176,7 @@ const POOLS = {
 const GUN_INFO = {"uzi":{"mode":"AUTO","mag":20},"hk_mk23":{"mode":"SEMI","mag":12},"spr15hb":{"mode":"SEMI","mag":15},"m700":{"mode":"SEMI","mag":5},"m95":{"mode":"SEMI","mag":5},"cz75":{"mode":"AUTO","mag":16},"db_long":{"mode":"SEMI","mag":2},"fn_evolys":{"mode":"AUTO","mag":75},"vector45":{"mode":"AUTO","mag":20},"qbz_191":{"mode":"AUTO","mag":30},"scar_l":{"mode":"AUTO","mag":30},"type_81":{"mode":"AUTO","mag":30},"springfield1873":{"mode":"SEMI","mag":1},"ump45":{"mode":"AUTO","mag":25},"g36k":{"mode":"AUTO","mag":30},"hk_mp5a5":{"mode":"AUTO","mag":30},"qr_24":{"mode":"AUTO","mag":32},"aug":{"mode":"AUTO","mag":30},"taurus943":{"mode":"SEMI","mag":8},"scar_h":{"mode":"SEMI","mag":20},"ak74m":{"mode":"AUTO","mag":30},"hcar":{"mode":"AUTO","mag":20},"m1866":{"mode":"AUTO","mag":5},"p90":{"mode":"AUTO","mag":50},"db_short":{"mode":"BURST","mag":2},"mrad":{"mode":"SEMI","mag":10},"rhino357":{"mode":"SEMI","mag":6},"rpg7":{"mode":"SEMI","mag":1},"m1911":{"mode":"SEMI","mag":7},"timeless50":{"mode":"SEMI","mag":8},"hk416d":{"mode":"AUTO","mag":30},"m249":{"mode":"AUTO","mag":75},"fn_fal":{"mode":"SEMI","mag":20},"m16a1":{"mode":"AUTO","mag":20},"hk_mp7a1":{"mode":"AUTO","mag":20},"kar98":{"mode":"SEMI","mag":4},"deagle":{"mode":"SEMI","mag":7},"glock_17":{"mode":"SEMI","mag":17},"urgi":{"mode":"AUTO","mag":30},"tec_9":{"mode":"AUTO","mag":20},"spas_12":{"mode":"SEMI","mag":5},"qbz_95":{"mode":"AUTO","mag":30},"deagle_golden":{"mode":"SEMI","mag":9},"aa12":{"mode":"SEMI","mag":8},"taurus500":{"mode":"SEMI","mag":5},"ai_awp":{"mode":"SEMI","mag":5},"b93r":{"mode":"BURST","mag":20},"m9a4":{"mode":"SEMI","mag":17},"m4a1":{"mode":"AUTO","mag":30},"m107":{"mode":"SEMI","mag":10},"scar_mk20":{"mode":"SEMI","mag":10},"minigun":{"mode":"AUTO","mag":100},"m1897":{"mode":"AUTO","mag":5},"mk18":{"mode":"AUTO","mag":30},"m870":{"mode":"SEMI","mag":5},"m1014":{"mode":"SEMI","mag":6},"rpk":{"mode":"AUTO","mag":40},"m16a4":{"mode":"BURST","mag":30},"hm50b":{"mode":"SEMI","mag":10},"lonetrail":{"mode":"SEMI","mag":1},"mk14":{"mode":"SEMI","mag":10},"p320":{"mode":"SEMI","mag":12},"sks_tactical":{"mode":"SEMI","mag":10},"m320":{"mode":"SEMI","mag":1},"hk_g3":{"mode":"SEMI","mag":20},"svd":{"mode":"SEMI","mag":10},"mcx_spear_lt":{"mode":"AUTO","mag":30},"pkm":{"mode":"AUTO","mag":75},"ak47":{"mode":"AUTO","mag":30},"ak12":{"mode":"AUTO","mag":30}}
 
 function epochData(server) {
-  const d = server.persistentData
+  var d = server.persistentData
   if (!d.contains('epoch')) {
     d.putInt('epoch', 0)
     d.putInt('epochTarget', 0)
@@ -190,12 +190,12 @@ function dayTime(server) {
 }
 
 function daysSinceStart(server) {
-  const d = epochData(server)
+  var d = epochData(server)
   return Math.floor((dayTime(server) - Number(d.getLong('epochStart'))) / DAY_TICKS)
 }
 
 function startEpoch(server, epoch) {
-  const d = epochData(server)
+  var d = epochData(server)
   d.putInt('epoch', epoch)
   d.putLong('epochStart', dayTime(server))
   server.tell(Text.gold('⚔ ' + (EPOCH_RUMORS[epoch] || '')).italic())
@@ -204,16 +204,16 @@ function startEpoch(server, epoch) {
 
 // Следующая эпоха стартует, только когда переход предыдущей закончен.
 function updateEpoch(server) {
-  const d = epochData(server)
-  const epoch = d.getInt('epoch')
-  const target = d.getInt('epochTarget')
+  var d = epochData(server)
+  var epoch = d.getInt('epoch')
+  var target = d.getInt('epochTarget')
   if (target > epoch && (epoch === 0 || daysSinceStart(server) >= TRANSITION_DAYS)) {
     startEpoch(server, epoch + 1)
   }
 }
 
 function reachEpoch(server, epoch, player) {
-  const d = epochData(server)
+  var d = epochData(server)
   if (epoch <= d.getInt('epochTarget')) return
   d.putInt('epochTarget', epoch)
   console.info('[epochs] веха эпохи ' + epoch + ' достигнута игроком ' + player.username)
@@ -221,7 +221,7 @@ function reachEpoch(server, epoch, player) {
 }
 
 function pickWeighted(weights) {
-  let r = Math.random()
+  var r = Math.random()
   for (const k in weights) {
     r -= weights[k]
     if (r <= 0) return k
@@ -234,32 +234,32 @@ function pickFrom(list) {
 }
 
 function makeGun(id) {
-  const info = GUN_INFO[id] || { mode: 'SEMI', mag: 10 }
+  var info = GUN_INFO[id] || { mode: 'SEMI', mag: 10 }
   return Item.of('tacz:modern_kinetic_gun[minecraft:custom_data={GunId:"tacz:' + id + '",GunFireMode:"' + info.mode + '",GunCurrentAmmoCount:' + info.mag + ',HasBulletInBarrel:1b}]')
 }
 
 function chooseGun(server, captain, defender) {
   updateEpoch(server)
-  const d = epochData(server)
-  const epoch = d.getInt('epoch')
+  var d = epochData(server)
+  var epoch = d.getInt('epoch')
   if (epoch <= 0) return null
-  let e = epoch
+  var e = epoch
   if (!captain && !defender) {
-    const share = TRANSITION[Math.min(daysSinceStart(server), TRANSITION_DAYS - 1)]
+    var share = TRANSITION[Math.min(daysSinceStart(server), TRANSITION_DAYS - 1)]
     if (Math.random() > share) {
       if (epoch === 1) return null
       e = epoch - 1
     }
   }
-  const pools = POOLS[e]
+  var pools = POOLS[e]
   if (captain) return pickFrom(pools.captain)
-  let role = pickWeighted(ROLE_WEIGHTS[e])
+  var role = pickWeighted(ROLE_WEIGHTS[e])
   if (!pools[role] || pools[role].length === 0) role = 'rifleman'
   return pickFrom(pools[role])
 }
 
 PlayerEvents.inventoryChanged(event => {
-  const id = event.item.id
+  var id = event.item.id
   for (const epoch in EPOCH_TRIGGERS) {
     if (EPOCH_TRIGGERS[epoch].indexOf(id) >= 0) {
       reachEpoch(event.server, parseInt(epoch), event.player)
@@ -272,15 +272,15 @@ EntityEvents.spawned('minecraft:pillager', event => {
 })
 
 function armPillager(event) {
-  const entity = event.entity
+  var entity = event.entity
   if (event.level.isClientSide()) return
-  const pd = entity.persistentData
+  var pd = entity.persistentData
   if (pd.getBoolean('epochArmed')) return
   pd.putBoolean('epochArmed', true)
-  const head = entity.getItemBySlot(EquipmentSlot.HEAD)
-  const captain = entity.isPatrolLeader() || (!head.isEmpty() && head.id === 'minecraft:white_banner')
-  const defender = entity.isPersistenceRequired()
-  const gunId = chooseGun(event.server, captain, defender)
+  var head = entity.getItemBySlot(EquipmentSlot.HEAD)
+  var captain = entity.isPatrolLeader() || (!head.isEmpty() && head.id === 'minecraft:white_banner')
+  var defender = entity.isPersistenceRequired()
+  var gunId = chooseGun(event.server, captain, defender)
   if (!gunId) return
   entity.setItemSlot(EquipmentSlot.MAINHAND, makeGun(gunId))
   entity.setDropChance(EquipmentSlot.MAINHAND, 0)
@@ -292,10 +292,10 @@ ServerEvents.tick(event => {
 
 function epochStatusCommand(ctx) {
   try {
-    const srv = ctx.source.server
+    var srv = ctx.source.server
     updateEpoch(srv)
-    const data = epochData(srv)
-    const cur = data.getInt('epoch')
+    var data = epochData(srv)
+    var cur = data.getInt('epoch')
     ctx.source.sendSystemMessage(Text.of('Эпоха ' + cur + ' (' + EPOCH_NAMES[cur] + '), цель ' + data.getInt('epochTarget') + ', дней с начала: ' + daysSinceStart(srv)))
   } catch (err) {
     ctx.source.sendSystemMessage(Text.red('/epoch: ' + err))
@@ -305,9 +305,9 @@ function epochStatusCommand(ctx) {
 
 function epochSetCommand(ctx) {
   try {
-    const srv = ctx.source.server
-    const value = Math.max(0, Math.min(4, IntegerArgumentType.getInteger(ctx, 'value')))
-    const data = epochData(srv)
+    var srv = ctx.source.server
+    var value = Math.max(0, Math.min(4, IntegerArgumentType.getInteger(ctx, 'value')))
+    var data = epochData(srv)
     data.putInt('epochTarget', value)
     data.putInt('epoch', value)
     data.putLong('epochStart', Math.floor(dayTime(srv) - TRANSITION_DAYS * DAY_TICKS))
@@ -319,7 +319,7 @@ function epochSetCommand(ctx) {
 }
 
 ServerEvents.commandRegistry(event => {
-  const Commands = event.commands
+  var Commands = event.commands
   event.register(Commands.literal('epoch')
     .requires(src => src.hasPermission(2))
     .executes(ctx => epochStatusCommand(ctx))
