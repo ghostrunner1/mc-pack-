@@ -2,8 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/graveyard.json5"
-hash = "81580f8ea81d4dc4141ca7155294794ea9cb09897d34d443d82da56d4f913ae1"
-preserve = true
+hash = "84bb6e6186a26dd8423ba07205f2e424ab1547f289754f957b8250ec03d55863"
 
 [[files]]
 file = "config/guardvillagerstaczsupport-common.toml"

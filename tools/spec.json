@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.36",
+ "version": "2.0.0-alpha.37",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1425,8 +1425,7 @@
   {
    "path": "config/graveyard.json5",
    "local": "repo:config/graveyard.json5",
-   "side": "both",
-   "preserve": true
+   "side": "both"
   }
  ]
 }
