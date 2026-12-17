@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.21",
+ "version": "2.0.0-alpha.22",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -136,12 +136,6 @@
    "path": "mods/chefsdelight-1.0.6.jar",
    "url": "https://cdn.modrinth.com/data/pvcsfne4/versions/N8hZwT7r/chefsdelight-1.0.6.jar",
    "hash": "9e5992b895dbde9f31fd2f0590dcac925adfcc55",
-   "side": "both"
-  },
-  {
-   "path": "mods/climbable_ropes-2.2.3.jar",
-   "url": "https://cdn.modrinth.com/data/jImqv1M5/versions/MQNJGin9/climbable_ropes-2.2.3.jar",
-   "hash": "33c67a1602e84f23fc9e54786738b2110df93d27",
    "side": "both"
   },
   {

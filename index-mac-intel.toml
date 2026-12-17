@@ -259,11 +259,6 @@ hash = "72d6ee647ae737dfd726ada8f7d69bdb2a11b93c4baef6481ee92906ce891ffe"
 metafile = true
 
 [[files]]
-file = "mods/climbable_ropes-2.2.3.pw.toml"
-hash = "d8bf678aba5a0e4104cf466fdd91b3cc3fa97d11d3c6d299590040bd20e5998c"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config-15.0.166-neoforge.pw.toml"
 hash = "eff1ac093ffa280917562b556691388fa869b6f27a68d2242811a7fc8d4cbd62"
 metafile = true
