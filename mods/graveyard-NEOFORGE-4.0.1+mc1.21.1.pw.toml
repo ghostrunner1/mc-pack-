@@ -1,0 +1,8 @@
+name = "graveyard-NEOFORGE-4.0.1+mc1.21.1"
+filename = "graveyard-NEOFORGE-4.0.1+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QivVPB8W/versions/cA7hmRfp/graveyard-NEOFORGE-4.0.1%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "eda871e48b28eefa2be8067dad72c2d36e8f31ff"

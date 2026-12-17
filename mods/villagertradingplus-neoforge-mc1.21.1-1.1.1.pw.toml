@@ -1,0 +1,8 @@
+name = "villagertradingplus-neoforge-mc1.21.1-1.1.1"
+filename = "villagertradingplus-neoforge-mc1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DhOXUfnP/versions/6KPiLeG9/villagertradingplus-neoforge-mc1.21.1-1.1.1.jar"
+hash-format = "sha1"
+hash = "8ffd86625d67bd911d7f2e90ef5b2f67ab3630ef"

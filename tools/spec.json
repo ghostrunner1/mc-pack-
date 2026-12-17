@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.35",
+ "version": "2.0.0-alpha.36",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1328,6 +1328,18 @@
    "side": "both"
   },
   {
+   "path": "mods/graveyard-NEOFORGE-4.0.1+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/QivVPB8W/versions/cA7hmRfp/graveyard-NEOFORGE-4.0.1%2Bmc1.21.1.jar",
+   "hash": "eda871e48b28eefa2be8067dad72c2d36e8f31ff",
+   "side": "both"
+  },
+  {
+   "path": "mods/villagertradingplus-neoforge-mc1.21.1-1.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/DhOXUfnP/versions/6KPiLeG9/villagertradingplus-neoforge-mc1.21.1-1.1.1.jar",
+   "hash": "8ffd86625d67bd911d7f2e90ef5b2f67ab3630ef",
+   "side": "both"
+  },
+  {
    "path": "mods/create_pillagers_arise-neoforge-1.21.1-132.36.jar",
    "url": "https://cdn.modrinth.com/data/VT2rW2wr/versions/dSpuz2DS/create_pillagers_arise%20NeoForge%201.21.1-132.36.jar",
    "hash": "ffc083a957c3e527d9aabf3fb851b780ef443b5a",
@@ -1409,6 +1421,12 @@
    "path": "config/guardvillagerstaczsupport-common.toml",
    "local": "repo:config/guardvillagerstaczsupport-common.toml",
    "side": "both"
+  },
+  {
+   "path": "config/graveyard.json5",
+   "local": "repo:config/graveyard.json5",
+   "side": "both",
+   "preserve": true
   }
  ]
 }

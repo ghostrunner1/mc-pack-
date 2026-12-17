@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/graveyard.json5"
+hash = "81580f8ea81d4dc4141ca7155294794ea9cb09897d34d443d82da56d4f913ae1"
+preserve = true
+
+[[files]]
 file = "config/guardvillagerstaczsupport-common.toml"
 hash = "422f5d3f4d29a93843b0dac06fae4fd660f5018fe330300c094c190cc0edb114"
 
@@ -655,6 +660,11 @@ hash = "607a0c89b3c88886e9a87f6b483346c361bc5d52ac946b6aec225f120ff50f23"
 metafile = true
 
 [[files]]
+file = "mods/graveyard-NEOFORGE-4.0.1+mc1.21.1.pw.toml"
+hash = "33c9d59dc28b6fbf4bc5b5e5dc7cf3c4771ee45f44d23eea70f2f451b2d95c19"
+metafile = true
+
+[[files]]
 file = "mods/guardvillagers-2.4.14-1.21.1.pw.toml"
 hash = "171efc06570e9df4506dc7e0c09d1a1920e496e673aa3add8b17ce88632ef85c"
 metafile = true
@@ -1065,6 +1075,11 @@ metafile = true
 [[files]]
 file = "mods/tlib-neoforge-1.5.0-1.21.1.pw.toml"
 hash = "424b07fb62b370c7dcd5182f88d828b307b23d6d49fef9b520c4b2618141760d"
+metafile = true
+
+[[files]]
+file = "mods/villagertradingplus-neoforge-mc1.21.1-1.1.1.pw.toml"
+hash = "1d816dda0a95a7a7f8a56497a17732d940f69bd11037a0add40273b99378ca91"
 metafile = true
 
 [[files]]
