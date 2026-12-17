@@ -30,6 +30,7 @@ const ROLE_WEIGHTS = {
   4: { rifleman: 0.55, marksman: 0.25, heavy: 0.20 }
 }
 const EquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
+const IntegerArgumentType = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')
 const POOLS = {
  "1": {
   "rifleman": [
@@ -185,12 +186,12 @@ function epochData(server) {
 }
 
 function dayTime(server) {
-  return server.overworld().dayTime
+  return Number(server.overworld().getDayTime())
 }
 
 function daysSinceStart(server) {
   const d = epochData(server)
-  return Math.floor((dayTime(server) - d.getLong('epochStart')) / DAY_TICKS)
+  return Math.floor((dayTime(server) - Number(d.getLong('epochStart'))) / DAY_TICKS)
 }
 
 function startEpoch(server, epoch) {
@@ -267,6 +268,10 @@ PlayerEvents.inventoryChanged(event => {
 })
 
 EntityEvents.spawned('minecraft:pillager', event => {
+  try { armPillager(event) } catch (e) { console.error('[epochs] ошибка вооружения: ' + e) }
+})
+
+function armPillager(event) {
   const entity = event.entity
   if (event.level.isClientSide()) return
   const pd = entity.persistentData
@@ -279,33 +284,43 @@ EntityEvents.spawned('minecraft:pillager', event => {
   if (!gunId) return
   entity.setItemSlot(EquipmentSlot.MAINHAND, makeGun(gunId))
   entity.setDropChance(EquipmentSlot.MAINHAND, 0)
-})
+}
 
 ServerEvents.tick(event => {
   if (event.server.tickCount % 1200 === 0) updateEpoch(event.server)
 })
 
 ServerEvents.commandRegistry(event => {
-  const { commands: Commands, arguments: Arguments } = event
-  event.register(Commands.literal('epoch')
-    .requires(src => src.hasPermission(2))
-    .executes(ctx => {
+  const { commands: Commands } = event
+  const status = ctx => {
+    try {
       const server = ctx.source.server
       updateEpoch(server)
       const d = epochData(server)
       const epoch = d.getInt('epoch')
       ctx.source.sendSystemMessage(Text.of('Эпоха ' + epoch + ' (' + EPOCH_NAMES[epoch] + '), цель ' + d.getInt('epochTarget') + ', дней с начала: ' + daysSinceStart(server)))
-      return 1
-    })
-    .then(Commands.literal('set').then(Commands.argument('value', Arguments.INTEGER.create(event)).executes(ctx => {
+    } catch (e) {
+      ctx.source.sendSystemMessage(Text.red('/epoch: ' + e))
+    }
+    return 1
+  }
+  const setEpoch = ctx => {
+    try {
       const server = ctx.source.server
-      const v = Math.max(0, Math.min(4, Arguments.INTEGER.getResult(ctx, 'value')))
+      const v = Math.max(0, Math.min(4, IntegerArgumentType.getInteger(ctx, 'value')))
       const d = epochData(server)
       d.putInt('epochTarget', v)
       d.putInt('epoch', v)
-      d.putLong('epochStart', dayTime(server) - TRANSITION_DAYS * DAY_TICKS)
-      ctx.source.sendSystemMessage(Text.of('Эпоха установлена: ' + v + ' (переход завершён)'))
-      return 1
-    })))
+      d.putLong('epochStart', Math.floor(dayTime(server) - TRANSITION_DAYS * DAY_TICKS))
+      ctx.source.sendSystemMessage(Text.of('Эпоха установлена: ' + v + ' (' + EPOCH_NAMES[v] + ', переход завершён)'))
+    } catch (e) {
+      ctx.source.sendSystemMessage(Text.red('/epoch set: ' + e))
+    }
+    return 1
+  }
+  event.register(Commands.literal('epoch')
+    .requires(src => src.hasPermission(2))
+    .executes(status)
+    .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, 4)).executes(setEpoch)))
   )
 })
