@@ -1,0 +1,6 @@
+# Guard Villagers TACZ Support: оружие разбойникам выдаёт скрипт эпох (kubejs/server_scripts/epochs.js),
+# поэтому случайная выдача модом выключена. Зомби без оружия (решение Олега).
+pillager_tacz_enabled = true
+pillager_tacz_weapon_spawn_chance = 0.0
+pillager_tacz_weapon_drop_chance = 0.02
+zombie_tacz_weapon_spawn_chance = 0.0

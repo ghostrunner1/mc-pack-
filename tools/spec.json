@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.27",
+ "version": "2.0.0-alpha.28",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1385,6 +1385,16 @@
    "hash": "d681b1555f28b521f1967a8e8ed84f8c281a7aba",
    "side": "client",
    "name": "I Like Vanilla"
+  },
+  {
+   "path": "kubejs/server_scripts/epochs.js",
+   "local": "repo:kubejs/server_scripts/epochs.js",
+   "side": "both"
+  },
+  {
+   "path": "config/guardvillagerstaczsupport-common.toml",
+   "local": "repo:config/guardvillagerstaczsupport-common.toml",
+   "side": "both"
   }
  ]
 }

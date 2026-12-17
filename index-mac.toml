@@ -6,6 +6,10 @@ hash = "aca08dac850d48f9f30a5805b6d2b895dae56311651ba7abe2cf22722a06c5f5"
 preserve = true
 
 [[files]]
+file = "config/guardvillagerstaczsupport-common.toml"
+hash = "422f5d3f4d29a93843b0dac06fae4fd660f5018fe330300c094c190cc0edb114"
+
+[[files]]
 file = "config/paxi/resourcepacks/BlackPigs.pw.toml"
 hash = "32bd82c3e95be79b7d03dbedf042deaa6c8dfbe32b47eaaefb42a323b5883261"
 metafile = true
@@ -13,6 +17,10 @@ metafile = true
 [[files]]
 file = "kubejs/server_scripts/enchantments_expansion_tweaks.js"
 hash = "bc0664f0edf24ee3bd7cd481bc27988da5d8163c61ac033cfa09682003b1c46e"
+
+[[files]]
+file = "kubejs/server_scripts/epochs.js"
+hash = "d2991c28f333469f8d2c5ebec86ed1d68b21ea68efc209ddd094dcbf590a409b"
 
 [[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"
