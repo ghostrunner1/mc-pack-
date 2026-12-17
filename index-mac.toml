@@ -610,6 +610,11 @@ hash = "d95fc2cfe19d5d9617c18a42aeedcc978b4b53393947cb039430bd2af23e9328"
 metafile = true
 
 [[files]]
+file = "mods/footsteps-neoforge-1.21.1-1.0.0.pw.toml"
+hash = "f07ba06f9998b1b43274d87e9d921b7ae33f542f40f45a64a75d9e10c3c03892"
+metafile = true
+
+[[files]]
 file = "mods/fruitsdelight-1.2.14+2.pw.toml"
 hash = "2f7c70a5ee2493f3edb378edbf84692075f0abdcc96a3a474c0d2dbfbeda4016"
 metafile = true
@@ -820,6 +825,11 @@ hash = "8f462fc9f34c5965594728bb97744d4c41d93057c5ee064848f59908b1e17c2b"
 metafile = true
 
 [[files]]
+file = "mods/misplacedambience-1.1.0-mc1.21.1-neoforge.pw.toml"
+hash = "275b1acbc0c7ca05ff758178686a4fb2aadd2ac6c877d227fe462df72c807f58"
+metafile = true
+
+[[files]]
 file = "mods/modernfix-neoforge-5.28.0+mc1.21.1.pw.toml"
 hash = "6d52e8aace4dee5fd11d682ea2d3c9a633454c1386ef60908f66121810659d29"
 metafile = true
@@ -836,6 +846,11 @@ hash = "7ca26db4648589b7f76694c249d5096c0c0afb7615fe6adf9f638c6c825c15e7"
 [[files]]
 file = "mods/naturalist-2.0.7-neoforge-1.21.1.pw.toml"
 hash = "7d3e5802c2e2c7c6101a7ba6f8d2b03c428137c7bc2c083353a853db54f7694f"
+metafile = true
+
+[[files]]
+file = "mods/nullpresence-1.0.3-neoforge1.21.1.pw.toml"
+hash = "d4b48ec1baa4b892553606eb87b8aeece25ceebedcf80281baabff4f760207fb"
 metafile = true
 
 [[files]]

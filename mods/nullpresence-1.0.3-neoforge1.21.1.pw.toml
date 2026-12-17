@@ -1,0 +1,8 @@
+name = "nullpresence-1.0.3-neoforge1.21.1"
+filename = "nullpresence-1.0.3-neoforge1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pmfJLWBt/versions/WwUtCPGe/nullpresence-1.0.3-neoforge1.21.1.jar"
+hash-format = "sha1"
+hash = "b0129d2cd7903b94e36c0420e61e6fc718ac8407"

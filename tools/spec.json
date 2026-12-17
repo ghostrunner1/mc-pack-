@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.34",
+ "version": "2.0.0-alpha.35",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1307,6 +1307,24 @@
    "path": "mods/guardvillagerstaczsupport-1.2.0.jar",
    "url": "https://cdn.modrinth.com/data/QZMNYwRv/versions/G08B7415/guardvillagerstaczsupport-1.2.0.jar",
    "hash": "211ec5480c7fb847c0c8776cf4c750b5492318e0",
+   "side": "both"
+  },
+  {
+   "path": "mods/footsteps-neoforge-1.21.1-1.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/7Vpd1bcN/versions/6mhwMzu5/footsteps-neoforge-1.21.1-1.0.0.jar",
+   "hash": "1682c75dfb03a536a9ba935b5656dd19fc64c1a6",
+   "side": "both"
+  },
+  {
+   "path": "mods/nullpresence-1.0.3-neoforge1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/pmfJLWBt/versions/WwUtCPGe/nullpresence-1.0.3-neoforge1.21.1.jar",
+   "hash": "b0129d2cd7903b94e36c0420e61e6fc718ac8407",
+   "side": "both"
+  },
+  {
+   "path": "mods/misplacedambience-1.1.0-mc1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/oSs3mp4q/versions/zEaUN5UD/misplacedambience-1.1.0-mc1.21.1-neoforge.jar",
+   "hash": "63b666a362949d549ee25c9c4da7e79c9be01d2f",
    "side": "both"
   },
   {
