@@ -242,6 +242,11 @@ hash = "f7e8dece7d3119f1bd33a75d5d03ced8fb57159b0638b900e64daefc250948f9"
 metafile = true
 
 [[files]]
+file = "mods/bettercombat-neoforge-2.4.0+1.21.1.pw.toml"
+hash = "4b3eeb59914c9e7bebdebdb8ec2a3c9057741453e2401ba721acd0af01cb4522"
+metafile = true
+
+[[files]]
 file = "mods/bits_n_bobs-2.3.5.pw.toml"
 hash = "d8c9adbf210d35e4a83c077af0ba7e27651b7ee3c65e4e36f53a7eb17c133b54"
 metafile = true
