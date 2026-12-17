@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.26",
+ "version": "2.0.0-alpha.27",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1371,6 +1371,20 @@
    "hash": "a8e3f1e253557826516f78c3c2b294b20309265e",
    "side": "client",
    "variant": "mac"
+  },
+  {
+   "path": "shaderpacks/superDuperVanilla.zip",
+   "url": "https://cdn.modrinth.com/data/LMIZZNxZ/versions/m7R51bAE/superDuperVanilla.zip",
+   "hash": "fbe234a362bdfad799fb0a2f40e3cf968964f032",
+   "side": "client",
+   "name": "Super Duper Vanilla"
+  },
+  {
+   "path": "shaderpacks/I_Like_Vanilla_v1.5.0b.zip",
+   "url": "https://cdn.modrinth.com/data/DoODk4HD/versions/lrndU3YJ/I%20Like%20Vanilla%20v1.5.0b.zip",
+   "hash": "d681b1555f28b521f1967a8e8ed84f8c281a7aba",
+   "side": "client",
+   "name": "I Like Vanilla"
   }
  ]
 }

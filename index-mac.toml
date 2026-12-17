@@ -1114,6 +1114,16 @@ hash = "4ed2803c2aebb28584908c9d95df27d2b31a08a8fd45b8ee221ae88119341d53"
 metafile = true
 
 [[files]]
+file = "shaderpacks/I_Like_Vanilla_v1.5.0b.pw.toml"
+hash = "40343e3be32f1323e13c79fa18d8ea721d3a754ca52fedc8edf52e63d40ac030"
+metafile = true
+
+[[files]]
+file = "shaderpacks/superDuperVanilla.pw.toml"
+hash = "f7799b17875d29a32bb2e00bfbe5e83773dce97ab687a36ef82aa3b4c9e0838e"
+metafile = true
+
+[[files]]
 file = "world/datapacks/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.pw.toml"
 hash = "816fd0005f4c3715c3a0a1b6d5926fd374554ca51ca78de713ad5759971f967f"
 metafile = true
