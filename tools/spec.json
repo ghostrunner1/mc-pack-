@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.31",
+ "version": "2.0.0-alpha.32",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -35,10 +35,6 @@
    "url": "https://cdn.modrinth.com/data/P26k79kP/versions/6kk7ruR3/aeroworks-1.5.0.jar",
    "hash": "0dffcd74781e2f7d0495c4aad1165eb3473476ec",
    "side": "both"
-  },
-  {
-   "path": "mods/alltheleaks-1.1.13+1.21.1-neoforge.jar",
-   "local": "repo:mods/alltheleaks-1.1.13+1.21.1-neoforge.jar"
   },
   {
    "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",

@@ -190,10 +190,6 @@ hash = "85c047e1c5469f4ee616fad55bfda4502cec648804f04a068dc264f24b52fdf5"
 metafile = true
 
 [[files]]
-file = "mods/alltheleaks-1.1.13+1.21.1-neoforge.jar"
-hash = "c9b76623003dd05dda452d9ed42cb23623b09383fe9ac1efb41c46a3b69ff601"
-
-[[files]]
 file = "mods/appleskin-neoforge-mc1.21-3.0.9.pw.toml"
 hash = "dacbc17346463c02da20c4807343aa5f40d3962937bfb64b58c35d8769ceacef"
 metafile = true
