@@ -651,11 +651,6 @@ hash = "607a0c89b3c88886e9a87f6b483346c361bc5d52ac946b6aec225f120ff50f23"
 metafile = true
 
 [[files]]
-file = "mods/gla-1.2.0.pw.toml"
-hash = "76a8148b8e1f00b8470fd03be72c12f33008814f38dac8bdeb225eda322ef11f"
-metafile = true
-
-[[files]]
 file = "mods/guardvillagers-2.4.14-1.21.1.pw.toml"
 hash = "171efc06570e9df4506dc7e0c09d1a1920e496e673aa3add8b17ce88632ef85c"
 metafile = true
