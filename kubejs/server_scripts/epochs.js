@@ -31,6 +31,10 @@ const ROLE_WEIGHTS = {
 }
 const EquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
 const IntegerArgumentType = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')
+const Raid = Java.loadClass('net.minecraft.world.entity.raid.Raid')
+const Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+const EntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
+const MobSpawnType = Java.loadClass('net.minecraft.world.entity.MobSpawnType')
 const POOLS = {
  "1": {
   "rifleman": [
@@ -273,6 +277,12 @@ EntityEvents.spawned('minecraft:pillager', event => {
   try { armPillager(event) } catch (e) { console.error('[epochs] ошибка вооружения: ' + e) }
 })
 
+function giveLeaderBanner(server, entity) {
+  var patterns = server.registryAccess().lookupOrThrow(Registries.BANNER_PATTERN)
+  entity.setItemSlot(EquipmentSlot.HEAD, Raid.getLeaderBannerInstance(patterns))
+  entity.setDropChance(EquipmentSlot.HEAD, 2.0)
+}
+
 function armPillager(event) {
   var entity = event.entity
   if (event.level.isClientSide()) return
@@ -280,8 +290,9 @@ function armPillager(event) {
   if (pd.getBoolean('epochArmed')) return
   pd.putBoolean('epochArmed', true)
   var head = entity.getItemBySlot(EquipmentSlot.HEAD)
-  var captain = entity.isPatrolLeader() || (!head.isEmpty() && head.id === 'minecraft:white_banner')
+  var captain = entity.isPatrolLeader() || (!head.isEmpty() && String(head.id) === 'minecraft:white_banner')
   var defender = entity.isPersistenceRequired()
+  if (captain && head.isEmpty()) giveLeaderBanner(event.server, entity)
   var gunId = chooseGun(event.server, captain, defender)
   if (!gunId) return
   entity.setItemSlot(EquipmentSlot.MAINHAND, makeGun(gunId))
@@ -320,11 +331,30 @@ function epochSetCommand(ctx) {
   return 1
 }
 
+function epochCaptainCommand(ctx) {
+  try {
+    var src = ctx.source
+    var level = src.level
+    var pos = src.position
+    var mob = EntityType.PILLAGER.create(level)
+    mob.moveTo(pos.x(), pos.y(), pos.z(), 0, 0)
+    mob.finalizeSpawn(level, level.getCurrentDifficultyAt(mob.blockPosition()), MobSpawnType.COMMAND, null)
+    mob.setPatrolLeader(true)
+    giveLeaderBanner(src.server, mob)
+    level.addFreshEntity(mob)
+    src.sendSystemMessage(Text.of('Капитан призван'))
+  } catch (err) {
+    ctx.source.sendSystemMessage(Text.red('/epoch captain: ' + err))
+  }
+  return 1
+}
+
 ServerEvents.commandRegistry(event => {
   var Commands = event.commands
   event.register(Commands.literal('epoch')
     .requires(src => src.hasPermission(2))
     .executes(ctx => epochStatusCommand(ctx))
+    .then(Commands.literal('captain').executes(ctx => epochCaptainCommand(ctx)))
     .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, 4)).executes(ctx => epochSetCommand(ctx))))
   )
 })
