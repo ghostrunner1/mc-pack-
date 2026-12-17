@@ -551,8 +551,8 @@ hash = "939144a4999ce9f45127d1560317f7be6488520bfa4c111e373f3b49763ff820"
 metafile = true
 
 [[files]]
-file = "mods/entity_model_features-3.3.15-1.21-neoforge.pw.toml"
-hash = "0cbc87c477a4f18199a99113f1a8557bbc205a5d31ba1c503ebed59aa2dc523d"
+file = "mods/entity_model_features-3.3.16-1.21-neoforge.pw.toml"
+hash = "8e3f1d48864f293df04674fadfcb764911f6195deea440af155a680f3e9f4510"
 metafile = true
 
 [[files]]

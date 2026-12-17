@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.19",
+ "version": "2.0.0-alpha.20",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -524,9 +524,9 @@
    "side": "both"
   },
   {
-   "path": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/x3RJQhU6/entity_model_features-3.3.15-1.21-neoforge.jar",
-   "hash": "dc47ec09964e971e1125a2d2d3d47df7d800cb8a",
+   "path": "mods/entity_model_features-3.3.16-1.21-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/aGnXZLgh/entity_model_features-3.3.16-1.21-neoforge.jar",
+   "hash": "9dc39cdc82d9aafc873674f066031eaa0da6da48",
    "side": "client"
   },
   {
