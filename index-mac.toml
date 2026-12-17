@@ -32,6 +32,10 @@ file = "kubejs/server_scripts/epochs.js"
 hash = "8a3c6dfa9220c768b0df464cdad252b53941c58fa3734d43c2ee7db1b65b2928"
 
 [[files]]
+file = "kubejs/server_scripts/phantom_footsteps.js"
+hash = "079c35ff4a3302ca6af2c214de146deee29d673d20261251555465e73de21c38"
+
+[[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"
 hash = "25381fab239bf69cb99260cdab0d9d5ac9e6fdd38ca25c5d25aeeddb7c830b0b"
 
@@ -620,11 +624,6 @@ metafile = true
 [[files]]
 file = "mods/flerovium-neoforge-1.21.1-1.1.2-all.pw.toml"
 hash = "d95fc2cfe19d5d9617c18a42aeedcc978b4b53393947cb039430bd2af23e9328"
-metafile = true
-
-[[files]]
-file = "mods/footsteps-neoforge-1.21.1-1.0.0.pw.toml"
-hash = "f07ba06f9998b1b43274d87e9d921b7ae33f542f40f45a64a75d9e10c3c03892"
 metafile = true
 
 [[files]]

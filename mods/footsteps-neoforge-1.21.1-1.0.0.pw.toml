@@ -1,8 +1,0 @@
-name = "footsteps-neoforge-1.21.1-1.0.0"
-filename = "footsteps-neoforge-1.21.1-1.0.0.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/7Vpd1bcN/versions/6mhwMzu5/footsteps-neoforge-1.21.1-1.0.0.jar"
-hash-format = "sha1"
-hash = "1682c75dfb03a536a9ba935b5656dd19fc64c1a6"

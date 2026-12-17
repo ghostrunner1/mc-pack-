@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.41",
+ "version": "2.0.0-alpha.42",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1310,12 +1310,6 @@
    "side": "both"
   },
   {
-   "path": "mods/footsteps-neoforge-1.21.1-1.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/7Vpd1bcN/versions/6mhwMzu5/footsteps-neoforge-1.21.1-1.0.0.jar",
-   "hash": "1682c75dfb03a536a9ba935b5656dd19fc64c1a6",
-   "side": "both"
-  },
-  {
    "path": "mods/nullpresence-1.0.3-neoforge1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/pmfJLWBt/versions/WwUtCPGe/nullpresence-1.0.3-neoforge1.21.1.jar",
    "hash": "b0129d2cd7903b94e36c0420e61e6fc718ac8407",
@@ -1447,6 +1441,11 @@
   {
    "path": "kubejs/startup_scripts/zrikons_armor_fix.js",
    "local": "repo:kubejs/startup_scripts/zrikons_armor_fix.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/phantom_footsteps.js",
+   "local": "repo:kubejs/server_scripts/phantom_footsteps.js",
    "side": "both"
   }
  ]
