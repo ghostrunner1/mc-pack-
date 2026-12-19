@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.43",
+ "version": "2.0.0-alpha.44",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1452,6 +1452,36 @@
   {
    "path": "kubejs/server_scripts/phantom_footsteps.js",
    "local": "repo:kubejs/server_scripts/phantom_footsteps.js",
+   "side": "both"
+  },
+  {
+   "path": "mods/clockware-1.0.0+1.21.jar",
+   "url": "https://cdn.modrinth.com/data/R1ZmAXtb/versions/6jyoB7x3/clockware-1.0.0%2B1.21.jar",
+   "hash": "3126433a992abae56f6ddfd8afc2fecee04a7369",
+   "side": "both"
+  },
+  {
+   "path": "mods/chromeware-1.4.3.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10221/121/chromeware-1.4.3.jar",
+   "hash": "01f6c1caf7593c37f934d6e97cbdd83b878759cc",
+   "side": "both"
+  },
+  {
+   "path": "mods/PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/yjxtkvnD/PlayerAnimationLibNeoforge-1.1.6%2Bmc.1.21.1.jar",
+   "hash": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
+   "side": "both"
+  },
+  {
+   "path": "mods/armourersworkshop-forge-1.21.1-3.4.0-beta.3.jar",
+   "url": "https://cdn.modrinth.com/data/y4JF3gXL/versions/aXfzs8l3/armourersworkshop-forge-1.21.1-3.4.0-beta.3.jar",
+   "hash": "7b1b46880205764247b7450236f827523f9bde5e",
+   "side": "both"
+  },
+  {
+   "path": "mods/powergrid-mc1.21.1-0.6.2.jar",
+   "url": "https://cdn.modrinth.com/data/eWiBLJ9R/versions/jCkPHjmP/powergrid-mc1.21.1-0.6.2.jar",
+   "hash": "e09452dac8202e31f282149d45c49dcdb218bd54",
    "side": "both"
   }
  ]

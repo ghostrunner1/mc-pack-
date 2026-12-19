@@ -1,0 +1,8 @@
+name = "chromeware-1.4.3"
+filename = "chromeware-1.4.3.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10221/121/chromeware-1.4.3.jar"
+hash-format = "sha1"
+hash = "01f6c1caf7593c37f934d6e97cbdd83b878759cc"

@@ -153,6 +153,11 @@ hash = "f653c550b1ce4e6a533d7efd3694748f58fb4192a916d6a55828de00104444e9"
 metafile = true
 
 [[files]]
+file = "mods/PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.pw.toml"
+hash = "c232163cdff6a781a4e19d6f11920c1f9e424d48a060db35be57f69589f22925"
+metafile = true
+
+[[files]]
 file = "mods/Searchables-neoforge-1.21.1-1.0.2.pw.toml"
 hash = "26cef49e2ffc5a163af96bb89e8dd5fc515cb38962de5563aa9d2cb9c53223c1"
 metafile = true
@@ -227,6 +232,11 @@ hash = "5bffcaf824d494df9d79360510d68ba21199004124a4a4e72bbee4399c8de02a"
 metafile = true
 
 [[files]]
+file = "mods/armourersworkshop-forge-1.21.1-3.4.0-beta.3.pw.toml"
+hash = "024ac8d65ad5662957b733c2bd386b2d7ea229d57c10f79207c772608c98b3e4"
+metafile = true
+
+[[files]]
 file = "mods/azimuth-1.4.10.pw.toml"
 hash = "203646311c36362ae0962f1c30e04246f434325b9b5cf4fcb9be777c2be8b4f9"
 metafile = true
@@ -295,8 +305,18 @@ hash = "72d6ee647ae737dfd726ada8f7d69bdb2a11b93c4baef6481ee92906ce891ffe"
 metafile = true
 
 [[files]]
+file = "mods/chromeware-1.4.3.pw.toml"
+hash = "f4a8f6e05bf260e4a88d31bdab820ff15cf3726f10c1cc42dbf0748d0e208055"
+metafile = true
+
+[[files]]
 file = "mods/climbable_ropes-2.2.3.pw.toml"
 hash = "d8bf678aba5a0e4104cf466fdd91b3cc3fa97d11d3c6d299590040bd20e5998c"
+metafile = true
+
+[[files]]
+file = "mods/clockware-1.0.0+1.21.pw.toml"
+hash = "df2a6da60ef29639b94bfec2299b67256f50954809d1c44d0c4a206bfb7b7885"
 metafile = true
 
 [[files]]
@@ -893,6 +913,11 @@ metafile = true
 [[files]]
 file = "mods/portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.pw.toml"
 hash = "c9b6f113618171bed5eca2c297af3556eb335059ef1361e35efe18f7caaa7251"
+metafile = true
+
+[[files]]
+file = "mods/powergrid-mc1.21.1-0.6.2.pw.toml"
+hash = "bdc832a3e91f9e610ecdaef6f239088c95075dfd774ba91c061b0d6543f24a9e"
 metafile = true
 
 [[files]]
