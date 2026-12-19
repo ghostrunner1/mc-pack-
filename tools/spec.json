@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.45",
+ "version": "2.0.0-alpha.46",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1452,12 +1452,6 @@
   {
    "path": "kubejs/server_scripts/phantom_footsteps.js",
    "local": "repo:kubejs/server_scripts/phantom_footsteps.js",
-   "side": "both"
-  },
-  {
-   "path": "mods/clockware-1.0.0+1.21.jar",
-   "url": "https://cdn.modrinth.com/data/R1ZmAXtb/versions/6jyoB7x3/clockware-1.0.0%2B1.21.jar",
-   "hash": "3126433a992abae56f6ddfd8afc2fecee04a7369",
    "side": "both"
   },
   {

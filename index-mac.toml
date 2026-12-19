@@ -320,11 +320,6 @@ hash = "d8bf678aba5a0e4104cf466fdd91b3cc3fa97d11d3c6d299590040bd20e5998c"
 metafile = true
 
 [[files]]
-file = "mods/clockware-1.0.0+1.21.pw.toml"
-hash = "df2a6da60ef29639b94bfec2299b67256f50954809d1c44d0c4a206bfb7b7885"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config-15.0.166-neoforge.pw.toml"
 hash = "eff1ac093ffa280917562b556691388fa869b6f27a68d2242811a7fc8d4cbd62"
 metafile = true
