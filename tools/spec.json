@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.47",
+ "version": "2.0.0-alpha.48",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1488,6 +1488,12 @@
    "path": "mods/overpressure-0.1.7.4.jar",
    "url": "https://cdn.modrinth.com/data/FZ4dlc9b/versions/s0DcXhza/overpressure-0.1.7.4.jar",
    "hash": "ceeceff3a93de84b25b0729fd5ab802fd3434d51",
+   "side": "both"
+  },
+  {
+   "path": "tacz/cyber_armorer-1.1.5.zip",
+   "url": "https://mediafilez.forgecdn.net/files/7320/211/Cyber%20Armorer-1.1.5_for114.zip",
+   "hash": "2a7f0f3868faae2fbca1a483f9d1ed3c56381283",
    "side": "both"
   }
  ]

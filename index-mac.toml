@@ -42,7 +42,7 @@ hash = "079c35ff4a3302ca6af2c214de146deee29d673d20261251555465e73de21c38"
 
 [[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"
-hash = "25381fab239bf69cb99260cdab0d9d5ac9e6fdd38ca25c5d25aeeddb7c830b0b"
+hash = "eee35afd5675b42c55c9607896375e4ca4edc3a79c3959fa0d447e72abaf907f"
 
 [[files]]
 file = "kubejs/server_scripts/wands_tomes_tweaks.js"
@@ -1207,6 +1207,11 @@ metafile = true
 [[files]]
 file = "shaderpacks/superDuperVanilla.pw.toml"
 hash = "f7799b17875d29a32bb2e00bfbe5e83773dce97ab687a36ef82aa3b4c9e0838e"
+metafile = true
+
+[[files]]
+file = "tacz/cyber_armorer-1.1.5.pw.toml"
+hash = "8720b13c0319e8bd598802cf4149430a8e8da59ca3e29390548fd637ea1387cc"
 metafile = true
 
 [[files]]
