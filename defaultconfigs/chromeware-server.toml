@@ -1,0 +1,21 @@
+# mc-pack: хром у мобов включается только в эпоху 5 (epochs.js выдаёт достижение mcpack:chrome_era).
+# До этого уровень мира 0 и шанс 0 %. Кому можно хром — см. kubejs/server_scripts/chromeware_mobs.js.
+[chromed_mobs]
+	enabled = true
+	spawn_chance = 0.0
+	sandevistan_chance = 25.0
+	cyberpsycho_chance = 15.0
+	drop_chance = 2.5
+	tier_2_chance = 0.0
+	tier_3_chance = 0.0
+	tier_4_chance = 0.0
+	tier_5_chance = 0.0
+
+	[chromed_mobs.world_level]
+		enabled = true
+		milestones = ["mcpack:chrome_era=1"]
+		spawn_chance = 20.0
+		tier_2_chance = 30.0
+		tier_3_chance = 25.0
+		tier_4_chance = 10.0
+		tier_5_chance = 3.0

@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.48",
+ "version": "2.0.0-alpha.49",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1494,6 +1494,21 @@
    "path": "tacz/cyber_armorer-1.1.5.zip",
    "url": "https://mediafilez.forgecdn.net/files/7320/211/Cyber%20Armorer-1.1.5_for114.zip",
    "hash": "2a7f0f3868faae2fbca1a483f9d1ed3c56381283",
+   "side": "both"
+  },
+  {
+   "path": "defaultconfigs/chromeware-server.toml",
+   "local": "repo:defaultconfigs/chromeware-server.toml",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/chromeware_mobs.js",
+   "local": "repo:kubejs/server_scripts/chromeware_mobs.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/advancement/chrome_era.json",
+   "local": "repo:kubejs/data/mcpack/advancement/chrome_era.json",
    "side": "both"
   }
  ]

@@ -29,12 +29,24 @@ hash = "32bd82c3e95be79b7d03dbedf042deaa6c8dfbe32b47eaaefb42a323b5883261"
 metafile = true
 
 [[files]]
+file = "defaultconfigs/chromeware-server.toml"
+hash = "960491e39fd0447adddabc9479a0cb8273409a591fadac9391b98d132ea24088"
+
+[[files]]
+file = "kubejs/data/mcpack/advancement/chrome_era.json"
+hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
+
+[[files]]
+file = "kubejs/server_scripts/chromeware_mobs.js"
+hash = "ec55f2624bb0f2f46698be61b8f7562d42fe65bb63fd4f3a7cb14b01e0541796"
+
+[[files]]
 file = "kubejs/server_scripts/enchantments_expansion_tweaks.js"
 hash = "bc0664f0edf24ee3bd7cd481bc27988da5d8163c61ac033cfa09682003b1c46e"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "8a3c6dfa9220c768b0df464cdad252b53941c58fa3734d43c2ee7db1b65b2928"
+hash = "828609f0597463477f2ff7c2a8b78b80ca23482379d09b6b3aa0bc49468f9a73"
 
 [[files]]
 file = "kubejs/server_scripts/phantom_footsteps.js"

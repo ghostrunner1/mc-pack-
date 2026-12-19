@@ -4,7 +4,9 @@
 // Капитаны и защитники построек (persistent) всегда вооружены по текущей эпохе.
 // Стрельбу, перезарядку и выпадение патронов делает мод Guard Villagers TACZ Support
 // (его случайная выдача оружия выключена в config/guardvillagerstaczsupport-common.toml).
-// Админ-команда: /epoch (статус), /epoch set <0-4>.
+// Админ-команда: /epoch (статус), /epoch set <0-5>.
+// Эпоха 5 («хром»): пока без вехи (только /epoch set 5), оружие как в 4; при старте выдаётся
+// скрытое достижение mcpack:chrome_era — от него Chromeware начинает хромировать разбойников.
 
 const EPOCH_TRIGGERS = {
   1: ['create:brass_ingot'],
@@ -12,12 +14,13 @@ const EPOCH_TRIGGERS = {
   3: ['tfmg:steel_ingot'],
   4: ['tfmg:plastic_sheet', 'tfmg:gasoline_bucket', 'tfmg:diesel_bucket', 'tfmg:kerosene_bucket', 'tfmg:naphtha_bucket', 'tfmg:lpg_bucket']
 }
-const EPOCH_NAMES = { 0: 'начало', 1: 'латунь', 2: 'точный механизм', 3: 'сталь', 4: 'нефть' }
+const EPOCH_NAMES = { 0: 'начало', 1: 'латунь', 2: 'точный механизм', 3: 'сталь', 4: 'нефть', 5: 'хром' }
 const EPOCH_RUMORS = {
   1: 'Говорят, разбойники раздобыли револьверы и дробовики…',
   2: 'У разбойников видели автоматы. Кто-то им продаёт механизмы.',
   3: 'Разбойники перевооружаются: современные автоматы, снайперы, пулемёты.',
-  4: 'В лагерях разбойников заметили тяжёлое оружие. Будьте осторожны.'
+  4: 'В лагерях разбойников заметили тяжёлое оружие. Будьте осторожны.',
+  5: 'Разбойники начали ставить себе импланты. Они уже не совсем люди.'
 }
 // Доля нового оружия по дням перехода (день 0..4), дальше держится последнее значение.
 const TRANSITION = [0.10, 0.30, 0.50, 0.65, 0.75]
@@ -27,7 +30,8 @@ const ROLE_WEIGHTS = {
   1: { rifleman: 0.85, marksman: 0.15, heavy: 0 },
   2: { rifleman: 0.75, marksman: 0.25, heavy: 0 },
   3: { rifleman: 0.60, marksman: 0.25, heavy: 0.15 },
-  4: { rifleman: 0.55, marksman: 0.25, heavy: 0.20 }
+  4: { rifleman: 0.55, marksman: 0.25, heavy: 0.20 },
+  5: { rifleman: 0.55, marksman: 0.25, heavy: 0.20 }
 }
 const EquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
 const IntegerArgumentType = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')
@@ -177,6 +181,7 @@ const POOLS = {
   ]
  }
 }
+POOLS['5'] = POOLS['4']
 const GUN_INFO = {"uzi":{"mode":"AUTO","mag":20},"hk_mk23":{"mode":"SEMI","mag":12},"spr15hb":{"mode":"SEMI","mag":15},"m700":{"mode":"SEMI","mag":5},"m95":{"mode":"SEMI","mag":5},"cz75":{"mode":"AUTO","mag":16},"db_long":{"mode":"SEMI","mag":2},"fn_evolys":{"mode":"AUTO","mag":75},"vector45":{"mode":"AUTO","mag":20},"qbz_191":{"mode":"AUTO","mag":30},"scar_l":{"mode":"AUTO","mag":30},"type_81":{"mode":"AUTO","mag":30},"springfield1873":{"mode":"SEMI","mag":1},"ump45":{"mode":"AUTO","mag":25},"g36k":{"mode":"AUTO","mag":30},"hk_mp5a5":{"mode":"AUTO","mag":30},"qr_24":{"mode":"AUTO","mag":32},"aug":{"mode":"AUTO","mag":30},"taurus943":{"mode":"SEMI","mag":8},"scar_h":{"mode":"SEMI","mag":20},"ak74m":{"mode":"AUTO","mag":30},"hcar":{"mode":"AUTO","mag":20},"m1866":{"mode":"AUTO","mag":5},"p90":{"mode":"AUTO","mag":50},"db_short":{"mode":"BURST","mag":2},"mrad":{"mode":"SEMI","mag":10},"rhino357":{"mode":"SEMI","mag":6},"rpg7":{"mode":"SEMI","mag":1},"m1911":{"mode":"SEMI","mag":7},"timeless50":{"mode":"SEMI","mag":8},"hk416d":{"mode":"AUTO","mag":30},"m249":{"mode":"AUTO","mag":75},"fn_fal":{"mode":"SEMI","mag":20},"m16a1":{"mode":"AUTO","mag":20},"hk_mp7a1":{"mode":"AUTO","mag":20},"kar98":{"mode":"SEMI","mag":4},"deagle":{"mode":"SEMI","mag":7},"glock_17":{"mode":"SEMI","mag":17},"urgi":{"mode":"AUTO","mag":30},"tec_9":{"mode":"AUTO","mag":20},"spas_12":{"mode":"SEMI","mag":5},"qbz_95":{"mode":"AUTO","mag":30},"deagle_golden":{"mode":"SEMI","mag":9},"aa12":{"mode":"SEMI","mag":8},"taurus500":{"mode":"SEMI","mag":5},"ai_awp":{"mode":"SEMI","mag":5},"b93r":{"mode":"BURST","mag":20},"m9a4":{"mode":"SEMI","mag":17},"m4a1":{"mode":"AUTO","mag":30},"m107":{"mode":"SEMI","mag":10},"scar_mk20":{"mode":"SEMI","mag":10},"minigun":{"mode":"AUTO","mag":100},"m1897":{"mode":"AUTO","mag":5},"mk18":{"mode":"AUTO","mag":30},"m870":{"mode":"SEMI","mag":5},"m1014":{"mode":"SEMI","mag":6},"rpk":{"mode":"AUTO","mag":40},"m16a4":{"mode":"BURST","mag":30},"hm50b":{"mode":"SEMI","mag":10},"lonetrail":{"mode":"SEMI","mag":1},"mk14":{"mode":"SEMI","mag":10},"p320":{"mode":"SEMI","mag":12},"sks_tactical":{"mode":"SEMI","mag":10},"m320":{"mode":"SEMI","mag":1},"hk_g3":{"mode":"SEMI","mag":20},"svd":{"mode":"SEMI","mag":10},"mcx_spear_lt":{"mode":"AUTO","mag":30},"pkm":{"mode":"AUTO","mag":75},"ak47":{"mode":"AUTO","mag":30},"ak12":{"mode":"AUTO","mag":30}}
 
 function epochData(server) {
@@ -204,6 +209,18 @@ function startEpoch(server, epoch) {
   d.putLong('epochStart', dayTime(server))
   server.tell(Text.gold('⚔ ' + (EPOCH_RUMORS[epoch] || '')).italic())
   console.info('[epochs] эпоха ' + epoch + ' (' + EPOCH_NAMES[epoch] + ') началась')
+  syncChromeEra(server)
+}
+
+// С эпохи 5 выдаём скрытое достижение: по нему Chromeware поднимает уровень мира до 100.
+// Уровень мира считается по первому получившему, поэтому достаточно любого игрока онлайн.
+function syncChromeEra(server) {
+  var d = epochData(server)
+  if (d.getInt('epoch') < 5 || d.getBoolean('chromeEra')) return
+  if (server.playerList.playerCount < 1) return
+  server.runCommandSilent('advancement grant @a only mcpack:chrome_era')
+  d.putBoolean('chromeEra', true)
+  console.info('[epochs] эра хрома: достижение mcpack:chrome_era выдано')
 }
 
 // Следующая эпоха стартует, только когда переход предыдущей закончен.
@@ -300,7 +317,10 @@ function armPillager(event) {
 }
 
 ServerEvents.tick(event => {
-  if (event.server.tickCount % 1200 === 0) updateEpoch(event.server)
+  if (event.server.tickCount % 1200 === 0) {
+    updateEpoch(event.server)
+    syncChromeEra(event.server)
+  }
 })
 
 function epochStatusCommand(ctx) {
@@ -319,11 +339,12 @@ function epochStatusCommand(ctx) {
 function epochSetCommand(ctx) {
   try {
     var srv = ctx.source.server
-    var value = Math.max(0, Math.min(4, IntegerArgumentType.getInteger(ctx, 'value')))
+    var value = Math.max(0, Math.min(5, IntegerArgumentType.getInteger(ctx, 'value')))
     var data = epochData(srv)
     data.putInt('epochTarget', value)
     data.putInt('epoch', value)
     data.putLong('epochStart', Math.floor(dayTime(srv) - TRANSITION_DAYS * DAY_TICKS))
+    syncChromeEra(srv)
     ctx.source.sendSystemMessage(Text.of('Эпоха установлена: ' + value + ' (' + EPOCH_NAMES[value] + ', переход завершён)'))
   } catch (err) {
     ctx.source.sendSystemMessage(Text.red('/epoch set: ' + err))
@@ -355,6 +376,6 @@ ServerEvents.commandRegistry(event => {
     .requires(src => src.hasPermission(2))
     .executes(ctx => epochStatusCommand(ctx))
     .then(Commands.literal('captain').executes(ctx => epochCaptainCommand(ctx)))
-    .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, 4)).executes(ctx => epochSetCommand(ctx))))
+    .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, 5)).executes(ctx => epochSetCommand(ctx))))
   )
 })
