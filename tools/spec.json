@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.46",
+ "version": "2.0.0-alpha.47",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1483,6 +1483,12 @@
    "local": "repo:_files/config/bits_n_tracks-client.toml",
    "side": "client",
    "variant": "mac"
+  },
+  {
+   "path": "mods/overpressure-0.1.7.4.jar",
+   "url": "https://cdn.modrinth.com/data/FZ4dlc9b/versions/s0DcXhza/overpressure-0.1.7.4.jar",
+   "hash": "ceeceff3a93de84b25b0729fd5ab802fd3434d51",
+   "side": "both"
   }
  ]
 }
