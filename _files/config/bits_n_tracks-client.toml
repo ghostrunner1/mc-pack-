@@ -1,0 +1,4 @@
+[client]
+	#Draw Bits 'n' Tracks cogwheels and tracks through Flywheel instancing when Flywheel is active. Turn off to draw them with the block entity renderer instead.
+	#mc-pack: off on mac — with Flywheel on Apple GL-over-Metal the BnT rollers render doubled and show through blocks.
+	flywheelRendering = false

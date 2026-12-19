@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.44",
+ "version": "2.0.0-alpha.45",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1483,6 +1483,12 @@
    "url": "https://cdn.modrinth.com/data/eWiBLJ9R/versions/jCkPHjmP/powergrid-mc1.21.1-0.6.2.jar",
    "hash": "e09452dac8202e31f282149d45c49dcdb218bd54",
    "side": "both"
+  },
+  {
+   "path": "config/bits_n_tracks-client.toml",
+   "local": "repo:_files/config/bits_n_tracks-client.toml",
+   "side": "client",
+   "variant": "mac"
   }
  ]
 }

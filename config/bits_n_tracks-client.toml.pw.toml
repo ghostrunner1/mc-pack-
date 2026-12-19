@@ -1,0 +1,8 @@
+name = "bits_n_tracks-client.toml"
+filename = "bits_n_tracks-client.toml"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/config/bits_n_tracks-client.toml"
+hash-format = "sha1"
+hash = "8b0c4228bca87e4448f41bd479ce532939bbd269"
