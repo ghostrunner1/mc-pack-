@@ -1,12 +1,15 @@
 // Приёмный пункт — серверная скупка ресурсов (логика в server_scripts/economy.js).
-// В выживании не крафтится и не ломается: ставит админ из творческого.
+// Крафтится на верстаке (рецепт mcpack:buyer в economy.js), ломается киркой и выпадает сам.
+// Квота в economy.js считается на игрока, поэтому число пунктов на доход не влияет.
 // Модель и текстуры 32×32 — в kubejs/assets/mcpack (верх и низ отличаются от боков).
 StartupEvents.registry('block', event => {
   event.create('mcpack:buyer')
     .displayName('Приёмный пункт')
     .soundType('metal')
-    .unbreakable()
-    .noDrops()
+    .hardness(3)
+    .resistance(6)
+    .requiresTool(true)
+    .tagBlock('minecraft:mineable/pickaxe')
     .texture('mcpack:block/buyer_side')
 })
 

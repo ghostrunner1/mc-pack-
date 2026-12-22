@@ -580,7 +580,7 @@ hash = "ec55f2624bb0f2f46698be61b8f7562d42fe65bb63fd4f3a7cb14b01e0541796"
 
 [[files]]
 file = "kubejs/server_scripts/economy.js"
-hash = "72eb399772b55bc6ee2ed1d5dfff7b75aa2d91fa79ca1ca9da2788734ee336f4"
+hash = "d4bf749b0600e118a777cfd84cd3e3f618244f8da49e422e9c028e937762570e"
 
 [[files]]
 file = "kubejs/server_scripts/enchantments_expansion_tweaks.js"
@@ -616,7 +616,7 @@ hash = "1a2688c960487675c6d89aff11200f144275a23eaecc9b01ed1651cfcd1aa2ea"
 
 [[files]]
 file = "kubejs/startup_scripts/economy_blocks.js"
-hash = "f2112bba890eaa6e6dcf8533ebd55d73e6091bc6aeb02f5a4ad2ac8bc7ed4d08"
+hash = "1755d11315688e43c34f157d74a09c8c22870d28912cef0ea1e634263ee23945"
 
 [[files]]
 file = "kubejs/startup_scripts/magic_armor.js"

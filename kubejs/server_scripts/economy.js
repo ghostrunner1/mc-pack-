@@ -144,3 +144,12 @@ EntityEvents.death('minecraft:pillager', event => {
   ecoPay(killer, pay)
   killer.tell(Text.gold('Награда за капитана: ' + pay + ' сп.'))
 })
+
+ServerEvents.recipes(event => {
+  event.shaped('mcpack:buyer', ['SES', 'SCS', 'SVS'], {
+    S: 'create:brass_sheet',
+    E: 'create:electron_tube',
+    C: 'create:brass_casing',
+    V: 'create:item_vault'
+  }).id('mcpack:buyer')
+})
