@@ -85,13 +85,30 @@ def create():
 
 
 def props(sid):
-    path = f"/servers/{sid}/files/data/server.properties"
-    old = (req("GET", path, raw=True) or b"").decode()
-    cur = dict(l.split("=", 1) for l in old.splitlines() if "=" in l and not l.startswith("#"))
-    cur.update(PROPS)
-    req("PUT", path, ("\n".join(f"{k}={v}" for k, v in cur.items()) + "\n").encode(), "application/octet-stream")
-    back = (req("GET", path, raw=True) or b"").decode().splitlines()
-    print("server.properties:", "ок" if all(f"{k}={v}" in back for k, v in PROPS.items()) else "НЕ СОВПАЛО")
+    """Через настройки exaroton: сам файл он при старте переписывает своими значениями."""
+    path = f"/servers/{sid}/files/config/server.properties/"
+    opts = {o["key"]: o for o in req("GET", path)["data"]}
+    new, skip = {}, []
+    for k, v in PROPS.items():
+        o = opts.get(k)
+        if not o:
+            skip.append(k)
+            continue
+        new[k] = v == "true" if o["type"] == "boolean" else int(v) if o["type"] == "integer" else v
+    req("POST", path, json.dumps(new).encode(), "application/json")
+    back = {o["key"]: o["value"] for o in req("GET", path)["data"]}
+    print("настройки:", {k: back.get(k) for k in new if k != "motd"})
+    print("не совпало:", [k for k in new if str(back.get(k)).lower() != str(new[k]).lower()], "нет в настройках exaroton:", skip)
+    if skip:
+        f = f"/servers/{sid}/files/data/server.properties"
+        cur = dict(l.split("=", 1) for l in (req("GET", f, raw=True) or b"").decode().splitlines() if "=" in l and not l.startswith("#"))
+        cur.update({k: PROPS[k] for k in skip})
+        req("PUT", f, ("\n".join(f"{k}={v}" for k, v in cur.items()) + "\n").encode(), "application/octet-stream")
+
+
+def check():
+    raw = (req("GET", f"/servers/{find()}/files/data/server.properties", raw=True) or b"").decode().splitlines()
+    print("в файле не так:", [l for l in raw if l.split("=")[0] in PROPS and l.split("=")[0] != "motd" and l != f"{l.split('=')[0]}={PROPS[l.split('=')[0]]}"])
 
 
 def put_pack():
@@ -210,5 +227,5 @@ def stop():
 
 
 if __name__ == "__main__":
-    {"probe": probe, "create": create, "deploy": put_pack, "settings": settings, "start": start, "log": log, "console": console, "stop": stop,
+    {"probe": probe, "create": create, "deploy": put_pack, "settings": settings, "check": check, "start": start, "log": log, "console": console, "stop": stop,
      "status": lambda: print(line(server(find())))}[ACTION]()
