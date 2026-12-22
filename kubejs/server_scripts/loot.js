@@ -34,6 +34,14 @@ const LOOT_GATE = {
   4: ['tfmg:plastic_sheet']
 }
 
+// Create: Structures Arise ставит бастионные сундуки в надземные постройки. Вне Незера незерит из них — с эпохи 3,
+// в самих бастионах всё как было.
+const LOOT_NETHERITE_EPOCH = 3
+const LOOT_NETHERITE = [
+  'minecraft:netherite_ingot', 'minecraft:netherite_scrap', 'minecraft:ancient_debris', 'minecraft:netherite_block',
+  'minecraft:netherite_upgrade_smithing_template', 'create_dragons_plus:blaze_upgrade_smithing_template'
+]
+
 // [предмет, от, до, вес]; патроны — 'ammo:калибр'
 const LOOT_POOLS = {
   '0_common': [
@@ -92,7 +100,8 @@ function lootEntry(e) {
 ServerEvents.generateData('after_mods', event => {
   event.json('neoforge:loot_modifiers/global_loot_modifiers', { replace: false, entries: ['mcpack:epoch_chests'] })
   event.json('mcpack:loot_modifiers/epoch_chests', {
-    type: 'mcpack_fixes:epoch_chests', conditions: [], junk_keep: LOOT_JUNK_KEEP, cell: LOOT_CELL, decay: LOOT_DECAY, tiers: LOOT_TIERS
+    type: 'mcpack_fixes:epoch_chests', conditions: [], junk_keep: LOOT_JUNK_KEEP, cell: LOOT_CELL, decay: LOOT_DECAY, tiers: LOOT_TIERS,
+    gates: [{ match: '^minecraft:chests/bastion_', home: 'minecraft:the_nether', epoch: LOOT_NETHERITE_EPOCH, tag: 'mcpack:loot_netherite' }]
   })
   for (var id in LOOT_POOLS) {
     event.json('mcpack:loot_table/epoch/' + id, { type: 'minecraft:chest', pools: [{ rolls: 1, entries: LOOT_POOLS[id].map(e => lootEntry(e)) }] })
@@ -101,5 +110,6 @@ ServerEvents.generateData('after_mods', event => {
 
 ServerEvents.tags('item', event => {
   event.add('mcpack:loot_junk', LOOT_JUNK)
+  event.add('mcpack:loot_netherite', LOOT_NETHERITE)
   for (var epoch in LOOT_GATE) event.add('mcpack:epoch_gate/' + epoch, LOOT_GATE[epoch])
 })

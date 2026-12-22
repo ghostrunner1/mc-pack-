@@ -32,11 +32,25 @@ public final class EpochChests extends LootModifier {
                 Codec.FLOAT.optionalFieldOf("chance", 0f).forGetter(Tier::chance)).apply(i, Tier::new));
     }
 
+    /** Предметы из тега tag не выпадают из таблиц match до эпохи epoch, если сундук не в измерении home. */
+    public record Gate(Pattern match, ResourceLocation home, int epoch, TagKey<Item> tag) {
+        static final Codec<Gate> CODEC = RecordCodecBuilder.create(i -> i.group(
+                Codec.STRING.xmap(Pattern::compile, Pattern::pattern).fieldOf("match").forGetter(Gate::match),
+                ResourceLocation.CODEC.fieldOf("home").forGetter(Gate::home),
+                Codec.INT.fieldOf("epoch").forGetter(Gate::epoch),
+                TagKey.codec(Registries.ITEM).fieldOf("tag").forGetter(Gate::tag)).apply(i, Gate::new));
+
+        boolean blocks(ItemStack stack, String table, ResourceLocation dimension, int now) {
+            return now < epoch && stack.is(tag) && !dimension.equals(home) && match.matcher(table).find();
+        }
+    }
+
     public static final MapCodec<EpochChests> CODEC = RecordCodecBuilder.mapCodec(i -> codecStart(i).and(i.group(
             Codec.FLOAT.fieldOf("junk_keep").forGetter(m -> m.junkKeep),
             Codec.INT.fieldOf("cell").forGetter(m -> m.cell),
             Codec.FLOAT.listOf().fieldOf("decay").forGetter(m -> m.decay),
-            Tier.CODEC.listOf().fieldOf("tiers").forGetter(m -> m.tiers))).apply(i, EpochChests::new));
+            Tier.CODEC.listOf().fieldOf("tiers").forGetter(m -> m.tiers),
+            Gate.CODEC.listOf().optionalFieldOf("gates", List.of()).forGetter(m -> m.gates))).apply(i, EpochChests::new));
 
     private static final int LAST_EPOCH = 4;
     private static final TagKey<Item> JUNK = tag("loot_junk");
@@ -45,13 +59,15 @@ public final class EpochChests extends LootModifier {
     private final int cell;
     private final List<Float> decay;
     private final List<Tier> tiers;
+    private final List<Gate> gates;
 
-    public EpochChests(LootItemCondition[] conditions, float junkKeep, int cell, List<Float> decay, List<Tier> tiers) {
+    public EpochChests(LootItemCondition[] conditions, float junkKeep, int cell, List<Float> decay, List<Tier> tiers, List<Gate> gates) {
         super(conditions);
         this.junkKeep = junkKeep;
         this.cell = cell;
         this.decay = decay;
         this.tiers = tiers;
+        this.gates = gates;
     }
 
     private static TagKey<Item> tag(String path) {
@@ -72,10 +88,12 @@ public final class EpochChests extends LootModifier {
 
         var random = ctx.getRandom();
         int epoch = Math.max(0, Math.min(LAST_EPOCH, ((WithPersistentData) ctx.getLevel().getServer()).kjs$getPersistentData().getInt("epoch")));
+        var dimension = ctx.getLevel().dimension().location();
         var out = new ObjectArrayList<ItemStack>();
         ItemStack spare = null;
         for (var stack : loot) {
             if (stack.isEmpty() || isFuture(stack, epoch)) continue;
+            if (gates.stream().anyMatch(g -> g.blocks(stack, id, dimension, epoch))) continue;
             if (stack.is(JUNK) && random.nextFloat() >= junkKeep) spare = stack;
             else out.add(stack);
         }
