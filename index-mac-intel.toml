@@ -1131,6 +1131,11 @@ hash = "0848a9874b92b414e55e4a451e552b6ecbc7e990b18a8b39d78ee3ad5f89bb4f"
 metafile = true
 
 [[files]]
+file = "mods/diegesis-neoforge-1.21.1-1.0.0-beta.28.pw.toml"
+hash = "863a24a9f6eb7f8923179899b7f1eafdfdebc45229780815814946b1b811797f"
+metafile = true
+
+[[files]]
 file = "mods/displaydelight-1.7.0.pw.toml"
 hash = "41a721455f64f0def47c59a282552f193c7f5568b55dd0120110bd722d752632"
 metafile = true
@@ -1297,6 +1302,11 @@ metafile = true
 [[files]]
 file = "mods/handcrafted-neoforge-1.21.1-4.0.3.pw.toml"
 hash = "7962fc708ca22170f8dc49ab178708f60f5dcc6b14e0c6a6a75beee193a5b248"
+metafile = true
+
+[[files]]
+file = "mods/handson_delight-neoforge-1.21.1-1.10.1.pw.toml"
+hash = "9d447768ee0d10ba2f97b9fad6b93b40b441521510fb6b715d3195cfb250fd09"
 metafile = true
 
 [[files]]

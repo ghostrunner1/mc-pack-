@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.62",
+ "version": "2.0.0-alpha.63",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -547,6 +547,18 @@
    "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
    "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
    "hash": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+   "side": "both"
+  },
+  {
+   "path": "mods/handson_delight-neoforge-1.21.1-1.10.1.jar",
+   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/Kfwltz8C/handson_delight-neoforge-1.21.1-1.10.1.jar",
+   "hash": "96ed8d9446a680f6461f7408f8ea18f057e4baf4",
+   "side": "both"
+  },
+  {
+   "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.28.jar",
+   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/rU1INjqu/diegesis-neoforge-1.21.1-1.0.0-beta.28.jar",
+   "hash": "51feeeced18ab1a75d0472c6839353bfcd8b516b",
    "side": "both"
   },
   {
