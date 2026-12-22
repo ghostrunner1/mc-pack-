@@ -1425,6 +1425,10 @@ hash = "a4c535caccf2e07c965e8d0d7138d54b1e0064e520a188a9d38e271010447ed6"
 metafile = true
 
 [[files]]
+file = "mods/mcpack-stafffix-1.0.0.jar"
+hash = "a9726ab5200f1688cd98160af014b81bd2e1bc8f61dcf1cb3c33092e0ce39765"
+
+[[files]]
 file = "mods/mcw-bridges-3.1.2-mc1.21.1neoforge.pw.toml"
 hash = "8b01f8cc732c5dfce462f67699219ba69f0f5b9f8fb0661098e3c5f5c0e91dc5"
 metafile = true

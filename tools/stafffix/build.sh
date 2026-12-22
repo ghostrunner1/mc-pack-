@@ -1,0 +1,13 @@
+#!/bin/sh
+# Сборка: build.sh <main-dir portablemc с neoforge 21.1.266> <папка с jar'ами create-aeronautics-bundled и sable> → mods/mcpack-stafffix-1.0.0.jar
+set -e
+cd "$(dirname "$0")"
+L="$1/libraries"
+rm -rf build; mkdir -p build/classes build/jars
+for j in "$2"/create-aeronautics-bundled-*.jar "$2"/sable-neoforge-*.jar; do unzip -qoj "$j" 'META-INF/jarjar/*.jar' -d build/jars; done
+CP=$(find "$L" -name '*.jar' ! -name '*slim*' | grep -vE '/client-1.21.1-[0-9.]+-extra' | sort -r | tr '\n' ':')
+CP="$L/net/neoforged/neoforge/21.1.266/neoforge-21.1.266-client.jar:$(ls build/jars/*.jar | tr '\n' ':')$CP"
+javac --release 21 -proc:none -nowarn -cp "$CP" -d build/classes $(find src -name '*.java')
+cp -r res/* build/classes/
+jar cf ../../mods/mcpack-stafffix-1.0.0.jar -C build/classes .
+rm -rf build

@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.59",
+ "version": "2.0.0-alpha.60",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2022,6 +2022,11 @@
   {
    "path": "kubejs/server_scripts/blueprints.js",
    "local": "repo:kubejs/server_scripts/blueprints.js",
+   "side": "both"
+  },
+  {
+   "path": "mods/mcpack-stafffix-1.0.0.jar",
+   "local": "repo:mods/mcpack-stafffix-1.0.0.jar",
    "side": "both"
   },
   {
