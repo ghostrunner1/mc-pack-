@@ -21,6 +21,7 @@ PROPS = {
 }
 UUID = re.compile(r"\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\b", re.I)
 IP = re.compile(r"\b\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?\b")
+COORDS = re.compile(r"-?\d+\.\d+, -?\d+\.\d+, -?\d+\.\d+")
 CHAT = re.compile(r"(<[^>]+> |joined the game|left the game|logged in with|lost connection|issued server command|UUID of player)")
 COMMANDS = re.compile(r"^(list|neoforge tps|epoch|base|ftbquests reload|kubejs errors.*|datapack list.*|difficulty|execute if .*|"
                       r"locate structure [#\w:/]+|gamerule \w+|forceload (add|remove) [-\d ]+|advancement .*|save-all|sleep \d+)$")
@@ -171,7 +172,7 @@ def text(sid):
 
 def show(lines):
     for l in lines:
-        print(UUID.sub("<uuid>", IP.sub("<ip>", l))[:1500])
+        print(COORDS.sub("<координаты>", UUID.sub("<uuid>", IP.sub("<ip>", l)))[:1500])
 
 
 def start():
@@ -209,7 +210,7 @@ def session():
     skip = re.compile(r"\]: (\[Not Secure\] )?<[^>]+> |issued server command|UUID of player")
     out = []
     for l in rows:
-        if skip.search(l):
+        if skip.search(l) or "Saving sub-levels" in l or "Saving chunks" in l:
             continue
         for n, a in sorted(names.items(), key=lambda x: -len(x[0])):
             l = l.replace(n, a)
