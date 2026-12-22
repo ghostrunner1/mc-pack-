@@ -55,6 +55,46 @@ file = "kubejs/assets/mcpack/textures/block/buyer_top.png"
 hash = "ae55c3a11945a682a369f7bfbd7136c281a5217215f796b4b74fb60397068bb8"
 
 [[files]]
+file = "kubejs/assets/mcpack/textures/gui/buyer_bar.png"
+hash = "b6a755056a4c515efb7ed7a8b816b32bae1dff0989242624fea905f7fcb03cf7"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/gui/buyer_bar_full.png"
+hash = "83ffda9ab0371fc00b1b02f1388c91c5fc6ca8bcf4116b1d22ce7afd0a6fcccd"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/gui/buyer_button.png"
+hash = "338daa8d323f01ad21e955445a830610b557878cd80349c66c4f0fb3d1431cc3"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/gui/buyer_button_hover.png"
+hash = "274723ea526887ce136603a9abb14f0ec791c1871e95fdf9ca79c6e3fff26bf6"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/gui/buyer_button_pressed.png"
+hash = "d83879aee47bda19dcddff814d28a9a2f677db4df298308b9bff09f21084b735"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/gui/buyer_card.png"
+hash = "b42952807004e7b4687b3c41c6dabc07430e9352bddf59edb358e8b6f28f5d92"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/gui/buyer_card_hover.png"
+hash = "c8e1fca10f077e46587ade0a1ab84afc991ac03eaf671dead04a3e8421ed1db5"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/gui/buyer_card_off.png"
+hash = "9a81339ba08a65ea37ad6a3c7149bf87ae749130422dc9d554f984c33871e26d"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/gui/buyer_slot.png"
+hash = "24b12ccf4cacb838e1fda28d62e62a5cd21fb2f5c3211a5749162b3c60057b2e"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/gui/buyer_window.png"
+hash = "935f7e7a18688e771d6ace0aa4162f75a79d1ed743d19098d554909cdfd4ea39"
+
+[[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_launcher_3.png"
 hash = "3702fc9f452f0b7b330b28305e846d0189235d8c7a090b2b4500b393a2b35fdb"
 
@@ -540,7 +580,7 @@ hash = "ec55f2624bb0f2f46698be61b8f7562d42fe65bb63fd4f3a7cb14b01e0541796"
 
 [[files]]
 file = "kubejs/server_scripts/economy.js"
-hash = "7c87f992ec7d17be61f35a9326b6453d1018c84b323b17de29e92bb143a8d83d"
+hash = "72eb399772b55bc6ee2ed1d5dfff7b75aa2d91fa79ca1ca9da2788734ee336f4"
 
 [[files]]
 file = "kubejs/server_scripts/enchantments_expansion_tweaks.js"
@@ -571,8 +611,12 @@ file = "kubejs/server_scripts/weapons.js"
 hash = "17a399464adf390a23db1a2b65650ef9c8ef356535e5a190444a1d6654852bae"
 
 [[files]]
+file = "kubejs/startup_scripts/buyer_ui.js"
+hash = "1a2688c960487675c6d89aff11200f144275a23eaecc9b01ed1651cfcd1aa2ea"
+
+[[files]]
 file = "kubejs/startup_scripts/economy_blocks.js"
-hash = "587311a7509253908b0c569e6c2c63022e0a1056e162e3a236e54b1c05dd1b8a"
+hash = "f2112bba890eaa6e6dcf8533ebd55d73e6091bc6aeb02f5a4ad2ac8bc7ed4d08"
 
 [[files]]
 file = "kubejs/startup_scripts/magic_armor.js"

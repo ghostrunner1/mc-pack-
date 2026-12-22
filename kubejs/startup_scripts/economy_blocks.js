@@ -9,3 +9,25 @@ StartupEvents.registry('block', event => {
     .noDrops()
     .texture('mcpack:block/buyer_side')
 })
+
+// Скупка: цена за партию (batch штук) в спурах; quota — штук в день на игрока.
+// Держать НИЖЕ цен рынка Delivery Required (железо 10, уголь 2, латунь 10 за штуку), иначе будет перекуп.
+global.mcpackBuy = {
+  'minecraft:coal': { batch: 16, price: 16, quota: 128 },
+  'minecraft:copper_ingot': { batch: 16, price: 48, quota: 64 },
+  'minecraft:iron_ingot': { batch: 16, price: 80, quota: 64 },
+  'minecraft:gold_ingot': { batch: 16, price: 112, quota: 32 },
+  'create:zinc_ingot': { batch: 16, price: 48, quota: 64 },
+  'minecraft:redstone': { batch: 16, price: 32, quota: 64 },
+  'minecraft:lapis_lazuli': { batch: 16, price: 64, quota: 32 },
+  'minecraft:quartz': { batch: 16, price: 80, quota: 32 },
+  'create:andesite_alloy': { batch: 16, price: 32, quota: 64 },
+  'create:brass_ingot': { batch: 16, price: 80, quota: 64 },
+  'tfmg:steel_ingot': { batch: 16, price: 160, quota: 32 },
+  'tfmg:plastic_sheet': { batch: 16, price: 160, quota: 32 },
+  'minecraft:wheat': { batch: 16, price: 16, quota: 64 },
+  'minecraft:bread': { batch: 16, price: 16, quota: 64 }
+}
+
+// Сюда server_scripts/economy.js кладёт функции продажи для окна (сам global серверным скриптам менять нельзя).
+global.mcpackBuyer = {}

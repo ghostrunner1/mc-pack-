@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.58",
+ "version": "2.0.0-alpha.59",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2209,6 +2209,61 @@
   {
    "path": "kubejs/data/irons_spellbooks/worldgen/structure_set/pyromancer_tower.json",
    "local": "repo:kubejs/data/irons_spellbooks/worldgen/structure_set/pyromancer_tower.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/startup_scripts/buyer_ui.js",
+   "local": "repo:kubejs/startup_scripts/buyer_ui.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/gui/buyer_bar.png",
+   "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_bar.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/gui/buyer_bar_full.png",
+   "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_bar_full.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/gui/buyer_button.png",
+   "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_button.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/gui/buyer_button_hover.png",
+   "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_button_hover.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/gui/buyer_button_pressed.png",
+   "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_button_pressed.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/gui/buyer_card.png",
+   "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_card.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/gui/buyer_card_hover.png",
+   "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_card_hover.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/gui/buyer_card_off.png",
+   "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_card_off.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/gui/buyer_slot.png",
+   "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_slot.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/gui/buyer_window.png",
+   "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_window.png",
    "side": "both"
   }
  ]
