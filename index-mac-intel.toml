@@ -47,6 +47,358 @@ file = "kubejs/assets/mcpack/textures/block/buyer_top.png"
 hash = "ae55c3a11945a682a369f7bfbd7136c281a5217215f796b4b74fb60397068bb8"
 
 [[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_launcher_3.png"
+hash = "3702fc9f452f0b7b330b28305e846d0189235d8c7a090b2b4500b393a2b35fdb"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_launcher_4.png"
+hash = "e7853e2a7bbfee84f2761491b6f8e3dfe757327ccdaba94cc64f58635b3ce64b"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_mg_3.png"
+hash = "eb98bd247b421cfe43e23522592ecf544d8bdfbcb71634a5b85ef06d74d3de27"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_mg_4.png"
+hash = "7b187f92f82081d285333d1b5567832aee0f691647b23b3156a31a9ea1ae5e58"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_pistol_1.png"
+hash = "fb8c13e26e849b4b574bd73bb32d4b3d670c1e17bb85b9bc664da4ee6bbb2770"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_pistol_2.png"
+hash = "e80f6f3a95617349e2cf5af8efda1d073d6cf661ee232422cf335e8935abbf4e"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_pistol_3.png"
+hash = "fdf656462dc3f4e32c5b95701526f5db56401524795781f67caa7b88101ad5a8"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_pistol_4.png"
+hash = "59b3f90b573545b5efbfbad4128ad5541855955c609a249cc3f45227609f0e15"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_rifle_2.png"
+hash = "f175e4cda3f6f99de137d70263f86a18653c33b8d058def368974d490c9c8f8f"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_rifle_3.png"
+hash = "48f87439de6eb0e72692b0df8df37aa692503b59c56b32975e748a4a7427c2e2"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_rifle_4.png"
+hash = "fad9bd8fcebd3b0ed9ff9985e2cd8a68bbb891863df7e8c6015e02cd248ee8b7"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_shotgun_1.png"
+hash = "224040ce564715072ac7532d53c5d17ba39afa121c7670e1a4386b569cd8c1ea"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_shotgun_2.png"
+hash = "cd677aa0a8a9f4ee30ef6dee99882793c0d98d35a6a5f091c986bbfd8ffe5034"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_shotgun_4.png"
+hash = "4c7b5e96ad706b0d3201e97389fbd5844250a5dfecfde0da0a78b92e6e844a6a"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_smg_2.png"
+hash = "38b14011789cabeba2ba7949f668c197cef1dcf44492b32dac22fd50d630f40e"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_smg_3.png"
+hash = "a4b9a4ae82c5d9fb2648dc145a7fbab44f69bc13141aa4bbf70bed7095d49ddd"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_sniper_1.png"
+hash = "ee0b1b6a7a84b5b7a25d7475eaf597de7079080851b1f6ad6b84e9af2bf1fd0e"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_sniper_2.png"
+hash = "15b898790b15241c4d499aeb516b3856f02c987b72a8ffe1f30f71b163a8b919"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_sniper_3.png"
+hash = "262fabe16239257d2cafc8bc7ccc9654523b2322f9abee9b714ca24695c06c88"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/assembled_sniper_4.png"
+hash = "37e6aefb70b9bd6622311eb74be2fd756f6ddb3e43593a7a2a16eb492d03c840"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_launcher_3.png"
+hash = "650de1a60885da2803eb7dac73409431c520222b18adbb0e03c2a1951c1ca870"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_launcher_4.png"
+hash = "f83daa096303c67771b62a4b1267f9621deb6d7bb77821bad3576ed9aeaf224f"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_mg_3.png"
+hash = "11aabe3091048ad60873dc50acc143f5036656fed29263eaa14ac7fc8ac829e2"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_mg_4.png"
+hash = "239e81a5efb63a64ad9f69bd3caab5b90f0cb13faab2c0ec8514dc5a62d2220e"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_pistol_1.png"
+hash = "1d174d93fd635e24a770d893e9e048becde905d6f382944ba19bb8968af225af"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_pistol_2.png"
+hash = "da3fabc4d875f3409e5df6b0a74f457004a35587f03a7259500b0f51528c4ebc"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_pistol_3.png"
+hash = "7e3728c716a8f389b19960400b204914c43b99d3bc7bbc64111739cf993d68c1"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_pistol_4.png"
+hash = "904046d692258ec9ca4a01d021792ce4f140af58ddfb3a1400fa3ac29cfc961e"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_rifle_2.png"
+hash = "ad2ee98f0cd669fd10ab6f10e6298f3a6eac13e65307efc467da9f4e2accb5f8"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_rifle_3.png"
+hash = "5e08c3944c95a224ca142ec80916e55e21df516a49cf4eeca0e96403518166f6"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_rifle_4.png"
+hash = "0721229e6bb08d0126aa8c880486d6c7104618db9b8f3534ca758c090738ffb4"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_shotgun_1.png"
+hash = "160c648948a9ac45d19b072640d52ddb7c07e5ebdc0d284399cf3e771e051c25"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_shotgun_2.png"
+hash = "ed494f6c803e37fe66f8ef24d0d72dc0e3e6414ea94278204ffd09735ec50736"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_shotgun_4.png"
+hash = "e2d31f1a503ecbbb7e8f273c977f7a3f03ee979cd1ec45bfdb786ec7e00f3674"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_smg_2.png"
+hash = "34019deea914b181dfbd952600800c92e69f9f8b4bd2620fd93dc0df16f966de"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_smg_3.png"
+hash = "8cdfda6e97801ab907165609ef8e341eb069eec97fc9bd3f4fa96cbcf45efcf2"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_1.png"
+hash = "0461753f8339f7cf10e26167cb957f397ac140641bb348f865ee2fdcbf9b069a"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_2.png"
+hash = "b812979090e11600ad12b4a2dcead94ee68864eaafc7fa2c77c7135711809303"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_3.png"
+hash = "d203a8275b1597c3cea913128baba28b649305f63125344e963d05a779f25420"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_4.png"
+hash = "0ed2e5bb11669cf62dfd9e8f75096d05d97f1bbfbee0be106200a2163550b936"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_1.png"
+hash = "6ae227165c6f7a7c0d47d3e056f779e00f9fba762def844db5e67c9580c6d35d"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_2.png"
+hash = "78d2f23656c521f0b49757477f479e2ac5a8e10ff82eee756d2c78c6180d2198"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_3.png"
+hash = "3ee214079226d13744f96a626ce94bd89990d2964cfa6a5359dee6d00a95b1d7"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_4.png"
+hash = "3a9ec2af5fd3104b947aa0fe8cbe71b4c82c6e8c4f56d1ca949c0159eeba519e"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_1.png"
+hash = "5d27d545bed0d2305299859729111983e1c4b2ab5891da42fe0ea37f01e11558"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_2.png"
+hash = "5ef32495a51b4d9d8a5ecc3b48e76bb83793b7f1646a48691232609a0365891f"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_3.png"
+hash = "846cd4dae4dacd108f1f3669052440bd4371fd83e45cc7a37a0c75586449f1e3"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_4.png"
+hash = "dc7844448f497d45ad0c4f20e62e22e901365c97797b0009b4ee12a60dc8ce3f"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_launcher_3.png"
+hash = "df69150a7736f58a4c43a43092da8ea72ec15bc10a83f903ce5e190e4e50dc7a"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_launcher_4.png"
+hash = "68632f67b4844c3adf5b0791e95cf482d0d76f36d72c4c9a6f42bf377c26f29b"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_mg_3.png"
+hash = "3e8a92e56b99db437a34db6c9fcd11e8266d4b03cbadac595a97d3d1317cd58c"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_mg_4.png"
+hash = "b0db601b9a295f356b9b7ff87e162f9c10ad0251e534704d6724f7c242413aee"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_pistol_1.png"
+hash = "a358877a00250fb63b382b89a6d4f482bc2879ac44b292c2c7d778ac79b29cac"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_pistol_2.png"
+hash = "d4005f952c6794680fc7ad1c77ec971c487ce82f8de1a125f71c3ece737de68e"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_pistol_3.png"
+hash = "af182548bf4e9c8caf33e3bf57303db442009725585d1821f3db9db2eff62928"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_pistol_4.png"
+hash = "72f7516a9877a278e0e21d4736d0c28f8ebbda5523aa7c90ff12b0f213fa3c7a"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_rifle_2.png"
+hash = "475baf6b0063d6c6a0fc6198186b3ee5a08dc299905981c5cb0a3db9ad4acb34"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_rifle_3.png"
+hash = "1d46c47a4d2a9329b5ba48edeb0c67d5edb3f497428ccc1e1fdb88684d040305"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_rifle_4.png"
+hash = "f84e1059c378d131cb7d14d2bda7f75a6e5eec4f3bbac0b32d12c4fa67ae274c"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_shotgun_1.png"
+hash = "ab724afbd3c852ceae441c159e9cda3105e6a42469d1e9c47f00bd21106edf3b"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_shotgun_2.png"
+hash = "7ccb21ea7659b85badbeb8ef931a230f20490d50510cdef88cf856f1dd1a28c5"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_shotgun_4.png"
+hash = "dbc74a74e99fd05938156490389057556b49861efa73def6c9990fee8d3453bd"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_smg_2.png"
+hash = "0e59bf46e06f9f47ffcf6f00013cf3ad69bfab19269f104ef5094d12eaf653f6"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_smg_3.png"
+hash = "3e7a1342b597114fed861d941b7062191aac79ee549f5731b805b1193618344c"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_sniper_1.png"
+hash = "33385c9e2184c378d1999c556e8ca62bb18f46a5b2810d35b6c5cf20fb0a73aa"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_sniper_2.png"
+hash = "3004f7e7240c8e04fb4717a30da1308019d53fef5d1c547b10db4530528b0f21"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_sniper_3.png"
+hash = "0922a6f347491fa934127efd909b9e11ded87c1a727534478e36deda8df1e37b"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/receiver_sniper_4.png"
+hash = "fa91e6dde776f4ff534acf826fd1703e18346a033a297aefae2f01484467ad7c"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_launcher_3.png"
+hash = "f900bcd1f2db6b2f5805040221babb41c5feb062306d0cba3d1174a51ba4d00e"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_launcher_4.png"
+hash = "2e5c20c9a2ed2c3d292fe4b0eb786eeb5fedb8e9d8e49d5c91b32c5463468ccc"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_mg_3.png"
+hash = "4b4873cf895ff382b383531c988f24882e6df6b64d0572b74f717b2b737802ed"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_mg_4.png"
+hash = "b0b1af38f21ded97588485d7f4e72ea8f5587f383b48ad518d90429cecbe044e"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_pistol_1.png"
+hash = "87e146712f7a774547b7833b14a629153f5af7a80194dfa074b26d47aafadefa"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_pistol_2.png"
+hash = "be6b52d6eb970fdf13364ec3bfd151b8f1145af98c530f6850cdb112ab7295bc"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_pistol_3.png"
+hash = "29c869bc1b53cf12ad1bfde6000b377dd81e6a12f776a8ab49ee8e2313e69b2a"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_pistol_4.png"
+hash = "7ee343b97fdacfaff45b52a4cb1800c0402f031826eb7717fa4032510da22344"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_rifle_2.png"
+hash = "0ff11606afcc3e7146de211a3baded40ba0a315e8522da679b47b7086ecbfb57"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_rifle_3.png"
+hash = "d738a3e68b6e92e9333500d973e659c4e6072e5a45ebbc6e8875f80c4d168f89"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_rifle_4.png"
+hash = "57503d9c7fdb6dbbc5dae0db72b06d58f5d29b2976897cea74fadddbf4c6df75"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_shotgun_1.png"
+hash = "26d14855c6ee12f8f36e447436c5f78dcb962a5c329f25663f2efdc4ded4ee9c"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_shotgun_2.png"
+hash = "1ae1faf9bf909f56f59c4c29c0f42f39c94911087a14548f09e3340386513aba"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_shotgun_4.png"
+hash = "90b920541c84447870da16a390106619159ed811b18a7c13da266f717abcc54d"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_smg_2.png"
+hash = "f45a5c7904d01d49c11ebd111b947a1de6f625b4f7c758bf915e18c2895d08d6"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_smg_3.png"
+hash = "fb333387d6088003377f48dde13e99ec4ec753d404a77f2f91a3f0318a61afcd"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_sniper_1.png"
+hash = "241d26321a5aeaf8e1cd5f0657c8cdb368e3c2dc678dab3bbf19c74eb6b99bb8"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_sniper_2.png"
+hash = "bc05591da5b12d5a22072a6a3fe7e69345a3dbc800f174abdb3a41ff5e8d2180"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_sniper_3.png"
+hash = "a9c5a4fca0b561ae019c063178b1cb99cffe270eb73718642965e9ef29b838d0"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_sniper_4.png"
+hash = "9f541c7e31c98faa4f21f0eb3756a31fdeb331234cc0a1c40bfca447671d3d4d"
+
+[[files]]
 file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
@@ -79,8 +431,16 @@ file = "kubejs/server_scripts/wands_tomes_tweaks.js"
 hash = "e588c5ddf5bbb6e0ded0ebcd1c7805f2ab2590201e0d50a1b0b1a899a749a6da"
 
 [[files]]
+file = "kubejs/server_scripts/weapons.js"
+hash = "17a399464adf390a23db1a2b65650ef9c8ef356535e5a190444a1d6654852bae"
+
+[[files]]
 file = "kubejs/startup_scripts/economy_blocks.js"
 hash = "587311a7509253908b0c569e6c2c63022e0a1056e162e3a236e54b1c05dd1b8a"
+
+[[files]]
+file = "kubejs/startup_scripts/weapons_items.js"
+hash = "c899dab5ba8b2b393cb206d29b1ff574e4c1b45da9b5a65ef1b8092c193dfc19"
 
 [[files]]
 file = "kubejs/startup_scripts/zrikons_armor_fix.js"

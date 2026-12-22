@@ -27,8 +27,9 @@ PAL={1:dict(m=('b4bbbf','7d8286','4f5357'),b=('f6d277','cc9c57','80552b'),w=('b0
 4:dict(m=('7a808a','42464e','24272c'),b=('998d78','5f574a','363128'),w=('dcc095','a98a60','6b5637'))}
 OUT={1:'2a1c12',2:'1c1a20',3:'1f2226',4:'0f1012'}
 COMBO={1:['pistol','shotgun','sniper'],2:['pistol','smg','shotgun','rifle','sniper'],3:['pistol','smg','rifle','sniper','mg','launcher'],4:['pistol','shotgun','rifle','sniper','mg','launcher']}
-def blank(c,e):
-    rnd=random.Random(c);im=Image.new('RGBA',(N,N));owner=[[None]*N for _ in range(N)];q=G[c]
+def blank(c,e,mode='open',q=None):
+    rnd=random.Random(c);im=Image.new('RGBA',(N,N));owner=[[None]*N for _ in range(N)]
+    q=q or G[c]
     dy=32-(min(y for k,co,r in q['s'] for y in(([co[1]] if k!='p' and k!='l' else [p[1] for p in co])))+max(y for k,co,r in q['s'] for y in(([co[3]] if k!='p' and k!='l' else [p[1] for p in co]))))//2
     for i,(k,co,r) in enumerate(q['s']):
         t=Image.new('1',(N,N));d=ImageDraw.Draw(t)
@@ -57,7 +58,16 @@ def blank(c,e):
                             g=math.sin(y*1.7+math.sin(x*.22+y*.3)*1.6);col=mix(P[1],P[2] if g<0 else P[0],abs(g)*.32)
                         elif rnd.random()<.14: col=mix(P[1],rnd.choice([P[0],P[2]]),.25)
                 im.putpixel((x,y),col+(255,))
-        if k=='H':                                               # окно: рамка, пружина, шестерня
+        if k=='H' and mode=='closed':                            # крышка затвора
+            x0,y0,x1,y1=co;D=ImageDraw.Draw(im)
+            D.rectangle(co,fill=mix(P[1],P[2],.45)+(255,),outline=P[2]+(255,));D.line((x0,y0+1,x1,y0+1),fill=mix(P[0],P[1],.3)+(255,))
+            if y1-y0>4: D.rectangle((x0+3,y0+2,x1-2,y1-2),fill=mix(P[1],P[0],.35)+(255,));D.line((x0+3,y1-1,x1-2,y1-1),fill=P[2]+(255,))
+            D.rectangle((x1-4,y0+min(2,y1-y0-1),x1-3,y1-1),fill=P[2]+(255,));D.point((x1-4,y0+2),fill=P[0]+(255,))
+        elif k=='H' and mode=='empty':                           # пустая коробка: рёбра внутри
+            x0,y0,x1,y1=co;D=ImageDraw.Draw(im);D.rectangle(co,outline=P[2]+(255,));D.line((x0,y1,x1,y1),fill=P[0]+(255,))
+            for x in range(x0+4,x1-1,6): D.line((x,y0+2,x,y1-2),fill=mix(h('130f0b'),P[2],.5)+(255,))
+            D.line((x0+1,y0+1,x1-1,y0+1),fill=(6,5,4,255))
+        elif k=='H':                                             # окно: рамка, пружина, шестерня
             x0,y0,x1,y1=co;d=ImageDraw.Draw(im);br=[h('ffe08a'),h('d9a040'),h('8a5a22')]
             d.rectangle(co,outline=P[2]+(255,));d.line((x0,y1,x1,y1),fill=P[0]+(255,))
             cy=(y0+y1)//2;gx=x1-4
@@ -95,14 +105,3 @@ def blank(c,e):
             else: continue
             if 0<=y+dy<N: res.putpixel((x,y+dy),px)
     return res
-if __name__=='__main__':
-    F=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',22);C=206;cl=list(G)
-    W=Image.new('RGB',(60+C*7,44+C*4),(48,50,56));d=ImageDraw.Draw(W)
-    for i,c in enumerate(cl): d.text((60+C*i+C/2,22),RU[c],font=F,fill=(230,230,230),anchor='mm')
-    for e in COMBO:
-        d.text((30,44+C*(e-1)+C/2),f'Э{e}',font=F,fill=(230,230,230),anchor='mm')
-        for i,c in enumerate(cl):
-            if c in COMBO[e]:
-                x,y=60+C*i,44+C*(e-1);d.rectangle((x+3,y+3,x+C-4,y+C-4),fill=(112,114,120))
-                im=blank(c,e);im.save(f'unfinished_{c}_{e}.png');z=im.resize((192,192),0);W.paste(z,(x+7,y+7),z)
-    W.save('sheet_unfinished64.png')
