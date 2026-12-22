@@ -495,6 +495,11 @@ hash = "aa71524676ec878d39f52da708a15895fc8e986da81f41463f630c80f3c4e8d2"
 metafile = true
 
 [[files]]
+file = "mods/createdeliveryrequired-1.0.2.pw.toml"
+hash = "51b45ac47b245b95fc9ea2664cb824511122ecc61ebdd5f438f0cb572f013082"
+metafile = true
+
+[[files]]
 file = "mods/createfood-neoforge-1.21.1-3.2.0.pw.toml"
 hash = "7b07f255f4eb2e46dfb166fb10cc30ab0a58480c6cd550ccfaa6ae4a5e9efe43"
 metafile = true
@@ -789,6 +794,11 @@ hash = "df61aeaa8d976cc2cc09752e91392ebe6a42821704ff3b9e3c8d1411611a6f3b"
 metafile = true
 
 [[files]]
+file = "mods/ldlib2-neoforge-1.21.1-2.2.52-all.pw.toml"
+hash = "b8113a213026994778cba12e8b5faf4211b37ddd8fa875f1e0723454589a470a"
+metafile = true
+
+[[files]]
 file = "mods/legworks-1.0.0+mc1.21.1.pw.toml"
 hash = "5f928bcfff3837227ad41489daeb26d0ea6629949b13d3060a49f60558612c71"
 metafile = true
@@ -905,6 +915,11 @@ metafile = true
 [[files]]
 file = "mods/polymorph-neoforge-1.1.0+1.21.1.pw.toml"
 hash = "44f887cc4624489b374de5f7f4fb18c9200c9b9500e0774fe75cabae17bbac43"
+metafile = true
+
+[[files]]
+file = "mods/ponderjs-neoforge-1.21.1-2.4.0.pw.toml"
+hash = "fb5b6f0250bb4c01e281ffc3eb308080bc5773eaa90791f024b3e34fce33b30c"
 metafile = true
 
 [[files]]

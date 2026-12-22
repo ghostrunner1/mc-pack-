@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.49",
+ "version": "2.0.0-alpha.50",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1509,6 +1509,24 @@
   {
    "path": "kubejs/data/mcpack/advancement/chrome_era.json",
    "local": "repo:kubejs/data/mcpack/advancement/chrome_era.json",
+   "side": "both"
+  },
+  {
+   "path": "mods/createdeliveryrequired-1.0.2.jar",
+   "url": "https://cdn.modrinth.com/data/hSTW3jx7/versions/NOeDEseI/createdeliveryrequired-1.0.2.jar",
+   "hash": "6f175ae10ab5cee2e9f3e40e0cc096ca2263c01e",
+   "side": "both"
+  },
+  {
+   "path": "mods/ponderjs-neoforge-1.21.1-2.4.0.jar",
+   "url": "https://cdn.modrinth.com/data/5A34Stj8/versions/BqhDf7W8/ponderjs-neoforge-1.21.1-2.4.0.jar",
+   "hash": "9c35c5c31a613d58fc06e591e455bccfc3de6022",
+   "side": "both"
+  },
+  {
+   "path": "mods/ldlib2-neoforge-1.21.1-2.2.52-all.jar",
+   "url": "https://cdn.modrinth.com/data/B1CBVXHX/versions/KAvbtdoP/ldlib2-neoforge-1.21.1-2.2.52-all.jar",
+   "hash": "3675deb9e890e025faa7d570828afb23067d619d",
    "side": "both"
   }
  ]

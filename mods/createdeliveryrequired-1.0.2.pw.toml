@@ -1,0 +1,8 @@
+name = "createdeliveryrequired-1.0.2"
+filename = "createdeliveryrequired-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hSTW3jx7/versions/NOeDEseI/createdeliveryrequired-1.0.2.jar"
+hash-format = "sha1"
+hash = "6f175ae10ab5cee2e9f3e40e0cc096ca2263c01e"
