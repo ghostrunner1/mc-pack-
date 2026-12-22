@@ -1,3 +1,4 @@
+# Чертежи 32×32 (заготовки оружия рисует weapons64.py)
 from PIL import Image,ImageDraw
 import random
 N=32
@@ -108,4 +109,4 @@ def sheet(fn,name):
                 d.rectangle((x+3,y+3,x+C-4,y+C-4),fill=(92,94,100))
                 im=fn(c,e);im.save(f'{name}_{c}_{e}.png');q=im.resize((128,128),0);W.paste(q,(x+5,y+5),q)
     W.save(f'sheet_{name}.png')
-sheet(blank,'unfinished');sheet(blueprint,'blueprint')
+sheet(blueprint,'blueprint')
