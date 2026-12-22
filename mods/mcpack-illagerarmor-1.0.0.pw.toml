@@ -1,0 +1,8 @@
+name = "mcpack-illagerarmor-1.0.0"
+filename = "mcpack-illagerarmor-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/mods/mcpack-illagerarmor-1.0.0.jar"
+hash-format = "sha1"
+hash = "7cd38b691747c559a96c644a5e4046fc10cc4aa6"

@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.54",
+ "version": "2.0.0-alpha.55",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2022,6 +2022,16 @@
   {
    "path": "kubejs/server_scripts/blueprints.js",
    "local": "repo:kubejs/server_scripts/blueprints.js",
+   "side": "both"
+  },
+  {
+   "path": "mods/mcpack-illagerarmor-1.0.0.jar",
+   "local": "repo:_files/mods/mcpack-illagerarmor-1.0.0.jar",
+   "side": "client"
+  },
+  {
+   "path": "config/immersive_armors.json",
+   "local": "repo:config/immersive_armors.json",
    "side": "both"
   }
  ]

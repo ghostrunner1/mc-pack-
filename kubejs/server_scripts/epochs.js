@@ -2,6 +2,7 @@
 // Эпоха растёт, когда любой игрок впервые получает предмет-веху. После вехи разбойники
 // перевооружаются плавно за 5 игровых дней; в открытом мире ~25% остаются со старым оружием.
 // Капитаны и защитники построек (persistent) всегда вооружены по текущей эпохе.
+// Броня — по тем же эпохам, что и оружие; на иллагерах её рисует наш клиентский мод tools/illagerarmor.
 // Стрельбу, перезарядку и выпадение патронов делает мод Guard Villagers TACZ Support
 // (его случайная выдача оружия выключена в config/guardvillagerstaczsupport-common.toml).
 // Админ-команда: /epoch (статус), /epoch set <0-5>.
@@ -259,24 +260,62 @@ function makeGun(id) {
   return Item.of('tacz:modern_kinetic_gun[minecraft:custom_data={GunId:"tacz:' + id + '",GunFireMode:"' + info.mode + '",GunCurrentAmmoCount:' + info.mag + ',HasBulletInBarrel:1b}]')
 }
 
-function chooseGun(server, captain, defender) {
+// Эпоха, по которой снаряжается этот разбойник: 0 — эпохи ещё не начались, иначе текущая или
+// (в открытом мире, пока идёт переход) предыдущая.
+function chooseGearEpoch(server, captain, defender) {
   updateEpoch(server)
   var d = epochData(server)
   var epoch = d.getInt('epoch')
-  if (epoch <= 0) return null
-  var e = epoch
-  if (!captain && !defender) {
-    var share = TRANSITION[Math.min(daysSinceStart(server), TRANSITION_DAYS - 1)]
-    if (Math.random() > share) {
-      if (epoch === 1) return null
-      e = epoch - 1
-    }
-  }
-  var pools = POOLS[e]
+  if (epoch <= 0 || captain || defender) return epoch
+  var share = TRANSITION[Math.min(daysSinceStart(server), TRANSITION_DAYS - 1)]
+  return Math.random() > share ? epoch - 1 : epoch
+}
+
+function chooseGun(epoch, captain) {
+  var pools = POOLS[epoch]
   if (captain) return pickFrom(pools.captain)
-  var role = pickWeighted(ROLE_WEIGHTS[e])
+  var role = pickWeighted(ROLE_WEIGHTS[epoch])
   if (!pools[role] || pools[role].length === 0) role = 'rifleman'
   return pickFrom(pools[role])
+}
+
+// Броня: набор — [шлем, нагрудник, поножи, ботинки], null — пусто; parts — шанс каждой части.
+// У капитана на голове знамя (по нему его узнают игра, награда и чертежи), поэтому шлема у него нет.
+const ARMOR_IMM = k => ['helmet', 'chestplate', 'leggings', 'boots'].map(s => 'immersive_armors:' + k + '_' + s)
+const ARMOR_VAN = k => ['helmet', 'chestplate', 'leggings', 'boots'].map(s => 'minecraft:' + k + '_' + s)
+const ARMOR_ZRK = (head, chest, legs, boots) => [head, chest, legs, boots].map(s => 'zrikons_military_armor:' + s)
+const ARMOR_IRON = ARMOR_VAN('iron')
+const ARMOR_HEAVY = ARMOR_IMM('heavy')
+const ARMOR_STEAM = ARMOR_IMM('steampunk')
+const ARMOR_CHAIN = ARMOR_VAN('chainmail')
+const RAIDER_ARMOR = {
+  1: { rank: [{ set: ARMOR_CHAIN, parts: 0.35 }], captain: { set: [null, ARMOR_STEAM[1], null, ARMOR_STEAM[3]], parts: 1 } },
+  2: { rank: [{ set: ARMOR_CHAIN, parts: 0.7 }, { set: ARMOR_IRON, parts: 0.7 }], captain: { set: ARMOR_STEAM, parts: 1 } },
+  3: {
+    rank: [{ set: ARMOR_IRON, parts: 0.9 }, { set: [ARMOR_HEAVY[0], ARMOR_IRON[1], ARMOR_IRON[2], ARMOR_HEAVY[3]], parts: 0.9 }],
+    captain: { set: ARMOR_HEAVY, parts: 1 }
+  },
+  4: {
+    rank: [
+      { set: ARMOR_ZRK('spec_ops_light_helmet', 'spec_ops_light_chestplate', 'spec_ops_full_leggings', 'spec_ops_full_boots'), parts: 1 },
+      { set: ARMOR_ZRK('spec_ops_middle_helmet_helmet', 'spec_ops_middle_helmet_chestplate', 'spec_ops_full_leggings', 'spec_ops_full_boots'), parts: 1 }
+    ],
+    captain: { set: ARMOR_ZRK('military_armor_spec_ops_black_helmet', 'military_armor_spec_ops_black_chestplate', 'military_armor_spec_ops_black_leggings', 'military_armor_spec_ops_black_boots'), parts: 1 }
+  }
+}
+RAIDER_ARMOR['5'] = RAIDER_ARMOR['4']
+
+function giveArmor(entity, epoch, captain) {
+  var gear = RAIDER_ARMOR[epoch]
+  if (!gear) return
+  var pick = captain ? gear.captain : pickFrom(gear.rank)
+  var slots = [EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET]
+  for (var i = 0; i < 4; i++) {
+    if (!pick.set[i] || (captain && i === 0) || Math.random() > pick.parts) continue
+    if (!entity.getItemBySlot(slots[i]).isEmpty()) continue
+    entity.setItemSlot(slots[i], Item.of(pick.set[i]))
+    entity.setDropChance(slots[i], 0)
+  }
 }
 
 PlayerEvents.inventoryChanged(event => {
@@ -310,9 +349,10 @@ function armPillager(event) {
   var captain = entity.isPatrolLeader() || (!head.isEmpty() && String(head.id) === 'minecraft:white_banner')
   var defender = entity.isPersistenceRequired()
   if (captain && head.isEmpty()) giveLeaderBanner(event.server, entity)
-  var gunId = chooseGun(event.server, captain, defender)
-  if (!gunId) return
-  entity.setItemSlot(EquipmentSlot.MAINHAND, makeGun(gunId))
+  var gearEpoch = chooseGearEpoch(event.server, captain, defender)
+  if (gearEpoch <= 0) return
+  giveArmor(entity, gearEpoch, captain)
+  entity.setItemSlot(EquipmentSlot.MAINHAND, makeGun(chooseGun(gearEpoch, captain)))
   entity.setDropChance(EquipmentSlot.MAINHAND, 0)
 }
 

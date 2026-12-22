@@ -1,0 +1,16 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "mcpack_illagerarmor"
+version = "1.0.0"
+displayName = "Illager Armor (mc-pack)"
+description = '''Рисует надетую броню на иллагерах обычным слоем брони Minecraft, поэтому работают и модели других модов (Immersive Armors, GeckoLib). Только внешний вид, только клиент.'''
+
+[[dependencies.mcpack_illagerarmor]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
