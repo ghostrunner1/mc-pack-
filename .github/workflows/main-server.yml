@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "status | probe | create | deploy | settings | check | start | log | session | console | stop"
+        description: "status | probe | create | deploy | settings | check | start | log | session | backups | console | stop"
         default: "status"
         required: true
       arg:

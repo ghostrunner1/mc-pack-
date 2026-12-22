@@ -224,6 +224,25 @@ def session():
             print(d, "нет:", type(e).__name__)
 
 
+def backups():
+    """Только чтение: куда и как делаются бэкапы. Почта и id прикрыты."""
+    sid = find()
+    email = re.compile(r"([\w.+-]{1,3})[\w.+-]*@([\w.-]+)")
+
+    def clean(v):
+        if isinstance(v, dict):
+            return {k: clean(x) for k, x in v.items() if k not in ("id", "token", "url")}
+        if isinstance(v, list):
+            return [clean(x) for x in v]
+        return email.sub(r"\1***@\2", v) if isinstance(v, str) else v
+
+    for name in ("backup-accounts", "backup-settings", "backups"):
+        try:
+            print(name, json.dumps(clean(req("GET", f"/servers/{sid}/{name}/")["data"]), ensure_ascii=False)[:1500])
+        except Exception as e:  # noqa: BLE001
+            print(name, "не прочиталось:", type(e).__name__, getattr(e, "code", ""))
+
+
 def console():
     sid = find()
     if server(sid)["status"] != 1:
@@ -255,5 +274,5 @@ def stop():
 
 
 if __name__ == "__main__":
-    {"probe": probe, "create": create, "deploy": put_pack, "settings": settings, "check": check, "start": start, "log": log, "session": session, "console": console, "stop": stop,
+    {"probe": probe, "create": create, "deploy": put_pack, "settings": settings, "check": check, "start": start, "log": log, "session": session, "backups": backups, "console": console, "stop": stop,
      "status": lambda: print(line(server(find())))}[ACTION]()
