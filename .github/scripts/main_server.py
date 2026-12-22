@@ -140,13 +140,21 @@ def put_pack():
     props(sid)
 
 
+def settings():
+    """server.properties перечитывается только при старте, поэтому сервер должен быть выключен."""
+    sid = find()
+    if server(sid)["status"] not in (0, 7):
+        sys.exit("сначала выключить сервер")
+    props(sid)
+
+
 def text(sid):
     return ((req("GET", f"/servers/{sid}/logs/").get("data") or {}).get("content") or "")
 
 
 def show(lines):
     for l in lines:
-        print(UUID.sub("<uuid>", IP.sub("<ip>", l))[:360])
+        print(UUID.sub("<uuid>", IP.sub("<ip>", l))[:1500])
 
 
 def start():
@@ -202,5 +210,5 @@ def stop():
 
 
 if __name__ == "__main__":
-    {"probe": probe, "create": create, "deploy": put_pack, "start": start, "log": log, "console": console, "stop": stop,
+    {"probe": probe, "create": create, "deploy": put_pack, "settings": settings, "start": start, "log": log, "console": console, "stop": stop,
      "status": lambda: print(line(server(find())))}[ACTION]()
