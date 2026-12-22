@@ -1,63 +1,59 @@
-const TTP=Java.loadClass('net.minecraft.nbt.TagParser')
 const TBP=Java.loadClass('net.minecraft.core.BlockPos')
-const TCI=Java.loadClass('com.simibubi.create.content.kinetics.crafter.MechanicalCraftingInput')
-const TGI=Java.loadClass('com.simibubi.create.content.kinetics.crafter.RecipeGridHandler$GroupedItems')
-const TPT=Java.loadClass('net.createmod.catnip.math.Pointing')
-const TRT=Java.loadClass('com.simibubi.create.AllRecipeTypes')
+const TBC=Java.loadClass('com.simibubi.create.content.kinetics.belt.item.BeltConnectorItem')
+const TMC=Java.loadClass('com.simibubi.create.content.kinetics.crafter.MechanicalCrafterBlock')
+const TSP=Java.loadClass('net.minecraft.server.level.ServerPlayer'),TGP=Java.loadClass('com.mojang.authlib.GameProfile'),TCL=Java.loadClass('net.minecraft.server.level.ClientInformation'),TFP=Java.loadClass('net.neoforged.neoforge.common.util.FakePlayerFactory'),TUU=Java.loadClass('java.util.UUID')
+const TBH=Java.loadClass('net.minecraft.world.phys.BlockHitResult'),TV3=Java.loadClass('net.minecraft.world.phys.Vec3'),TDI=Java.loadClass('net.minecraft.core.Direction'),TIH=Java.loadClass('net.minecraft.world.InteractionHand'),TET=Java.loadClass('net.minecraft.world.entity.EntityType')
 function T(s){console.info('[T] '+s)}
-function item(srv){ return srv.overworld().getBlockEntity(new TBP(0,100,0)).getHeldItem() }
-function run(srv,c,e,gun,cb){
-  var W=global.mcpackWeapons,m=WPN_MAT[e],st=WPN_STEPS[c],steps=[]
-  for(var b=0;b<st.barrel;b++)steps.push('mcpack:gun_barrel_'+e)
-  for(var k=0;k<st.mech;k++)steps.push(m.mech)
-  steps.push('mcpack:gun_stock_'+e); if(st.screw)steps.push(m.screw)
-  steps.push('PRESS'); steps.push('mcpack:blueprint_'+gun)
-  chain(srv,'mcpack:receiver_'+c+'_'+e,steps,c+e+' '+gun,cb)
-}
-function chain(srv,start,steps,label,cb){
-  var c=s=>srv.runCommandSilent(s)
-  c('setblock 0 100 0 create:depot'); srv.overworld().getBlockEntity(new TBP(0,100,0)).setHeldItem(Item.of(start))
-  var log=[],i=0
-  var next=()=>{
-    if(i>0){var h=item(srv);var tool='';if(steps[i-1]!=='PRESS'){var d=srv.overworld().getBlockEntity(new TBP(0,102,0)).getPlayer().getMainHandItem();tool=' [в руке '+d.count+'x'+d.id+' dmg'+d.getDamageValue()+']'}
-      log.push(h.id+(i===steps.length||steps.length<3?tool:''))}
-    c('setblock 0 102 0 air');c('setblock 1 102 0 air')
-    if(i>=steps.length){T(label+': '+log.join(' > ')+' | '+item(srv).componentString);cb();return}
-    var s=steps[i++]
-    if(s==='PRESS')c('setblock 0 102 0 create:mechanical_press[facing=east]')
-    else c('setblock 0 102 0 create:deployer[facing=down,axis_along_first=true]')
-    c('setblock 1 102 0 create:creative_motor[facing=west]{ScrollValue:256}')
-    if(s!=='PRESS')c('setblock 1 102 0 create:creative_motor[facing=west]{ScrollValue:256}')
-    if(s!=='PRESS')srv.scheduleInTicks(3,()=>{srv.overworld().getBlockEntity(new TBP(0,102,0)).getPlayer().setItemInHand('main_hand',Item.of(s))})
-    srv.scheduleInTicks(70,next)
-  }
-  next()
-}
-function one(srv,lvl,c,e){
-  var p=WPN_SHAPE[c],g=new TGI(),m=TGI.__javaObject__?0:0
-  var L=[]
-  for(var y=0;y<p.length;y++)for(var x=0;x<p[y].length;x++){var ch=p[y].charAt(x);if(ch!==' ')L.push('{x:'+x+',y:'+(-y)+',item:{id:"'+(ch==='M'?WPN_MAT[e].main:WPN_MAT[e].second)+'",count:1}}')}
-  g=TGI.read(TTP.parseTag('{Grid:['+L.join(',')+']}'),srv.registryAccess());g.calcStats();var inp=TCI.of(g)
-  var r=TRT.MECHANICAL_CRAFTING.find(inp,lvl)
-  var got=r.isPresent()?String(r.get().id()):'none '+inp.width()+'x'+inp.height()
-  return got==='mcpack:weapons/receiver_'+c+'_'+e?'ok':c+e+':'+got
-}
+function drops(l,x0,x1,z0,z1){var o=[];l.getEntities().forEach(q=>{if(String(q.type)==='minecraft:item'&&q.x>=x0&&q.x<x1&&q.z>=z0&&q.z<z1)o.push(q.item.count+'x'+q.item.id+(String(q.item.id)==='tacz:modern_kinetic_gun'?String(q.item.componentString).split('GunId:')[1]:'')+' @'+q.x.toFixed(1)+','+q.y.toFixed(1))});return o.join(' ; ')}
+function mkp(srv,l){var p=new TSP(srv,l,new TGP(TUU.randomUUID(),'Tester'),TCL.createDefault());p.connection=TFP.getMinecraft(l).connection;return p}
 ServerEvents.commandRegistry(event=>{
- event.register(event.commands.literal('ecotest').executes(ctx=>{
-  try{
-   var srv=ctx.source.server;srv.runCommandSilent('forceload add -16 -16 16 16')
-   var W=global.mcpackWeapons,lvl=srv.overworld(),ok=0,bad=[]
-   for(var e=1;e<=4;e++)for(var i=0;i<W.classes[e].length;i++){ var o=one(srv,lvl,W.classes[e][i],e); if(o==='ok')ok++;else bad.push(o) }
-   T('коробки ok='+ok+' bad='+bad)
-   var ids=['receiver_smg_2','receiver_mg_3','unfinished_rifle_3','unfinished_mg_4','assembled_sniper_1','gun_barrel_3','blueprint_ak47','blueprint_rpg7','blueprint_db_long'],out=''
-   for(var z=0;z<ids.length;z++){var st0=Item.of('mcpack:'+ids[z]);var bl=st0.item.kjs$getItemBuilder?st0.item.kjs$getItemBuilder():st0.item.itemBuilder;out+=ids[z]+' = '+(bl&&bl.displayName?bl.displayName.getString():'?')+' max'+st0.maxDamage+' stack'+st0.maxStackSize+' | '}
-   T(out)
-   var gd=Java.loadClass('com.tacz.guns.api.item.IGun'),gs=Item.of('tacz:modern_kinetic_gun[minecraft:custom_data={GunId:"tacz:ak47",GunFireMode:"AUTO",GunCurrentAmmoCount:0b}]')
-   var ig=gd.getIGunOrNull(gs);T('TaCZ: '+ig.getGunId(gs)+' режим '+ig.getFireMode(gs)+' патроны '+ig.getCurrentAmmoCount(gs)+' уровень '+ig.getLevel(gs))
-   var n=0;srv.getRecipeManager().getRecipeIds().forEach(id=>{if(String(id).indexOf('mcpack:weapons/')===0)n++});T('рецептов '+n)
-   var q=[['pistol',1,'glock_17'],['rifle',2,'ak47'],['mg',3,'m249'],['launcher',4,'rpg7'],['sniper',4,'ai_awp']],j=0
-   var go=()=>{ if(j<q.length){var x=q[j++];run(srv,x[0],x[1],x[2],go)}
-     else chain(srv,'minecraft:iron_ingot',['create:mechanical_drill'],'ствол',()=>chain(srv,'minecraft:spruce_planks',['create:copper_sheet'],'приклад1',()=>chain(srv,'mcpack:unfinished_rifle_2',['mcpack:blueprint_ak47'],'чертёж по незавершённой (не должен)',()=>chain(srv,'mcpack:assembled_rifle_2',['mcpack:blueprint_glock_17'],'чужой чертёж (не должен)',()=>T('END'))))) }
-   0
-  }catch(err){console.error('[T] FAIL '+err)} return 1}))
+ event.register(event.commands.literal('ecotest').executes(ctx=>{ try{
+   var srv=ctx.source.server,l=srv.overworld(),c=s=>srv.runCommandSilent(s)
+   c('gamerule doMobSpawning false');c('forceload add -16 -32 32 16')
+   srv.scheduleInTicks(60,()=>{try{
+     // лента вдоль X
+     c('setblock 0 250 0 create:shaft[axis=z]');c('setblock 14 250 0 create:shaft[axis=z]')
+     TBC.createBelts(l,new TBP(0,250,0),new TBP(14,250,0))
+     c('setblock 0 250 1 create:creative_motor[facing=north]{ScrollValue:48}')
+     c('fill 15 248 -2 19 248 2 minecraft:stone')
+     var held=[[2,'mcpack:gun_barrel_2',3],[4,'create:precision_mechanism',3],[6,'mcpack:gun_stock_2',3],[8,'minecraft:iron_nugget',3],[12,'mcpack:blueprint_ak47',1]]
+     held.forEach(h=>{c('setblock '+h[0]+' 252 0 create:deployer[facing=down,axis_along_first=false]');c('setblock '+h[0]+' 252 1 create:creative_motor[facing=north]{ScrollValue:128}')})
+     c('setblock 10 252 0 create:mechanical_press[facing=north]');c('setblock 10 252 1 create:creative_motor[facing=north]{ScrollValue:128}')
+     srv.scheduleInTicks(5,()=>{held.forEach(h=>{l.getBlockEntity(new TBP(h[0],252,0)).getPlayer().setItemInHand('main_hand',Item.of(h[1],h[2]))})})
+     ;[20,60,100].forEach(t=>srv.scheduleInTicks(t,()=>c('summon item 0.9 251.1 0.5 {Item:{id:"mcpack:receiver_rifle_2",count:1}}')))
+     ;[60,200,400,900].forEach(t=>srv.scheduleInTicks(t,()=>T('лента t'+t+': '+drops(l,-6,22,-3,3)+' | руки '+held.map(h=>{var i=l.getBlockEntity(new TBP(h[0],252,0)).getPlayer().getMainHandItem();return i.count+'x'+i.id+(i.damageValue?' износ'+i.damageValue:'')}).join(', '))))
+     // крафтеры: коробка винтовки Э2
+     var dir={r:TDI.EAST,u:TDI.UP},cells=[[0,1,'r','create:iron_sheet'],[1,1,'r','create:iron_sheet'],[2,1,'r','create:iron_sheet'],[3,1,'r','create:brass_sheet'],[1,0,'u','create:brass_sheet']]
+     var pts=['up','right','down','left']
+     cells.forEach(q=>{var ok=false;for(var n=0;n<4&&!ok;n++){var pp=new TBP(q[0],250+q[1],-20);c('setblock '+q[0]+' '+(250+q[1])+' -20 minecraft:air');c('setblock '+q[0]+' '+(250+q[1])+' -20 create:mechanical_crafter[facing=north,pointing='+pts[n]+']');ok=TMC.getTargetDirection(l.getBlockState(pp))===dir[q[2]]};if(!ok)T('нет направления '+q)})
+     c('setblock -1 251 -20 create:cogwheel[axis=z]');c('setblock -1 251 -19 create:creative_motor[facing=north]{ScrollValue:64}')
+     srv.scheduleInTicks(20,()=>{T('крафтер скорость '+l.getBlockEntity(new TBP(1,251,-20)).getSpeed());cells.forEach(q=>{l.getBlockEntity(new TBP(q[0],250+q[1],-20)).getInventory().setStackInSlot(0,Item.of(q[3]))});cells.forEach(q=>l.getBlockEntity(new TBP(q[0],250+q[1],-20)).checkCompletedRecipe(true))})
+     srv.scheduleInTicks(400,()=>T('крафтеры выдали: '+drops(l,-10,20,-30,-10)))
+     // витрина и площадка для скриншотов
+     c('fill -6 248 -26 20 248 8 minecraft:smooth_stone keep')
+     var show=[];for(var e=1;e<=4;e++){show.push('receiver_'+W0.classes[e][1]+'_'+e,'gun_barrel_'+e,'gun_stock_'+e,'unfinished_'+W0.classes[e][3>W0.classes[e].length-1?2:3]+'_'+e,'assembled_'+W0.classes[e][3>W0.classes[e].length-1?2:3]+'_'+e,'blueprint_'+['','kar98','ak47','m4a1','ai_awp'][e])}
+     c('fill 24 249 -4 24 253 4 minecraft:deepslate_tiles')
+     show.forEach((n,i)=>{var y=252-Math.floor(i/6),z=-3+(i%6);c('summon item_frame 23 '+y+' '+z+' {Facing:4b,Fixed:1b,Item:{id:"mcpack:'+n+'",count:1}}')})
+     c('setblock 23 249 5 mcpack:buyer');c('setblock 23 249 6 create:brass_block');c('fill 17 248 -6 24 248 8 minecraft:smooth_stone')
+     return
+     // капитаны
+     var p=mkp(srv,l);p.setPos(5,250,-28)
+     for(var ep=0;ep<=4;ep++){srv.persistentData.putInt('epoch',ep);var got=0,N=400,wrong=0
+       for(var k=0;k<N;k++){var used=ecoCounters(srv,p);used.putInt('blueprintRolls',0);var m=TET.PILLAGER.create(l);m.setPos(25.5,240,-28.5);m.setPatrolLeader(true);l.addFreshEntity(m);m.attack(m.damageSources().playerAttack(p),1000);m.discard()}
+       l.getEntities().forEach(q=>{if(String(q.type)==='minecraft:item'&&Math.abs(q.x-25.5)<4&&Math.abs(q.z+28.5)<4){var id=String(q.item.id);if(id.indexOf('mcpack:blueprint_')===0){got+=q.item.count;var g=id.substring(17);W0.guns.forEach(z=>{if(z[2]===g&&z[0]!==ep)wrong++})}q.discard()}})
+       T('капитаны Э'+ep+': '+got+'/'+N+' чужая эпоха '+wrong)}
+     var u2=ecoCounters(srv,p);u2.putInt('blueprintRolls',5);srv.persistentData.putInt('epoch',2)
+     }catch(e){console.error('[T] FAIL '+e+' '+e.stack)}})
+ }catch(err){console.error('[T] FAIL '+err)} return 1}))
+ // сундуки базы: /basetest вокруг позиции
+ event.register(event.commands.literal('basetest').executes(ctx=>{ try{
+   var srv=ctx.source.server,l=srv.overworld();srv.persistentData.putInt('epoch',2);var p=mkp(srv,l),pos=ctx.source.position,cx=Math.floor(pos.x())>>4,cz=Math.floor(pos.z())>>4,n=0,bp=0,where=[]
+   p.setPos(pos.x(),200,pos.z())
+   for(var x=cx-5;x<=cx+5;x++)for(var z=cz-5;z<=cz+5;z++){l.getChunk(x,z).getBlockEntities().values().toArray().forEach(b=>{
+     if(typeof b.getLootTable==='function'&&b.getLootTable()&&typeof b.getContainerSize==='function'){n++;var q=b.getBlockPos();p.setPos(q.x+0.5,q.y+1,q.z+0.5)
+       var key=bpBaseKey(l,q);p.gameMode.useItemOn(p,l,p.mainHandItem,TIH.MAIN_HAND,new TBH(new TV3(q.x+0.5,q.y+1,q.z+0.5),TDI.UP,q,false));p.closeMenu()
+       for(var i=0;i<b.getContainerSize();i++){var id=String(b.getItem(i).id);if(id.indexOf('mcpack:blueprint_')===0){bp++;where.push(id.substring(17)+' в '+key)}}}})}
+   T('база: сундуков '+n+', чертежей '+bp+' '+where.join('; ')+' | учтено '+srv.persistentData.getCompound('mcpackBases'))
+ }catch(err){console.error('[T] FAIL '+err)} return 1}))
 })
+const W0=global.mcpackWeapons

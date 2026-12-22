@@ -403,6 +403,10 @@ file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
 [[files]]
+file = "kubejs/server_scripts/blueprints.js"
+hash = "506289c97cb8387f087263e8692879934b7cd86ee854f227c8a94caea5419674"
+
+[[files]]
 file = "kubejs/server_scripts/chromeware_mobs.js"
 hash = "ec55f2624bb0f2f46698be61b8f7562d42fe65bb63fd4f3a7cb14b01e0541796"
 
