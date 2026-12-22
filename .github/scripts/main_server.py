@@ -1,5 +1,5 @@
-"""Сервер новой сборки (ветка main) на exaroton. Сервер JJK этот скрипт не трогает: свой ищет только по имени NAME.
-Репозиторий публичный, логи видят все: адрес и id маскируются, IP и UUID вырезаются, баланс кредитов не печатается."""
+"""Сервер новой сборки (ветка main) на exaroton. Сервер JJK этот скрипт не трогает: свой ищет по описанию (MOTD) и NeoForge.
+Репозиторий публичный, логи видят все: имя, адрес и id маскируются, IP и UUID вырезаются, баланс кредитов не печатается."""
 import hashlib, json, os, re, sys, time, tomllib
 os.environ.setdefault("EXAROTON_SERVER", "-")
 sys.path.insert(0, os.path.dirname(__file__))
@@ -31,20 +31,20 @@ def pack():
 
 
 def mask(s):
-    for v in (s.get("id"), s.get("address"), s.get("host"), str(s.get("port") or "")):
+    for v in (s.get("id"), s.get("name"), s.get("address"), s.get("host"), str(s.get("port") or "")):
         if v:
             print(f"::add-mask::{v}")
     return s
 
 
 def own():
-    return [s for s in req("GET", "/servers/")["data"] if not s.get("shared") and s["name"].lower() == NAME.lower()]
+    return [s for s in req("GET", "/servers/")["data"] if not s.get("shared") and MOTD.lower() in s["motd"].lower() and (s.get("software") or {}).get("type", (s.get("software") or {}).get("name", "")).lower().startswith("neoforge")]
 
 
 def find():
     found = own()
     if len(found) != 1:
-        sys.exit(f"нужен ровно один сервер {NAME}, найдено {len(found)}")
+        sys.exit(f"нужен ровно один сервер NeoForge с описанием {MOTD}, найдено {len(found)}")
     return mask(found[0])["id"]
 
 
@@ -63,14 +63,14 @@ def neoforge(show=False):
 
 def line(s):
     p = s.get("players") or {}
-    return f"{s['name']}: {STATUS.get(s['status'], s['status'])}, игроков {p.get('count', 0)}/{p.get('max', '?')}, {(s.get('software') or {}).get('name')} {(s.get('software') or {}).get('version')}"
+    return f"сервер: {STATUS.get(s['status'], s['status'])}, игроков {p.get('count', 0)}/{p.get('max', '?')}, {(s.get('software') or {}).get('name')} {(s.get('software') or {}).get('version')}"
 
 
 def probe():
     neoforge(True)
     acc = req("GET", "/account/")["data"]
     print("кредитов хватает на 2 часа по 12 ГБ:", (acc.get("credits") or 0) >= 24)
-    print("серверов с именем", NAME, ":", len(own()))
+    print("наших серверов:", len(own()))
 
 
 def create():
