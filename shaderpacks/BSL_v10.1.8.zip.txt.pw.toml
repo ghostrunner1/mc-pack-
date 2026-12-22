@@ -3,6 +3,6 @@ filename = "BSL_v10.1.8.zip.txt"
 side = "client"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/shaderpacks/BSL_v10.1.8.zip.txt"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/jjk/_files/shaderpacks/BSL_v10.1.8.zip.txt"
 hash-format = "sha1"
 hash = "e08f40ab4874ae2ea30d77b4ad80b397f57a0d38"

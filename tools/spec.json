@@ -10,7 +10,7 @@
   "tools"
  ],
  "raw": {
-  "README.md": "# JJK Create — Forge 1.20.1\n\nСборка Cursed Fate + Create.\n\npack.toml: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack.toml\nmacOS (Apple Silicon, macOS 15.4+): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac.toml\nmacOS (Intel): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac-intel.toml\n\nГенератор: tools/packgen.py + tools/spec.json.\n"
+  "README.md": "# JJK Create — Forge 1.20.1\n\nСборка Cursed Fate + Create.\n\npack.toml: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/jjk/pack.toml\nmacOS (Apple Silicon, macOS 15.4+): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/jjk/pack-mac.toml\nmacOS (Intel): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/jjk/pack-mac-intel.toml\n\nГенератор: tools/packgen.py + tools/spec.json.\n"
  },
  "entries": [
   {
