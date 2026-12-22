@@ -1,4 +1,4 @@
-package ru.oleg.stafffix.mixin;
+package ru.oleg.fixes.mixin;
 
 import dev.simulated_team.simulated.content.physics_staff.PhysicsStaffItem;
 import dev.simulated_team.simulated.network.packets.physics_staff.PhysicsStaffActionPacket;

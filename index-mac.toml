@@ -1440,13 +1440,13 @@ hash = "560e80e531cc177883b43eb9193f0b4d39d1c8ad630c8bc46b67f44e131d501d"
 metafile = true
 
 [[files]]
+file = "mods/mcpack-fixes-1.0.0.jar"
+hash = "fd21733caed9bbf5c31653fe7e5d836877d84c21104846db65516c1e135b7799"
+
+[[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"
 hash = "a4c535caccf2e07c965e8d0d7138d54b1e0064e520a188a9d38e271010447ed6"
 metafile = true
-
-[[files]]
-file = "mods/mcpack-stafffix-1.0.0.jar"
-hash = "a9726ab5200f1688cd98160af014b81bd2e1bc8f61dcf1cb3c33092e0ce39765"
 
 [[files]]
 file = "mods/mcw-bridges-3.1.2-mc1.21.1neoforge.pw.toml"

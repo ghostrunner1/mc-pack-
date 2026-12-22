@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "mcpack_fixes"
+version = "1.0.0"
+displayName = "Fixes (mc-pack)"
+description = '''Починки стыков между модами. 1) Create Aeronautics выкидывала из мира («Invalid packet») при перетаскивании посохом из Aeronautics Calibrated. 2) Delivery Required не мог списать деньги с карты Numismatics 1.1 и писал, что шпор нет.'''
+
+[[mixins]]
+config = "mcpack_fixes.mixins.json"
+
+[[dependencies.mcpack_fixes]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mcpack_fixes]]
+modId = "simulated"
+type = "required"
+versionRange = "[1.3,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.mcpack_fixes]]
+modId = "createdeliveryrequired"
+type = "required"
+versionRange = "[1.0.2,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.mcpack_fixes]]
+modId = "numismatics"
+type = "required"
+versionRange = "[1.1,)"
+ordering = "AFTER"
+side = "BOTH"
