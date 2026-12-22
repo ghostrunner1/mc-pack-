@@ -14,6 +14,8 @@ concurrency:
 
 jobs:
   deploy:
+    # EXAROTON_SERVER — сервер JJK. Запуск из другой ветки пропускается, чтобы не залить на него новую сборку.
+    if: github.ref_name == 'jjk'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:

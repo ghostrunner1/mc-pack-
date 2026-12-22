@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/flywheel-client.toml.pw.toml"
-hash = "9e5b7aafa53ae3bfb4574e7d07d65fffc86592e5e21dde4d75f9edbd11afb6b9"
+hash = "d9bd235d0f8ee3831ec862f4381691cbd25b3bb6dd026c0d00ec2bde53552316"
 metafile = true
 
 [[files]]
@@ -64,7 +64,7 @@ hash = "2cfa5c9152c9d9e24cb4a21e7ea6cfb82ba4c67db71bf726a4f923911f7c3959"
 
 [[files]]
 file = "config/paxi/resourcepacks/BlackPigs.pw.toml"
-hash = "32bd82c3e95be79b7d03dbedf042deaa6c8dfbe32b47eaaefb42a323b5883261"
+hash = "b257a65cfec99609015dfcc0637b5565426518e73334d022059b50a548d40b8f"
 metafile = true
 
 [[files]]
@@ -517,7 +517,7 @@ hash = "9f541c7e31c98faa4f21f0eb3756a31fdeb331234cc0a1c40bfca447671d3d4d"
 
 [[files]]
 file = "kubejs/client_scripts/hide_items.js.pw.toml"
-hash = "7aa751b4e6426aaa3da085c755d3d7dc4d8a2ceab8b6d637d2c3477819c273ba"
+hash = "4dee9c2d4824fba76d0f97814e0e676c1fc88ac40c0c41a90438365160147570"
 metafile = true
 
 [[files]]
@@ -1549,7 +1549,7 @@ hash = "1caa221207e3dec194665c2d1a5b153b958105f634ef3d580a003ab021d7f467"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"
-hash = "a4c535caccf2e07c965e8d0d7138d54b1e0064e520a188a9d38e271010447ed6"
+hash = "9c0ade03b1f4952e02395cb46eda4a503916e8db77de038752e337a498104a07"
 metafile = true
 
 [[files]]
