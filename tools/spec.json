@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.57",
+ "version": "2.0.0-alpha.58",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2032,6 +2032,183 @@
   {
    "path": "config/immersive_armors.json",
    "local": "repo:config/immersive_armors.json",
+   "side": "both"
+  },
+  {
+   "path": "mods/irons_spellbooks-1.21.1-3.16.5.jar",
+   "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/ZRR0xe46/irons_spellbooks-1.21.1-3.16.5.jar",
+   "hash": "c64909cff66a7ed2ea5e932ca5e65d6cdcf6ad6c",
+   "side": "both"
+  },
+  {
+   "path": "mods/irons_lib-1.21.1-2.5.0.jar",
+   "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/UhUo5Pkj/irons_lib-1.21.1-2.5.0.jar",
+   "hash": "bff0d76b0b48ad39f55ffadd560e49f59fef644d",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/magic.js",
+   "local": "repo:kubejs/server_scripts/magic.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/startup_scripts/magic_armor.js",
+   "local": "repo:kubejs/startup_scripts/magic_armor.js",
+   "side": "both"
+  },
+  {
+   "path": "config/irons_spellbooks-server.toml",
+   "local": "repo:config/irons_spellbooks-server.toml",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/ancient_city_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/ancient_city_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/compat_generic_loot_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/compat_generic_loot_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/compat_good_loot_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/compat_good_loot_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/compat_treasure_loot_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/compat_treasure_loot_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/end_city_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/end_city_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/nether_loot_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/nether_loot_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/stronghold_library_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/stronghold_library_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/vanilla_generic_loot_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/vanilla_generic_loot_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/blaze_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/blaze_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/ender_dragon_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/ender_dragon_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/evoker_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/evoker_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/hoglin_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/hoglin_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/stray_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/stray_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/generic_chest_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/generic_chest_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/ominous_spawner_consumable_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/ominous_spawner_consumable_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/ominous_vault_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/ominous_vault_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/pot_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/pot_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/regular_spawner_consumable_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/regular_spawner_consumable_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/regular_vault_modifier.json",
+   "local": "repo:kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/regular_vault_modifier.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/neoforge/biome_modifier/add_mithril_ore.json",
+   "local": "repo:kubejs/data/irons_spellbooks/neoforge/biome_modifier/add_mithril_ore.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/neoforge/biome_modifier/necromancer_spawns.json",
+   "local": "repo:kubejs/data/irons_spellbooks/neoforge/biome_modifier/necromancer_spawns.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/worldgen/structure_set/ancient_battleground.json",
+   "local": "repo:kubejs/data/irons_spellbooks/worldgen/structure_set/ancient_battleground.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/worldgen/structure_set/catacombs.json",
+   "local": "repo:kubejs/data/irons_spellbooks/worldgen/structure_set/catacombs.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/worldgen/structure_set/citadel.json",
+   "local": "repo:kubejs/data/irons_spellbooks/worldgen/structure_set/citadel.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/worldgen/structure_set/evoker_fort.json",
+   "local": "repo:kubejs/data/irons_spellbooks/worldgen/structure_set/evoker_fort.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/worldgen/structure_set/ice_spider_den.json",
+   "local": "repo:kubejs/data/irons_spellbooks/worldgen/structure_set/ice_spider_den.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/worldgen/structure_set/impaled_icebreaker.json",
+   "local": "repo:kubejs/data/irons_spellbooks/worldgen/structure_set/impaled_icebreaker.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/worldgen/structure_set/mangrove_hut.json",
+   "local": "repo:kubejs/data/irons_spellbooks/worldgen/structure_set/mangrove_hut.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/worldgen/structure_set/mountain_tower.json",
+   "local": "repo:kubejs/data/irons_spellbooks/worldgen/structure_set/mountain_tower.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/irons_spellbooks/worldgen/structure_set/pyromancer_tower.json",
+   "local": "repo:kubejs/data/irons_spellbooks/worldgen/structure_set/pyromancer_tower.json",
    "side": "both"
   }
  ]

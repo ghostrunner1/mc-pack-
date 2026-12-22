@@ -1,0 +1,9 @@
+[Misc]
+	additionalWanderingTraderTrades = false
+	allowCauldronBrewing = false
+	scrollMerging = false
+	spellGriefing = false
+	manaRegenMultiplier = 0.6
+[Worldgen]
+	priestHouseWeight = 0
+	iceSpiderPatrols = false

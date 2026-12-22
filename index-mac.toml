@@ -28,6 +28,10 @@ file = "config/immersive_armors.json"
 hash = "e4fa9d0b6c8804d9bc1f2783ea41dc628daea2af4755af80a0eb50035fb72b93"
 
 [[files]]
+file = "config/irons_spellbooks-server.toml"
+hash = "6fca417a038c373fa0289bcc04f0f24400acfb026fd614e451e06b1df9e7792f"
+
+[[files]]
 file = "config/paxi/resourcepacks/BlackPigs.pw.toml"
 hash = "32bd82c3e95be79b7d03dbedf042deaa6c8dfbe32b47eaaefb42a323b5883261"
 metafile = true
@@ -413,6 +417,126 @@ file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_sniper_4.png"
 hash = "9f541c7e31c98faa4f21f0eb3756a31fdeb331234cc0a1c40bfca447671d3d4d"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/ancient_city_modifier.json"
+hash = "3a777c157cf680a73beb12ff7719b054322cc17247d69d0061e116840cd74fcb"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/compat_generic_loot_modifier.json"
+hash = "43e7ff0ae850964ab520248d68a61353e06e67bbe0bab98a80af007365dcf705"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/compat_good_loot_modifier.json"
+hash = "39718342c4ae68c64ff9abbf1682c27d58f216c89db2c6e29968a1b50ba6873f"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/compat_treasure_loot_modifier.json"
+hash = "aaf051b23cef2108dd9b2ba481bd192dfcb6a273ffac1b9f8ac6885ed4f7c74c"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/end_city_modifier.json"
+hash = "2e79dc5e5704c7ae841e5fca438558b2187c0095f498dcb5bfe7aff4a8520a58"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/nether_loot_modifier.json"
+hash = "9f749f73c44815b213fe7d1ad7792f2b816265597a4906ec9178f1224dd4200b"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/stronghold_library_modifier.json"
+hash = "14cc2c054deda93e17e696ba8e2fe72a9295c7c2686ccf167c9f9d368fffe347"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/vanilla_generic_loot_modifier.json"
+hash = "43e7ff0ae850964ab520248d68a61353e06e67bbe0bab98a80af007365dcf705"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/blaze_modifier.json"
+hash = "63917617220b83865647b7a005e3095d79d9f27590ea9510074a56225183fb96"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/ender_dragon_modifier.json"
+hash = "99167eff2971c3db23dd4d5e2df1520add48f167ab1a84022d7f8555c346422c"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/evoker_modifier.json"
+hash = "636dcec09f938ac15bbe6d4f38fee3456f86339e7766de52aba79ee64dbb1908"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/hoglin_modifier.json"
+hash = "d96a527586a0624a91b43102f11d8159ff7b68b8da133f7cd3fe25516708119f"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/entity_drops/stray_modifier.json"
+hash = "daddce4dee1f4493609f386b5629c96a49f82db89bdfa0a52985184c6bc5a911"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/generic_chest_modifier.json"
+hash = "856efa47d1b27819e68dee608f2925abdc6188b444eba19dfc8bf8f77c80154e"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/ominous_spawner_consumable_modifier.json"
+hash = "c0ea315a4562511f3f9785c578e594bba5673de0dda00af486efff39f1430ea7"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/ominous_vault_modifier.json"
+hash = "415e52f1318d3bccbc6b37422cc00af42cc9226972e6f6aa3f7a8a579d3217d0"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/pot_modifier.json"
+hash = "a31c64c8d6cee8e21a293289b05cd77a7f7376a245e3d2a7ed1165e2293f8a92"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/regular_spawner_consumable_modifier.json"
+hash = "ebbb160c3f836f567ebaf3950d532a6db52420715be21668281f76719b6646e3"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_modifiers/trial_chamber_modifiers/regular_vault_modifier.json"
+hash = "85268358edc87868dbc35da317f886a47d0adcc15f5d9f5cb2bf035bc906c0e3"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/neoforge/biome_modifier/add_mithril_ore.json"
+hash = "066758c2849781ba5d7141ba25026d7e5635cd684959fc08acf5c3da7cf04b2e"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/neoforge/biome_modifier/necromancer_spawns.json"
+hash = "066758c2849781ba5d7141ba25026d7e5635cd684959fc08acf5c3da7cf04b2e"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/ancient_battleground.json"
+hash = "432ab9aba0f012b0a8180b7edc94a108e0589198edfca92dc71e3c06582bf71a"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/catacombs.json"
+hash = "11e019d4584b1ace51a8e6d050ed51a932cfbb334fdb0006198cd65990690077"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/citadel.json"
+hash = "01481463c8faae87cc4460378a8673c75e56f638c001b74bb2cabb88b7460111"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/evoker_fort.json"
+hash = "61eada5e2885a23ba7354ceb05c3eb79472a9c4f75d2ad37875e044907a997e2"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/ice_spider_den.json"
+hash = "11b3387b18af9bdf08ef474bb48068ce6778387198780bd1fe3fec55f651f866"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/impaled_icebreaker.json"
+hash = "bd75597cc178ef151cae179a69f66ee29de7f7c3ce39c3876902b7a882660f36"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/mangrove_hut.json"
+hash = "f4147e68a389d75b155e3935e8d905026324b366de4b1a25c50104b539b38e86"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/mountain_tower.json"
+hash = "eedf04d8b59ea5c05c1ecd0f5c0595de0bc8ab678e0d1a7f882f2c3104d3675d"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/pyromancer_tower.json"
+hash = "b8f237ef7bba2c5f8a48f6532490cacfbc9ae6e58cc68f34a6117b14e270e1eb"
+
+[[files]]
 file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
@@ -437,6 +561,10 @@ file = "kubejs/server_scripts/epochs.js"
 hash = "11d1877f75208bbe0b951c205d98173e7625339d148f00773d609e5c8b939129"
 
 [[files]]
+file = "kubejs/server_scripts/magic.js"
+hash = "3c0e7604df37deffe6325ec362b9947fc9102c8393ec184982b9df290201bf6d"
+
+[[files]]
 file = "kubejs/server_scripts/phantom_footsteps.js"
 hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 
@@ -455,6 +583,10 @@ hash = "17a399464adf390a23db1a2b65650ef9c8ef356535e5a190444a1d6654852bae"
 [[files]]
 file = "kubejs/startup_scripts/economy_blocks.js"
 hash = "587311a7509253908b0c569e6c2c63022e0a1056e162e3a236e54b1c05dd1b8a"
+
+[[files]]
+file = "kubejs/startup_scripts/magic_armor.js"
+hash = "cc5a7d1e71091c25f46e5f4b42e7ebb515a9cf37be54dc87132d74c1cda5148b"
 
 [[files]]
 file = "kubejs/startup_scripts/weapons_items.js"
@@ -1181,6 +1313,16 @@ metafile = true
 [[files]]
 file = "mods/irisveil-0.4.0.pw.toml"
 hash = "694c44916dd074b3368f9f62bd88b73538b4f95ed4f014f7b3025832a0ffaf1f"
+metafile = true
+
+[[files]]
+file = "mods/irons_lib-1.21.1-2.5.0.pw.toml"
+hash = "a931fe3bd4c5d9eaeebcb630a964ca9fd761e81f23a5cf6b594c5d4a01f64e6c"
+metafile = true
+
+[[files]]
+file = "mods/irons_spellbooks-1.21.1-3.16.5.pw.toml"
+hash = "996910bef0f3294447417fa140c2a2b0189fbdc3f7c3a585a8721473185e794c"
 metafile = true
 
 [[files]]
