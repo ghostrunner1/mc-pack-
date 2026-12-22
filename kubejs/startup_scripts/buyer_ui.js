@@ -65,7 +65,7 @@ function buyerBuild(event) {
     var bar = buyerBox(5, 34, 0, 3)
     bar.style(s => s.background(buyerTex('bar', 4, 3)))
     bar.setAllowHitTest(false)
-    card.addChildren(icon, buyerLabel(String(e.price), 1, 24, 28, 9, 0xFF3A2411 | 0, 'CENTER', 8), bar)
+    card.addChildren(icon, buyerLabel(String(global.mcpackBuyerPay(player, e.price)), 1, 24, 28, 9, 0xFF3A2411 | 0, 'CENTER', 8), bar)
     if (server) {
       card.addServerEventListener('mouseDown', ev => {
         if (ev.button !== 0 && ev.button !== 1) return
@@ -80,7 +80,7 @@ function buyerBuild(event) {
       card.addEventListener('hoverTooltips', ev => {
         ev.hoverTooltips = HoverTooltips.empty().append([
           Item.of(id).hoverName,
-          Text.gold(e.batch + ' шт. = ' + e.price + ' сп.'),
+          Text.gold(e.batch + ' шт. = ' + global.mcpackBuyerPay(player, e.price) + ' сп.'),
           Text.gray('Примут сегодня: ' + (e.quota - used[i]) + ' из ' + e.quota),
           Text.gray('У тебя: ' + have[i]),
           Text.gray('ЛКМ — партия, ПКМ — всё')

@@ -1,0 +1,18 @@
+{
+ "parent": "minecraft:item/generated",
+ "loader": "neoforge:separate_transforms",
+ "textures": {
+  "particle": "mcpack:item/hq/general_cap"
+ },
+ "base": {
+  "parent": "minecraft:item/generated",
+  "textures": {
+   "layer0": "mcpack:item/hq/general_cap"
+  }
+ },
+ "perspectives": {
+  "head": {
+   "parent": "mcpack:item/general_cap_worn"
+  }
+ }
+}

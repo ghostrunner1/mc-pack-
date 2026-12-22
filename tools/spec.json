@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.69",
+ "version": "2.0.0-alpha.70",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2037,8 +2037,8 @@
    "side": "both"
   },
   {
-   "path": "mods/mcpack-fixes-1.1.0.jar",
-   "local": "repo:mods/mcpack-fixes-1.1.0.jar",
+   "path": "mods/mcpack-fixes-1.2.0.jar",
+   "local": "repo:mods/mcpack-fixes-1.2.0.jar",
    "side": "both"
   },
   {
@@ -2095,6 +2095,22 @@
    "path": "kubejs/assets/mcpack/textures/item/hq/general_cap.png",
    "local": "repo:kubejs/assets/mcpack/textures/item/hq/general_cap.png",
    "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/tags/item/hats.json",
+   "local": "repo:kubejs/data/mcpack/tags/item/hats.json"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/general_cap_worn.json",
+   "local": "repo:kubejs/assets/mcpack/models/item/general_cap_worn.json"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/general_cap.json",
+   "local": "repo:kubejs/assets/mcpack/models/item/general_cap.json"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/hq/general_cap_3d.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/hq/general_cap_3d.png"
   },
   {
    "path": "kubejs/assets/mcpack/textures/item/hq/general_case.png",

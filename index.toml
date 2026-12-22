@@ -60,6 +60,14 @@ file = "kubejs/assets/mcpack/models/item/buyer.json"
 hash = "f13a5d1b75f09d2d02a0c3168944d8c7bd8c48a17f986879e1c45bdf87f8fd6f"
 
 [[files]]
+file = "kubejs/assets/mcpack/models/item/general_cap.json"
+hash = "b56e7cedef85cdcb1b3340ba661d7e0c078da947e370e015cf5009436a55a9b8"
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/general_cap_worn.json"
+hash = "0b75068f74c1aae2201a3611b31bfc8e928a06ec6a29560abb4fd8218641a3af"
+
+[[files]]
 file = "kubejs/assets/mcpack/textures/block/buyer_bottom.png"
 hash = "b6f3ae7de591b11beafa2084499e9825830c4fe498b87ae33aeef6a618be05f0"
 
@@ -114,6 +122,10 @@ hash = "935f7e7a18688e771d6ace0aa4162f75a79d1ed743d19098d554909cdfd4ea39"
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/hq/general_cap.png"
 hash = "16a774128b7f264524cb6f3659e68d31d04135b60c9b39b0b03d7e42157759ab"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/hq/general_cap_3d.png"
+hash = "a12a304abdbe5d00f5e2d080cb95c3351a23ae77b3c46129e9f159401858c616"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/hq/general_case.png"
@@ -613,6 +625,10 @@ file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
 [[files]]
+file = "kubejs/data/mcpack/tags/item/hats.json"
+hash = "d6f60846c27c6bdee664a764dd58055193296792b5c97645af418c00438c4d2f"
+
+[[files]]
 file = "kubejs/data/mcpack/tags/worldgen/structure/raider_hq.json"
 hash = "d87e384ea58d1a81aaa5e1ea0922cb7a0244ec3cf1dfc65f15b4c3cc43c95773"
 
@@ -634,7 +650,7 @@ hash = "ec55f2624bb0f2f46698be61b8f7562d42fe65bb63fd4f3a7cb14b01e0541796"
 
 [[files]]
 file = "kubejs/server_scripts/economy.js"
-hash = "d4bf749b0600e118a777cfd84cd3e3f618244f8da49e422e9c028e937762570e"
+hash = "fe99082d266add199f0575e5e1712dc48f3b5e40a26af8a0b88e90b4b97739e5"
 
 [[files]]
 file = "kubejs/server_scripts/electricity.js"
@@ -674,15 +690,15 @@ hash = "17a399464adf390a23db1a2b65650ef9c8ef356535e5a190444a1d6654852bae"
 
 [[files]]
 file = "kubejs/startup_scripts/buyer_ui.js"
-hash = "1a2688c960487675c6d89aff11200f144275a23eaecc9b01ed1651cfcd1aa2ea"
+hash = "1fbf04e8580d367182c21d25b4861433e69dd3cb4548ecc9aa60cff73435c7bf"
 
 [[files]]
 file = "kubejs/startup_scripts/economy_blocks.js"
-hash = "1755d11315688e43c34f157d74a09c8c22870d28912cef0ea1e634263ee23945"
+hash = "7e10e8b3ad7083e21c8c3150a1237b924bfab1f54ee52f75a8c70818d4c694aa"
 
 [[files]]
 file = "kubejs/startup_scripts/hq_items.js"
-hash = "abf57e54db597d5fdd0754604f94cc728753856982b7316297c322788a002427"
+hash = "d26849559ecd5336b4be7b94757d6e322020c655a175eeeff93b1ba352facabf"
 
 [[files]]
 file = "kubejs/startup_scripts/magic_armor.js"
@@ -1496,8 +1512,8 @@ hash = "8c2f4bba9409566b337f95d7e54dea444cb22d0b120b2559c1add840b7d833b0"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.1.0.jar"
-hash = "fc13ff5e1206d17d9088596c22c53f6f40db8830c1214d1338a25366977881b0"
+file = "mods/mcpack-fixes-1.2.0.jar"
+hash = "dfd98a68236b4ee9b3b6bb13f41ccfa41120c9ce9ef51e94c24c3f8017d774cc"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"

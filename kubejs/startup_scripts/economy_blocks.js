@@ -32,5 +32,12 @@ global.mcpackBuy = {
   'minecraft:bread': { batch: 16, price: 16, quota: 64 }
 }
 
+// Надбавка за фуражку Генерала на голове. Работает на обеих сторонах: и для продажи, и для подсказки в окне.
+const BUYER_CAP_BONUS = 10   // процентов
+global.mcpackBuyerPay = (player, pay) => {
+  if (String(player.getItemBySlot('head').id) !== 'mcpack:general_cap') return pay
+  return Math.floor(pay * (100 + BUYER_CAP_BONUS) / 100)
+}
+
 // Сюда server_scripts/economy.js кладёт функции продажи для окна (сам global серверным скриптам менять нельзя).
 global.mcpackBuyer = {}

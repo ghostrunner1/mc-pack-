@@ -47,7 +47,7 @@ function ecoShowPrices(server, player) {
   for (var id in ECO_BUY) {
     if (!Item.exists(id)) continue
     var e = ECO_BUY[id]
-    player.tell(Text.gray('• ').append(Item.of(id).hoverName).append(' ×' + e.batch + ' = ' + e.price + ' сп. (осталось ' + (e.quota - used.getInt(id)) + ')'))
+    player.tell(Text.gray('• ').append(Item.of(id).hoverName).append(' ×' + e.batch + ' = ' + global.mcpackBuyerPay(player, e.price) + ' сп. (осталось ' + (e.quota - used.getInt(id)) + ')'))
   }
 }
 
@@ -79,8 +79,9 @@ function ecoSellStacks(server, player, id, stacks, maxBatches) {
     left -= take
   }
   used.putInt(id, used.getInt(id) + count)
-  ecoPay(player, batches * entry.price)
-  return { count: count, pay: batches * entry.price }
+  var pay = global.mcpackBuyerPay(player, batches * entry.price)
+  ecoPay(player, pay)
+  return { count: count, pay: pay }
 }
 
 function ecoSell(server, player, held, all) {
