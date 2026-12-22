@@ -656,7 +656,7 @@ hash = "bc0664f0edf24ee3bd7cd481bc27988da5d8163c61ac033cfa09682003b1c46e"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "11d1877f75208bbe0b951c205d98173e7625339d148f00773d609e5c8b939129"
+hash = "dff63b7c7f374f8453496d13f769912a6f51576de937a67677827d9fa609e516"
 
 [[files]]
 file = "kubejs/server_scripts/general.js"

@@ -23,6 +23,7 @@ const EPOCH_RUMORS = {
   4: 'В лагерях разбойников заметили тяжёлое оружие. Будьте осторожны.',
   5: 'Разбойники начали ставить себе импланты. Они уже не совсем люди.'
 }
+const RUMOR_DELAY = { 5: 600 }  // задержка сообщения о новой эпохе, тики
 // Доля нового оружия по дням перехода (день 0..4), дальше держится последнее значение.
 const TRANSITION = [0.10, 0.30, 0.50, 0.65, 0.75]
 const TRANSITION_DAYS = TRANSITION.length
@@ -204,11 +205,16 @@ function daysSinceStart(server) {
   return Math.floor((dayTime(server) - Number(d.getLong('epochStart'))) / DAY_TICKS)
 }
 
+function tellRumor(server, epoch) {
+  server.tell(Text.gold('⚔ ' + (EPOCH_RUMORS[epoch] || '')).italic())
+}
+
 function startEpoch(server, epoch) {
   var d = epochData(server)
   d.putInt('epoch', epoch)
   d.putLong('epochStart', dayTime(server))
-  server.tell(Text.gold('⚔ ' + (EPOCH_RUMORS[epoch] || '')).italic())
+  // Эпоха 5 начинается со смертью Генерала: слух придерживаем, чтобы не тонул в сообщениях о зачистке
+  server.scheduleInTicks(RUMOR_DELAY[epoch] || 1, () => tellRumor(server, epoch))
   console.info('[epochs] эпоха ' + epoch + ' (' + EPOCH_NAMES[epoch] + ') началась')
   syncChromeEra(server)
 }
