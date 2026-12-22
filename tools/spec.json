@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.67",
+ "version": "2.0.0-alpha.68",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2074,6 +2074,41 @@
   {
    "path": "kubejs/data/create_pillagers_arise/worldgen/structure_set/cathedral_create.json",
    "local": "repo:kubejs/data/create_pillagers_arise/worldgen/structure_set/cathedral_create.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/startup_scripts/hq_items.js",
+   "local": "repo:kubejs/startup_scripts/hq_items.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/general.js",
+   "local": "repo:kubejs/server_scripts/general.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/tags/worldgen/structure/raider_hq.json",
+   "local": "repo:kubejs/data/mcpack/tags/worldgen/structure/raider_hq.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/hq/general_cap.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/hq/general_cap.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/hq/general_case.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/hq/general_case.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/hq/hq_plan.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/hq/hq_plan.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/hq/raider_report.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/hq/raider_report.png",
    "side": "both"
   },
   {

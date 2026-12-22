@@ -1,7 +1,7 @@
 // Базы разбойников: гарнизон вместо спавнеров и награда за зачистку.
 // База — постройка Create: Pillagers Arise или ванильный аванпост. Когда игрок подходит, спавнеры в ней
 // убираются и один раз появляется гарнизон с капитанами (оружие и броню выдаёт epochs.js: защитники всегда
-// по текущей эпохе). Перебили капитанов и три четверти охраны — база зачищена, участники получают награду.
+// по текущей эпохе). Перебили капитанов и три четверти охраны (в штабе ещё и Генерала, general.js) — база зачищена, участники получают награду.
 // Через BASE_RESPAWN_DAYS база заселяется снова, но чертёж даёт только один раз.
 // Состояние: persistentData.mcpackBases (true — чертёж этой базы уже выдан) и mcpackGarrisons.
 // Админу: /base (что за база рядом), /base reset (заселить заново), /base clear (засчитать зачистку).
@@ -246,13 +246,16 @@ function baseSettle(level, b, st, spawners) {
   st.putInt('killed', 0)
   st.putInt('captains', captains)
   st.putInt('captainsKilled', 0)
+  st.putBoolean('general', false)
+  st.putBoolean('generalCame', false)
+  generalArrive(level, b, st, anchors)
   console.info('[bases] ' + b.key + ': гарнизон ' + made + ', капитанов ' + captains)
   return true
 }
 
 function baseLeft(st) {
   var kills = Math.max(0, Math.ceil(st.getInt('total') * BASE_KILL_SHARE) - st.getInt('killed'))
-  return { captains: Math.max(0, st.getInt('captains') - st.getInt('captainsKilled')), kills: kills }
+  return { captains: Math.max(0, st.getInt('captains') - st.getInt('captainsKilled')), kills: kills, general: st.getBoolean('general') }
 }
 
 function baseHasHome(server, b) {
@@ -285,8 +288,11 @@ function baseVisit(level, player, b) {
     })
     return
   }
+  // Штаб заняли ещё до эпохи Генерала и не добили — он приходит туда позже
+  generalArrive(level, b, st, null)
+  generalWatch(level, b, st)
   var l = baseLeft(st)
-  if (baseDistance(b, player) <= 16) player.displayClientMessage(Text.gold(name + ': капитанов ' + l.captains + ', охраны ещё ' + Math.max(l.kills, l.captains)), true)
+  if (baseDistance(b, player) <= 16) player.displayClientMessage(Text.gold(name + ': ' + (l.general ? 'Генерал жив, ' : '') + 'капитанов ' + l.captains + ', охраны ещё ' + Math.max(l.kills, l.captains)), true)
 }
 
 function baseRandomGun(epoch) {
@@ -336,6 +342,11 @@ function baseClear(level, b, killer) {
   } else if (epoch === 0) {
     BASE_PARTS[0].forEach(p => owner.give(Item.of(p[0], p[1] * tier.parts)))
   }
+  if (BASE_KINDS[b.id][1] === 'large' && epoch >= REPORT_EPOCH) owner.give(Item.of('mcpack:raider_report'))
+  if (st.getBoolean('generalKilled')) {
+    st.putBoolean('generalKilled', false)
+    generalReward(level, b, owner, team, given)
+  }
   team.forEach(p => {
     ecoPay(p, spurs)
     if (epoch >= 1) baseGiveAmmo(p, guns[0], tier.ammo)
@@ -367,10 +378,13 @@ EntityEvents.death('minecraft:pillager', event => {
   if (!key) return
   var st = baseState(event.server, key)
   if (st.getString('state') !== 'active') return
-  st.putInt('killed', st.getInt('killed') + 1)
+  if (mob.persistentData.getBoolean('mcpackGeneral')) {
+    st.putBoolean('general', false)
+    st.putBoolean('generalKilled', true)
+  } else st.putInt('killed', st.getInt('killed') + 1)
   if (mob.persistentData.getBoolean('mcpackBaseCaptain')) st.putInt('captainsKilled', st.getInt('captainsKilled') + 1)
   var left = baseLeft(st)
-  if (left.captains > 0 || left.kills > 0) return
+  if (left.captains > 0 || left.kills > 0 || left.general) return
   var b = baseFind(event.level, key, mob)
   if (b) baseClear(event.level, b, event.source.player)
 })

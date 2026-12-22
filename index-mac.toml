@@ -122,6 +122,22 @@ file = "kubejs/assets/mcpack/textures/gui/buyer_window.png"
 hash = "935f7e7a18688e771d6ace0aa4162f75a79d1ed743d19098d554909cdfd4ea39"
 
 [[files]]
+file = "kubejs/assets/mcpack/textures/item/hq/general_cap.png"
+hash = "16a774128b7f264524cb6f3659e68d31d04135b60c9b39b0b03d7e42157759ab"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/hq/general_case.png"
+hash = "766c1191aab4f87043ea756ad39f86e16c91f76dcfa14279401d51c84ef977ff"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/hq/hq_plan.png"
+hash = "7478088d8ef2fb85d25aa705b7a992eb60f822de523493ffa8f37b50abc44815"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/hq/raider_report.png"
+hash = "d5d4cff142ea54e8ca61aeab769b58fcd8a7a660caf78259cad4d12356a02c5d"
+
+[[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_launcher_3.png"
 hash = "3702fc9f452f0b7b330b28305e846d0189235d8c7a090b2b4500b393a2b35fdb"
 
@@ -607,12 +623,16 @@ file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
 [[files]]
+file = "kubejs/data/mcpack/tags/worldgen/structure/raider_hq.json"
+hash = "d87e384ea58d1a81aaa5e1ea0922cb7a0244ec3cf1dfc65f15b4c3cc43c95773"
+
+[[files]]
 file = "kubejs/server_scripts/armor.js"
 hash = "720b68e071fc82910589339f505654773a1803a9ec5556063d1069211496a438"
 
 [[files]]
 file = "kubejs/server_scripts/bases.js"
-hash = "37d4eb898277bd06541c72744c4513757f9feae877f46ffdd4e577708554b973"
+hash = "ecf9f8ae8fe65b16f391cf39bd0eafb119714f4bc63475fb8106d76d35bb8db2"
 
 [[files]]
 file = "kubejs/server_scripts/blueprints.js"
@@ -637,6 +657,10 @@ hash = "bc0664f0edf24ee3bd7cd481bc27988da5d8163c61ac033cfa09682003b1c46e"
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
 hash = "11d1877f75208bbe0b951c205d98173e7625339d148f00773d609e5c8b939129"
+
+[[files]]
+file = "kubejs/server_scripts/general.js"
+hash = "73db8eaab2ffbbb8e8a8e89337d12421ba70dd6b2e2bcab8e89c5a8c78847528"
 
 [[files]]
 file = "kubejs/server_scripts/magic.js"
@@ -665,6 +689,10 @@ hash = "1a2688c960487675c6d89aff11200f144275a23eaecc9b01ed1651cfcd1aa2ea"
 [[files]]
 file = "kubejs/startup_scripts/economy_blocks.js"
 hash = "1755d11315688e43c34f157d74a09c8c22870d28912cef0ea1e634263ee23945"
+
+[[files]]
+file = "kubejs/startup_scripts/hq_items.js"
+hash = "abf57e54db597d5fdd0754604f94cc728753856982b7316297c322788a002427"
 
 [[files]]
 file = "kubejs/startup_scripts/magic_armor.js"
