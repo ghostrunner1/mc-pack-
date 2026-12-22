@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.63",
+ "version": "2.0.0-alpha.64",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2037,8 +2037,8 @@
    "side": "both"
   },
   {
-   "path": "mods/mcpack-fixes-1.0.0.jar",
-   "local": "repo:mods/mcpack-fixes-1.0.0.jar",
+   "path": "mods/mcpack-fixes-1.1.0.jar",
+   "local": "repo:mods/mcpack-fixes-1.1.0.jar",
    "side": "both"
   },
   {

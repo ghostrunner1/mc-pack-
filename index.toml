@@ -1430,8 +1430,8 @@ hash = "8c2f4bba9409566b337f95d7e54dea444cb22d0b120b2559c1add840b7d833b0"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.0.0.jar"
-hash = "fd21733caed9bbf5c31653fe7e5d836877d84c21104846db65516c1e135b7799"
+file = "mods/mcpack-fixes-1.1.0.jar"
+hash = "fc13ff5e1206d17d9088596c22c53f6f40db8830c1214d1338a25366977881b0"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"

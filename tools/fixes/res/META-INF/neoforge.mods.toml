@@ -4,9 +4,9 @@ license = "MIT"
 
 [[mods]]
 modId = "mcpack_fixes"
-version = "1.0.0"
+version = "1.1.0"
 displayName = "Fixes (mc-pack)"
-description = '''Починки стыков между модами. 1) Create Aeronautics выкидывала из мира («Invalid packet») при перетаскивании посохом из Aeronautics Calibrated. 2) Delivery Required не мог списать деньги с карты Numismatics 1.1 и писал, что шпор нет.'''
+description = '''Починки стыков между модами. 1) Create Aeronautics выкидывала из мира («Invalid packet») при перетаскивании посохом из Aeronautics Calibrated. 2) Delivery Required не мог списать деньги с карты Numismatics 1.1 и писал, что шпор нет. 3) Registrate + Azimuth не были готовы к параллельной загрузке модов: изредка игра падала на старте с «Registry … was already instantiated once».'''
 
 [[mixins]]
 config = "mcpack_fixes.mixins.json"
