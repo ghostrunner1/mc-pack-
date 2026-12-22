@@ -8,8 +8,14 @@ const FS_STEP_TICKS = 5
 const FsSoundSource = Java.loadClass('net.minecraft.sounds.SoundSource')
 const FsBlockPos = Java.loadClass('net.minecraft.core.BlockPos')
 
+// KubeJS переименовывает часть методов игры (getGameTime → getTime, getYRot → getYaw), берём то имя, которое есть.
 function fsNow(server) {
-  return Number(server.overworld().getGameTime())
+  var level = server.overworld()
+  return Number(typeof level.getTime === 'function' ? level.getTime() : level.getGameTime())
+}
+
+function fsYaw(pl) {
+  return Number(typeof pl.getYaw === 'function' ? pl.getYaw() : pl.getYRot())
 }
 
 function fsSchedule(server, pl) {
@@ -20,7 +26,7 @@ function fsSchedule(server, pl) {
 function fsStep(pl, dist) {
   if (!pl.isAlive()) return
   var level = pl.level
-  var yaw = pl.getYRot() * Math.PI / 180
+  var yaw = fsYaw(pl) * Math.PI / 180
   var x = pl.getX() + Math.sin(yaw) * dist
   var z = pl.getZ() - Math.cos(yaw) * dist
   var top = Math.floor(pl.getY()) + 2

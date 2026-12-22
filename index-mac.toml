@@ -438,7 +438,7 @@ hash = "11d1877f75208bbe0b951c205d98173e7625339d148f00773d609e5c8b939129"
 
 [[files]]
 file = "kubejs/server_scripts/phantom_footsteps.js"
-hash = "079c35ff4a3302ca6af2c214de146deee29d673d20261251555465e73de21c38"
+hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 
 [[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"
