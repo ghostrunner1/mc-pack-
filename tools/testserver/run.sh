@@ -1,0 +1,3 @@
+cd /tmp/srv; rm -f logs/latest.log logs/kubejs/*.log
+(for i in $(seq 1 200); do sleep 1; grep -q 'Done (' logs/latest.log 2>/dev/null && break; pgrep -f server-launch >/dev/null || [ $i -lt 20 ] || true; grep -q 'Failed to start' logs/latest.log 2>/dev/null && break; done; sleep 3; echo ecotest; sleep 6; echo stop; sleep 15) | timeout 500 ./run.sh nogui > out.txt 2>&1
+grep -E '\[T\]' logs/latest.log | cut -c1-900; echo ---; grep -E 'Done \(' logs/latest.log|cut -c1-120; grep -E 'ERROR|FATAL' logs/latest.log | cut -c1-300 | head -15; echo --- ; grep -iE 'ERROR|WARN|Loaded [0-9]' logs/kubejs/server.log logs/kubejs/startup.log | cut -c1-350 | head -20
