@@ -236,6 +236,9 @@ def backups():
             return [clean(x) for x in v]
         return email.sub(r"\1***@\2", v) if isinstance(v, str) else v
 
+    acc = {a["id"]: clean(a["name"]) for a in req("GET", f"/servers/{sid}/backup-accounts/")["data"]}
+    for b in req("GET", f"/servers/{sid}/backups/")["data"]["items"]:
+        print("бэкап", time.strftime("%d.%m %H:%M МСК", time.gmtime(b["created"] + 10800)), b["type"], b["status"], f"{b['size'] / 1e6:.0f} МБ", "->", acc.get(b["backupAccount"], "?"))
     for name in ("backup-accounts", "backup-settings", "backups"):
         try:
             print(name, json.dumps(clean(req("GET", f"/servers/{sid}/{name}/")["data"]), ensure_ascii=False)[:1500])
