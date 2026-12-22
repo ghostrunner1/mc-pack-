@@ -50,11 +50,14 @@ def find():
 
 def neoforge(show=False):
     want = pack()["versions"]
-    items = [s for s in req("GET", "/software/")["data"] if "neoforge" in (s["name"] + s["type"]).lower() and want["minecraft"] in s["version"]]
-    exact = [s for s in items if want["neoforge"] in s["version"]]
+    # у exaroton версии вида "1.21.1 (268)" и только последние сборки: берём свою или новее
+    exact = []
+    for s in req("GET", "/software/")["data"]:
+        m = re.fullmatch(r"([\d.]+) \((\d+)\)", s["version"])
+        if s["type"] == "neoforge" and m and m[1] == want["minecraft"] and int(m[2]) >= int(want["neoforge"].split(".")[-1]):
+            exact.append(s)
     if show:
-        print("NeoForge для", want["minecraft"], ":", [(s["name"], s["version"], s["type"]) for s in items][:12], "всего", len(items))
-        print("точное совпадение:", [(s["name"], s["version"]) for s in exact])
+        print("в сборке", want["neoforge"], "- подходит:", [(s["name"], s["version"], s.get("launcher")) for s in exact])
     return exact
 
 
