@@ -16,6 +16,30 @@ hash = "9e5b7aafa53ae3bfb4574e7d07d65fffc86592e5e21dde4d75f9edbd11afb6b9"
 metafile = true
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "b347f1367484be84e150d2f9949eac501e36671bbce80f278cb42097690d78f9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/epoch1.snbt"
+hash = "8611ede3324926305ee3c79cbd4281a4e5a8fa96b675c2478230b8d27d3e6836"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/raiders.snbt"
+hash = "e169f409095fcd82066bbab70bda3cddad5ff6280782d840c37cd8e4c7bd6eab"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/start.snbt"
+hash = "91760cfce2ae8f63ee014fcd7689e9b39a6a58e1c6e6e1d6ea598a1847742bfe"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "4caceece5c0613afb9417209d643579ceb7130d5b07c9aff21b6f2250dc3a19d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru.snbt"
+hash = "6cc4efb3163d3b8cc8f93b3d055ae34028af389aa9de2441f9bf0750e9419fea"
+
+[[files]]
 file = "config/graveyard.json5"
 hash = "84bb6e6186a26dd8423ba07205f2e424ab1547f289754f957b8250ec03d55863"
 
@@ -648,7 +672,7 @@ hash = "720b68e071fc82910589339f505654773a1803a9ec5556063d1069211496a438"
 
 [[files]]
 file = "kubejs/server_scripts/bases.js"
-hash = "ecf9f8ae8fe65b16f391cf39bd0eafb119714f4bc63475fb8106d76d35bb8db2"
+hash = "80d30823dce438079272c8b2bfd1a09040813a7b170df64d978e74232a405616"
 
 [[files]]
 file = "kubejs/server_scripts/blueprints.js"
@@ -660,7 +684,7 @@ hash = "ec55f2624bb0f2f46698be61b8f7562d42fe65bb63fd4f3a7cb14b01e0541796"
 
 [[files]]
 file = "kubejs/server_scripts/economy.js"
-hash = "fe99082d266add199f0575e5e1712dc48f3b5e40a26af8a0b88e90b4b97739e5"
+hash = "f708ae40621381f1a8429c3ff264bd572273a98e91f4105057fdffaa411364c8"
 
 [[files]]
 file = "kubejs/server_scripts/electricity.js"
@@ -676,7 +700,7 @@ hash = "dff63b7c7f374f8453496d13f769912a6f51576de937a67677827d9fa609e516"
 
 [[files]]
 file = "kubejs/server_scripts/general.js"
-hash = "73db8eaab2ffbbb8e8a8e89337d12421ba70dd6b2e2bcab8e89c5a8c78847528"
+hash = "fc80cbcacd2be0c51cec57e7b632df3dec7be70a85fbf530ac8af61eb03e3855"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
@@ -689,6 +713,10 @@ hash = "3c0e7604df37deffe6325ec362b9947fc9102c8393ec184982b9df290201bf6d"
 [[files]]
 file = "kubejs/server_scripts/phantom_footsteps.js"
 hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
+
+[[files]]
+file = "kubejs/server_scripts/quests.js"
+hash = "1df792ef9523ed3dd3dda6d5cf4f58cd89675b2f5453235f300680eb98a14407"
 
 [[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"

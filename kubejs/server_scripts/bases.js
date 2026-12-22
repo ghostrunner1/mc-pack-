@@ -349,6 +349,7 @@ function baseClear(level, b, killer) {
   }
   team.forEach(p => {
     ecoPay(p, spurs)
+    if (BASE_KINDS[b.id][1] !== 'hq') questGrant(p, 'base_' + BASE_KINDS[b.id][1])
     if (epoch >= 1) baseGiveAmmo(p, guns[0], tier.ammo)
     p.tell(Text.green(BASE_KINDS[b.id][0] + ' — зачищено! ').append(Text.gold('+' + spurs + ' сп.')).append(Text.gray(first ? ' Чертежи и детали забрал ' + owner.username + '.' : '')))
   })

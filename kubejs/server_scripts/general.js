@@ -178,7 +178,10 @@ function generalReward(level, b, killer, team, given) {
   given.putBoolean('general:' + b.key, true)
   var spurs = ECO_BOUNTY[Math.max(0, Math.min(5, server.persistentData.getInt('epoch')))] * GENERAL_SPURS
   if (!first) spurs = Math.floor(spurs / 2)
-  team.forEach(p => ecoPay(p, spurs))
+  team.forEach(p => {
+    ecoPay(p, spurs)
+    questGrant(p, 'general')
+  })
   if (first) {
     killer.give(Item.of('mcpack:general_case'))
     killer.give(Item.of('mcpack:general_cap'))

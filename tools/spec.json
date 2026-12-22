@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.72",
+ "version": "2.0.0-alpha.73",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2154,6 +2154,11 @@
    "side": "both"
   },
   {
+   "path": "kubejs/server_scripts/quests.js",
+   "local": "repo:kubejs/server_scripts/quests.js",
+   "side": "both"
+  },
+  {
    "path": "kubejs/startup_scripts/magic_armor.js",
    "local": "repo:kubejs/startup_scripts/magic_armor.js",
    "side": "both"
@@ -2366,6 +2371,36 @@
   {
    "path": "kubejs/assets/mcpack/textures/gui/buyer_window.png",
    "local": "repo:kubejs/assets/mcpack/textures/gui/buyer_window.png",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapter_groups.snbt",
+   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/data.snbt",
+   "local": "repo:config/ftbquests/quests/data.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/raiders.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/start.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
+   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
    "side": "both"
   }
  ]

@@ -81,6 +81,7 @@ function ecoSellStacks(server, player, id, stacks, maxBatches) {
   used.putInt(id, used.getInt(id) + count)
   var pay = global.mcpackBuyerPay(player, batches * entry.price)
   ecoPay(player, pay)
+  questGrant(player, 'sold')
   return { count: count, pay: pay }
 }
 

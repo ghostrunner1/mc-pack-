@@ -1,0 +1,408 @@
+{
+	id: "1B04BAD57D3B2C6F"
+	group: "1FFFA1A111DDEF09"
+	order_index: 2
+	filename: "raiders"
+	icon: {
+		id: "minecraft:crossbow"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "55EA2D06DD2A54AE"
+	quest_links: []
+	quests: [
+		{
+			id: "52924900B7FC4301"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:crossbow"
+				count: 1
+			}
+			shape: "gear"
+			size: 2.0d
+			dependencies: [
+				"5F64C81A7E48F1BD"
+			]
+			tasks: [
+				{
+					id: "3257537872C9D62F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1475B05643CEDFF7"
+					type: "item"
+					item: {
+						id: "minecraft:arrow"
+						count: 1
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "7684C31572CCA1E0"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_sword"
+				count: 1
+			}
+			dependencies: [
+				"52924900B7FC4301"
+			]
+			tasks: [
+				{
+					id: "1EDA71256F3242EB"
+					type: "kill"
+					entity: "minecraft:pillager"
+					value: 10L
+					icon: {
+						id: "minecraft:iron_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13BA898CB3C2BB7C"
+					type: "item"
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5BD6D0FAE40D9910"
+					type: "item"
+					item: {
+						id: "minecraft:golden_carrot"
+						count: 1
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "7459AA2D8C6F2A6A"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:goat_horn"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"7684C31572CCA1E0"
+			]
+			tasks: [
+				{
+					id: "1BE3A6DD1B9C0293"
+					type: "advancement"
+					advancement: "mcpack:quest/captain"
+					criterion: ""
+					icon: {
+						id: "minecraft:white_banner"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7553F90896E02C0A"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5E2B6E4EC0440FE0"
+			x: 6.0d
+			y: -2.0d
+			icon: {
+				id: "mcpack:blueprint_glock_17"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"7459AA2D8C6F2A6A"
+			]
+			tasks: [
+				{
+					id: "75337170B12FE5E6"
+					type: "advancement"
+					advancement: "mcpack:quest/blueprint"
+					criterion: ""
+					icon: {
+						id: "mcpack:blueprint_glock_17"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5E3D821CEEE39CDD"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "502DBD3DE1865409"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_bars"
+				count: 1
+			}
+			dependencies: [
+				"7459AA2D8C6F2A6A"
+			]
+			tasks: [
+				{
+					id: "3C5A1C728594EC5E"
+					type: "advancement"
+					advancement: "mcpack:quest/base_small"
+					criterion: ""
+					icon: {
+						id: "minecraft:iron_bars"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7B083CF3770346DF"
+					type: "item"
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1E37B5526F00ABEC"
+					type: "item"
+					item: {
+						id: "minecraft:golden_carrot"
+						count: 1
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "55EA2D06DD2A54AE"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:tnt"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"502DBD3DE1865409"
+			]
+			tasks: [
+				{
+					id: "12EBB25BE1FF1764"
+					type: "advancement"
+					advancement: "mcpack:quest/base_large"
+					criterion: ""
+					icon: {
+						id: "minecraft:tnt"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "53EFAB4FB621D078"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "3EBF45D2FB4C5EC1"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "768EE2B812121504"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "mcpack:raider_report"
+				count: 1
+			}
+			dependencies: [
+				"55EA2D06DD2A54AE"
+			]
+			tasks: [
+				{
+					id: "51EF97FA1629A935"
+					type: "item"
+					item: {
+						id: "mcpack:raider_report"
+						count: 1
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "5106DC3ADAA8E40A"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "12535BB9D4D23024"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "mcpack:hq_plan"
+				count: 1
+			}
+			dependencies: [
+				"768EE2B812121504"
+			]
+			tasks: [
+				{
+					id: "359E0A679BC86554"
+					type: "item"
+					item: {
+						id: "mcpack:hq_plan"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "71F30EC3A0A4362A"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "31B76B42CD4193D1"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_sword"
+				count: 1
+			}
+			shape: "gear"
+			size: 2.5d
+			dependencies: [
+				"12535BB9D4D23024"
+			]
+			tasks: [
+				{
+					id: "1C599976BD5FE5F8"
+					type: "advancement"
+					advancement: "mcpack:quest/general"
+					criterion: ""
+					icon: {
+						id: "minecraft:netherite_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1979D2F0251DCD9E"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "351079D683A7F91C"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_golden_apple"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1FC49D7BE912E4F4"
+			x: 16.0d
+			y: -1.5d
+			icon: {
+				id: "mcpack:general_cap"
+				count: 1
+			}
+			dependencies: [
+				"31B76B42CD4193D1"
+			]
+			tasks: [
+				{
+					id: "57F28A31E569B976"
+					type: "item"
+					item: {
+						id: "mcpack:general_cap"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1162433C75BCA673"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "74371B72665D8D8A"
+			x: 16.0d
+			y: 1.5d
+			icon: {
+				id: "mcpack:general_case"
+				count: 1
+			}
+			dependencies: [
+				"31B76B42CD4193D1"
+			]
+			tasks: [
+				{
+					id: "5035A5750DF15E42"
+					type: "item"
+					item: {
+						id: "mcpack:general_case"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1CAF1305E1011F06"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+	]
+}

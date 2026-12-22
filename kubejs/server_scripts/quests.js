@@ -1,0 +1,61 @@
+// Связь сборки с книгой квестов (сама книга — tools/quests/book.py).
+// 1) Все игроки — одна команда FTB Teams: первый вошедший создаёт её, остальные попадают туда при входе.
+//    Кто вышел из команды сам, обратно не попадёт.
+// 2) Скрытые достижения mcpack:quest/*: «любой предмет из списка» выдаёт сама игра, события — questGrant.
+const QUEST_PARTY = 'Экипаж'
+const QUEST_EVENTS = ['captain', 'base_small', 'base_large', 'general', 'sold']
+const QuestTeams = Java.loadClass('dev.ftb.mods.ftbteams.data.TeamManagerImpl')
+
+function questGrant(player, name) {
+  if (!player || player.isFake()) return
+  player.server.runCommandSilent('advancement grant ' + player.username + ' only mcpack:quest/' + name)
+}
+
+ServerEvents.generateData('after_mods', event => {
+  var W = global.mcpackWeapons
+  var any = (name, items) => event.json('mcpack:advancement/quest/' + name, {
+    criteria: { has: { trigger: 'minecraft:inventory_changed', conditions: { items: [{ items: items }] } } }
+  })
+  QUEST_EVENTS.forEach(name => event.json('mcpack:advancement/quest/' + name, { criteria: { done: { trigger: 'minecraft:impossible' } } }))
+  any('blueprint', W.guns.map(g => 'mcpack:blueprint_' + g[2]))
+  any('ammo', ['tacz:ammo'])
+  for (var e = 1; e <= 4; e++) {
+    any('receiver_' + e, W.classes[e].map(c => 'mcpack:receiver_' + c + '_' + e))
+    any('assembled_' + e, W.classes[e].map(c => 'mcpack:assembled_' + c + '_' + e))
+    var criteria = {}
+    var ids = W.guns.filter(g => g[0] === e).map(g => g[2])
+    ids.forEach(id => {
+      criteria[id] = { trigger: 'minecraft:inventory_changed', conditions: { items: [{ items: 'tacz:modern_kinetic_gun', predicates: { 'minecraft:custom_data': '{GunId:"tacz:' + id + '"}' } }] } }
+    })
+    event.json('mcpack:advancement/quest/gun_' + e, { criteria: criteria, requirements: [ids] })
+  }
+})
+
+PlayerEvents.loggedIn(event => {
+  var player = event.player
+  event.server.scheduleInTicks(20, () => { try { questJoin(event.server, player) } catch (e) { console.error('[quests] команда: ' + e) } })
+})
+
+function questJoin(server, player) {
+  if (player.isFake() || player.isRemoved()) return
+  var data = server.persistentData
+  if (!data.contains('mcpackParty')) data.put('mcpackParty', { id: '', joined: {} })
+  var party = data.getCompound('mcpackParty')
+  var joined = party.getCompound('joined')
+  var uuid = String(player.uuid)
+  if (joined.getBoolean(uuid)) return
+  var manager = QuestTeams.INSTANCE
+  var current = manager.getTeamForPlayer(player)
+  if (!current.isPresent()) return
+  joined.putBoolean(uuid, true)
+  if (current.get().isPartyTeam()) return
+  var team = null
+  manager.getTeams().forEach(t => { if (String(t.getId()) === party.getString('id')) team = t })
+  if (team) team.join(player)
+  else party.putString('id', String(manager.createPartyTeam(player, QUEST_PARTY, null, null).getId()))
+}
+
+EntityEvents.death('minecraft:pillager', event => {
+  var mob = event.entity
+  if (mob.isPatrolLeader() || String(mob.getItemBySlot('head').id) === 'minecraft:white_banner') questGrant(event.source.player, 'captain')
+})
