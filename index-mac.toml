@@ -434,7 +434,7 @@ hash = "bc0664f0edf24ee3bd7cd481bc27988da5d8163c61ac033cfa09682003b1c46e"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "1ba534e1f61b9be81a22ab6d159d7f7f523687d5bef809086290a1a6e476e66f"
+hash = "11d1877f75208bbe0b951c205d98173e7625339d148f00773d609e5c8b939129"
 
 [[files]]
 file = "kubejs/server_scripts/phantom_footsteps.js"
@@ -462,7 +462,7 @@ hash = "c899dab5ba8b2b393cb206d29b1ff574e4c1b45da9b5a65ef1b8092c193dfc19"
 
 [[files]]
 file = "kubejs/startup_scripts/zrikons_armor_fix.js"
-hash = "4bc48c34b6b998708801d73579e317eb593c0001cb676e5d154908f3195c47a0"
+hash = "119cd3e5928191dcf2b6cec90775b9d48bdf115c1d0c55f2960f006643c86462"
 
 [[files]]
 file = "mods/AutochefsDelight-1.21.1-NeoForge-2.0.3.pw.toml"

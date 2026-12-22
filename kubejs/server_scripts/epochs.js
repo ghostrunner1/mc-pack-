@@ -318,6 +318,16 @@ function giveArmor(entity, epoch, captain) {
   }
 }
 
+// Здоровье капитана по эпохам (у обычного пилладжера 24): броня против пуль TaCZ его почти не спасает.
+const CAPTAIN_HEALTH = { 1: 30, 2: 36, 3: 40, 4: 50, 5: 50 }
+
+function giveCaptainHealth(entity, epoch) {
+  var hp = CAPTAIN_HEALTH[epoch]
+  if (!hp) return
+  entity.setAttributeBaseValue('minecraft:generic.max_health', hp)
+  entity.setHealth(hp)
+}
+
 PlayerEvents.inventoryChanged(event => {
   var pl = event.player
   if (pl.isCreative() || pl.isSpectator()) return
@@ -352,6 +362,7 @@ function armPillager(event) {
   var gearEpoch = chooseGearEpoch(event.server, captain, defender)
   if (gearEpoch <= 0) return
   giveArmor(entity, gearEpoch, captain)
+  if (captain) giveCaptainHealth(entity, gearEpoch)
   entity.setItemSlot(EquipmentSlot.MAINHAND, makeGun(chooseGun(gearEpoch, captain)))
   entity.setDropChance(EquipmentSlot.MAINHAND, 0)
 }
