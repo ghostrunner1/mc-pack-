@@ -196,6 +196,33 @@ def log():
     show(hit[-120:])
 
 
+def session():
+    """Ход игры без ников: входы, выходы и причины, смерти, лаги, крашлоги."""
+    sid = find()
+    rows = text(sid).splitlines()
+    names = {}
+    for l in rows:
+        m = re.search(r"\]: (?:\[[^\]]*\] )?(\S+?)(?:\[/?[^\]]*\])? (?:logged in with|joined the game)", l)
+        if m:
+            names.setdefault(m[1], f"<игрок {len(names) + 1}>")
+    print("строк", len(rows), "разных игроков", len(names))
+    skip = re.compile(r"\]: (\[Not Secure\] )?<[^>]+> |issued server command|UUID of player")
+    out = []
+    for l in rows:
+        if skip.search(l):
+            continue
+        for n, a in sorted(names.items(), key=lambda x: -len(x[0])):
+            l = l.replace(n, a)
+        out.append(re.sub(r"at \([-\d., E]+\)", "at (…)", l))
+    show(out[-260:])
+    for d in ("logs", "crash-reports"):
+        try:
+            kids = req("GET", f"/servers/{sid}/files/info/{d}")["data"].get("children") or []
+            print(d, [(k["name"], k.get("size")) for k in kids])
+        except Exception as e:  # noqa: BLE001
+            print(d, "нет:", type(e).__name__)
+
+
 def console():
     sid = find()
     if server(sid)["status"] != 1:
@@ -227,5 +254,5 @@ def stop():
 
 
 if __name__ == "__main__":
-    {"probe": probe, "create": create, "deploy": put_pack, "settings": settings, "check": check, "start": start, "log": log, "console": console, "stop": stop,
+    {"probe": probe, "create": create, "deploy": put_pack, "settings": settings, "check": check, "start": start, "log": log, "session": session, "console": console, "stop": stop,
      "status": lambda: print(line(server(find())))}[ACTION]()
