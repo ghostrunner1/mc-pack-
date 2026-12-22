@@ -33,6 +33,30 @@ file = "defaultconfigs/chromeware-server.toml"
 hash = "960491e39fd0447adddabc9479a0cb8273409a591fadac9391b98d132ea24088"
 
 [[files]]
+file = "kubejs/assets/mcpack/blockstates/buyer.json"
+hash = "75a8006517f3e1d4482399e6350422f90e46025745ce379c15ffe92312b74b8d"
+
+[[files]]
+file = "kubejs/assets/mcpack/models/block/buyer.json"
+hash = "b3e8cd8cb9443f01127e282410b3040475663e9399eb6a621b9315d2df61f73f"
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/buyer.json"
+hash = "f13a5d1b75f09d2d02a0c3168944d8c7bd8c48a17f986879e1c45bdf87f8fd6f"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/block/buyer_bottom.png"
+hash = "b6f3ae7de591b11beafa2084499e9825830c4fe498b87ae33aeef6a618be05f0"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/block/buyer_side.png"
+hash = "f9da8326046b4588674a855cbb06c3eea22bb57f495686a414d2d356a9dcc0ab"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/block/buyer_top.png"
+hash = "ae55c3a11945a682a369f7bfbd7136c281a5217215f796b4b74fb60397068bb8"
+
+[[files]]
 file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
@@ -66,7 +90,7 @@ hash = "e588c5ddf5bbb6e0ded0ebcd1c7805f2ab2590201e0d50a1b0b1a899a749a6da"
 
 [[files]]
 file = "kubejs/startup_scripts/economy_blocks.js"
-hash = "a66a392a820c2b318d6e3e6b70234bf287dc29fce1f0e39f876ab23aefe77d75"
+hash = "587311a7509253908b0c569e6c2c63022e0a1056e162e3a236e54b1c05dd1b8a"
 
 [[files]]
 file = "kubejs/startup_scripts/zrikons_armor_fix.js"

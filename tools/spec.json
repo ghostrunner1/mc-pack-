@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.51",
+ "version": "2.0.0-alpha.52",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1537,6 +1537,36 @@
   {
    "path": "kubejs/server_scripts/economy.js",
    "local": "repo:kubejs/server_scripts/economy.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/blockstates/buyer.json",
+   "local": "repo:kubejs/assets/mcpack/blockstates/buyer.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/block/buyer.json",
+   "local": "repo:kubejs/assets/mcpack/models/block/buyer.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/buyer.json",
+   "local": "repo:kubejs/assets/mcpack/models/item/buyer.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/block/buyer_bottom.png",
+   "local": "repo:kubejs/assets/mcpack/textures/block/buyer_bottom.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/block/buyer_side.png",
+   "local": "repo:kubejs/assets/mcpack/textures/block/buyer_side.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/block/buyer_top.png",
+   "local": "repo:kubejs/assets/mcpack/textures/block/buyer_top.png",
    "side": "both"
   }
  ]

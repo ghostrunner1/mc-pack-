@@ -1,0 +1,1 @@
+{ "parent": "minecraft:block/cube_bottom_top", "textures": { "top": "mcpack:block/buyer_top", "bottom": "mcpack:block/buyer_bottom", "side": "mcpack:block/buyer_side" } }
