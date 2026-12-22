@@ -1,0 +1,4 @@
+{
+  "structures": [{ "structure": "create_pillagers_arise:cathedral_create", "weight": 1 }],
+  "placement": { "type": "minecraft:random_spread", "spacing": 250, "separation": 100, "salt": 647315576 }
+}

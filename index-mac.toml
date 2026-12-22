@@ -479,6 +479,10 @@ hash = "7aa751b4e6426aaa3da085c755d3d7dc4d8a2ceab8b6d637d2c3477819c273ba"
 metafile = true
 
 [[files]]
+file = "kubejs/data/create_pillagers_arise/worldgen/structure_set/cathedral_create.json"
+hash = "a45911e4ab6ed123575018ebe444e62cbdc824b855db46604f85822a7728fa6d"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/ancient_city_modifier.json"
 hash = "3a777c157cf680a73beb12ff7719b054322cc17247d69d0061e116840cd74fcb"
 
@@ -607,8 +611,12 @@ file = "kubejs/server_scripts/armor.js"
 hash = "720b68e071fc82910589339f505654773a1803a9ec5556063d1069211496a438"
 
 [[files]]
+file = "kubejs/server_scripts/bases.js"
+hash = "37d4eb898277bd06541c72744c4513757f9feae877f46ffdd4e577708554b973"
+
+[[files]]
 file = "kubejs/server_scripts/blueprints.js"
-hash = "506289c97cb8387f087263e8692879934b7cd86ee854f227c8a94caea5419674"
+hash = "d1c713b16e2c599e962211ed1d4646cf8e67f8f3a25a9a05cf7ae7855d7eb0ee"
 
 [[files]]
 file = "kubejs/server_scripts/chromeware_mobs.js"

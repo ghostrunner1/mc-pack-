@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.66",
+ "version": "2.0.0-alpha.67",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2065,6 +2065,16 @@
    "path": "kubejs/client_scripts/hide_items.js",
    "local": "repo:_files/kubejs/client_scripts/hide_items.js",
    "side": "client"
+  },
+  {
+   "path": "kubejs/server_scripts/bases.js",
+   "local": "repo:kubejs/server_scripts/bases.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/create_pillagers_arise/worldgen/structure_set/cathedral_create.json",
+   "local": "repo:kubejs/data/create_pillagers_arise/worldgen/structure_set/cathedral_create.json",
+   "side": "both"
   },
   {
    "path": "config/immersive_armors.json",
