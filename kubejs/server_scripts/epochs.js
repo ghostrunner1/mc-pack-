@@ -358,7 +358,7 @@ function epochCaptainCommand(ctx) {
     var level = src.level
     var pos = src.position
     var mob = EntityType.PILLAGER.create(level)
-    mob.moveTo(pos.x(), pos.y(), pos.z(), 0, 0)
+    mob.setPos(pos.x(), pos.y(), pos.z())
     mob.finalizeSpawn(level, level.getCurrentDifficultyAt(mob.blockPosition()), MobSpawnType.COMMAND, null)
     mob.setPatrolLeader(true)
     giveLeaderBanner(src.server, mob)

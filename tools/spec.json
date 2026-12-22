@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.50",
+ "version": "2.0.0-alpha.51",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1527,6 +1527,16 @@
    "path": "mods/ldlib2-neoforge-1.21.1-2.2.52-all.jar",
    "url": "https://cdn.modrinth.com/data/B1CBVXHX/versions/KAvbtdoP/ldlib2-neoforge-1.21.1-2.2.52-all.jar",
    "hash": "3675deb9e890e025faa7d570828afb23067d619d",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/startup_scripts/economy_blocks.js",
+   "local": "repo:kubejs/startup_scripts/economy_blocks.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/economy.js",
+   "local": "repo:kubejs/server_scripts/economy.js",
    "side": "both"
   }
  ]
