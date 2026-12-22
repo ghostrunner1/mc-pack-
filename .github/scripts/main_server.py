@@ -1,0 +1,203 @@
+"""Сервер новой сборки (ветка main) на exaroton. Сервер JJK этот скрипт не трогает: свой ищет только по имени NAME.
+Репозиторий публичный, логи видят все: адрес и id маскируются, IP и UUID вырезаются, баланс кредитов не печатается."""
+import hashlib, json, os, re, sys, time, tomllib
+os.environ.setdefault("EXAROTON_SERVER", "-")
+sys.path.insert(0, os.path.dirname(__file__))
+import deploy  # noqa: E402
+from deploy import req, q, server, upload, delete, wait_status, STATUS  # noqa: E402
+
+NAME = "CreateAeronautics"
+MOTD = "Create Aeronautics"
+RAM = 12
+ACTION = os.environ.get("ACTION", "status")
+LOCAL = os.environ.get("SERVER_FILES", "server-files")
+MANIFEST = ".mc-pack-managed.json"
+ROOTS = ("mods", "config", "defaultconfigs", "kubejs", "tacz")
+PROPS = {
+    "motd": MOTD, "difficulty": "normal", "max-players": "6", "white-list": "false", "enforce-whitelist": "false",
+    "online-mode": "false", "enforce-secure-profile": "false", "allow-flight": "true", "enable-command-block": "true",
+    "view-distance": "8", "simulation-distance": "5", "spawn-protection": "0", "max-tick-time": "600000",
+    "sync-chunk-writes": "false", "pvp": "true",
+}
+UUID = re.compile(r"\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\b", re.I)
+IP = re.compile(r"\b\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?\b")
+CHAT = re.compile(r"(<[^>]+> |joined the game|left the game|logged in with|lost connection|issued server command|UUID of player)")
+COMMANDS = re.compile(r"^(list|neoforge tps|epoch|base|ftbquests reload|kubejs errors.*|datapack list.*|difficulty|execute if .*|"
+                      r"locate structure [#\w:/]+|gamerule \w+|forceload (add|remove) [-\d ]+|advancement .*|save-all|sleep \d+)$")
+
+
+def pack():
+    return tomllib.load(open("pack.toml", "rb"))
+
+
+def mask(s):
+    for v in (s.get("id"), s.get("address"), s.get("host"), str(s.get("port") or "")):
+        if v:
+            print(f"::add-mask::{v}")
+    return s
+
+
+def own():
+    return [s for s in req("GET", "/servers/")["data"] if not s.get("shared") and s["name"].lower() == NAME.lower()]
+
+
+def find():
+    found = own()
+    if len(found) != 1:
+        sys.exit(f"нужен ровно один сервер {NAME}, найдено {len(found)}")
+    return mask(found[0])["id"]
+
+
+def neoforge(show=False):
+    want = pack()["versions"]
+    items = [s for s in req("GET", "/software/")["data"] if "neoforge" in (s["name"] + s["type"]).lower() and want["minecraft"] in s["version"]]
+    exact = [s for s in items if want["neoforge"] in s["version"]]
+    if show:
+        print("NeoForge для", want["minecraft"], ":", [(s["name"], s["version"], s["type"]) for s in items][:12], "всего", len(items))
+        print("точное совпадение:", [(s["name"], s["version"]) for s in exact])
+    return exact
+
+
+def line(s):
+    p = s.get("players") or {}
+    return f"{s['name']}: {STATUS.get(s['status'], s['status'])}, игроков {p.get('count', 0)}/{p.get('max', '?')}, {(s.get('software') or {}).get('name')} {(s.get('software') or {}).get('version')}"
+
+
+def probe():
+    neoforge(True)
+    acc = req("GET", "/account/")["data"]
+    print("кредитов хватает на 2 часа по 12 ГБ:", (acc.get("credits") or 0) >= 24)
+    print("серверов с именем", NAME, ":", len(own()))
+
+
+def create():
+    if own():
+        sys.exit("такой сервер уже есть, второй не создаю")
+    exact = neoforge(True)
+    if not exact:
+        sys.exit("нужной версии NeoForge нет, ничего не создано")
+    s = mask(req("POST", "/servers/", json.dumps({"name": NAME, "software": exact[0]["id"], "motd": MOTD, "timezone": "Europe/Moscow", "region": "eu"}).encode(), "application/json")["data"])
+    print("создан", line(s))
+    print("память", req("POST", f"/servers/{s['id']}/options/ram/", json.dumps({"ram": RAM}).encode(), "application/json")["data"])
+
+
+def props(sid):
+    path = f"/servers/{sid}/files/data/server.properties"
+    old = (req("GET", path, raw=True) or b"").decode()
+    cur = dict(l.split("=", 1) for l in old.splitlines() if "=" in l and not l.startswith("#"))
+    cur.update(PROPS)
+    req("PUT", path, ("\n".join(f"{k}={v}" for k, v in cur.items()) + "\n").encode(), "application/octet-stream")
+    back = (req("GET", path, raw=True) or b"").decode().splitlines()
+    print("server.properties:", "ок" if all(f"{k}={v}" in back for k, v in PROPS.items()) else "НЕ СОВПАЛО")
+
+
+def put_pack():
+    sid = find()
+    s = server(sid)
+    print(line(s))
+    if s["status"] not in (0, 7):
+        if (s.get("players") or {}).get("count"):
+            sys.exit("на сервере игроки, обновление отменено")
+        req("GET", f"/servers/{sid}/stop/")
+        wait_status(sid, {0, 7})
+    if not (s.get("software") or {}).get("name", "").lower().startswith("neoforge"):
+        sys.exit("на сервере не NeoForge, ничего не заливаю")
+    target = {}
+    for root, _, files in os.walk(LOCAL):
+        for f in files:
+            full = os.path.join(root, f)
+            rel = os.path.relpath(full, LOCAL).replace(os.sep, "/")
+            if rel.split("/")[0] in ROOTS:
+                target[rel] = full
+    sums = {r: hashlib.sha1(open(f, "rb").read()).hexdigest() for r, f in target.items()}
+    raw = req("GET", f"/servers/{sid}/files/data/{q(MANIFEST)}", raw=True)
+    old = json.loads(raw) if raw else {}
+    # в mods лежит только сборка; в остальных папках удаляем лишь то, что сами когда-то залили
+    gone = {p for p in deploy.walk(sid, "mods") if p not in target} | {p for p in old if p not in target}
+    for p in sorted(gone):
+        print("удаляю", p)
+        try:
+            delete(sid, p)
+        except Exception as e:  # noqa: BLE001
+            print("  не удалилось:", e)
+        old.pop(p, None)
+    n = 0
+    try:
+        for r, f in sorted(target.items()):
+            if old.get(r) == sums[r]:
+                continue
+            upload(sid, r, f)
+            old[r] = sums[r]
+            n += 1
+    finally:
+        req("PUT", f"/servers/{sid}/files/data/{q(MANIFEST)}", json.dumps(old, indent=1).encode(), "application/octet-stream")
+    have = set(deploy.walk(sid, "mods"))
+    miss = [r for r in target if r.startswith("mods/") and r not in have]
+    print(f"залито {n}, удалено {len(gone)}, без изменений {len(target) - n}, модов {sum(r.startswith('mods/') for r in target)}, не доехало: {miss}")
+    props(sid)
+
+
+def text(sid):
+    return ((req("GET", f"/servers/{sid}/logs/").get("data") or {}).get("content") or "")
+
+
+def show(lines):
+    for l in lines:
+        print(UUID.sub("<uuid>", IP.sub("<ip>", l))[:360])
+
+
+def start():
+    sid = find()
+    if server(sid)["status"] in (0, 7):
+        req("GET", f"/servers/{sid}/start/")
+    t = time.time()
+    while time.time() - t < 1200:
+        st = server(sid)["status"]
+        if st == 1 or (st in (0, 7) and time.time() - t > 60):
+            break
+        time.sleep(10)
+    print(line(server(sid)), f"за {int(time.time() - t)} с")
+    log()
+
+
+def log():
+    rows = text(find()).splitlines()
+    pat = re.compile(os.environ.get("ARG") or r"(ERROR|FATAL|Done \(|KubeJS server scripts|KubeJS startup scripts|Loaded \d+ chapter|Missing or|crash|Failed to start)", re.I)
+    hit = [l for l in rows if pat.search(l) and not CHAT.search(l)]
+    print(f"строк {len(rows)}, подходит {len(hit)}")
+    show(hit[-120:])
+
+
+def console():
+    sid = find()
+    if server(sid)["status"] != 1:
+        sys.exit("сервер выключен")
+    cmds = [c.strip() for c in os.environ.get("ARG", "").split("|") if c.strip()]
+    bad = [c for c in cmds if not COMMANDS.match(c)]
+    if bad:
+        sys.exit(f"команды не разрешены: {bad}")
+    before = len(text(sid).splitlines())
+    for c in cmds:
+        if c.startswith("sleep "):
+            time.sleep(min(int(c[6:]), 300))
+        else:
+            req("POST", f"/servers/{sid}/command/", json.dumps({"command": c}).encode(), "application/json")
+            time.sleep(2)
+    time.sleep(5)
+    show([l for l in text(sid).splitlines()[before:] if not CHAT.search(l)][-150:])
+
+
+def stop():
+    sid = find()
+    s = server(sid)
+    if (s.get("players") or {}).get("count"):
+        sys.exit("на сервере игроки, не выключаю")
+    if s["status"] not in (0, 7):
+        req("GET", f"/servers/{sid}/stop/")
+        wait_status(sid, {0, 7})
+    print(line(server(sid)))
+
+
+if __name__ == "__main__":
+    {"probe": probe, "create": create, "deploy": put_pack, "start": start, "log": log, "console": console, "stop": stop,
+     "status": lambda: print(line(server(find())))}[ACTION]()

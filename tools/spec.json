@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.74",
+ "version": "2.0.0-alpha.75",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -138,7 +138,7 @@
    "path": "mods/cloth-config-15.0.166-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
    "hash": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
-   "side": "client"
+   "side": "both"
   },
   {
    "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",

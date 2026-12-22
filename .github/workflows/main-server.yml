@@ -1,0 +1,48 @@
+name: Main server (Create Aeronautics)
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "status | probe | create | deploy | start | log | console | stop"
+        default: "status"
+        required: true
+      arg:
+        description: "log: regex; console: команды через |"
+        default: ""
+
+concurrency:
+  group: main-server
+  cancel-in-progress: false
+
+jobs:
+  run:
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        if: inputs.action == 'deploy'
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Build server files with packwiz
+        if: inputs.action == 'deploy'
+        run: |
+          mkdir -p server-files
+          cd server-files
+          curl -sSL -o packwiz-installer-bootstrap.jar https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
+          java -jar packwiz-installer-bootstrap.jar -g -s server "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/pack.toml"
+          rm -f packwiz-installer-bootstrap.jar packwiz-installer.jar packwiz.json
+          ls mods | wc -l
+
+      - name: Run
+        env:
+          EXAROTON_TOKEN: ${{ secrets.EXAROTON_TOKEN }}
+          ACTION: ${{ inputs.action }}
+          ARG: ${{ inputs.arg }}
+          SERVER_FILES: server-files
+        run: python3 -u .github/scripts/main_server.py
