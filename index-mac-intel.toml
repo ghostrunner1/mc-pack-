@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/createdeliveryrequired-market-item-prices.toml"
+hash = "a68b6e293b624b3509bb458314762ef40beb192d25411abbed3e237319dc8cb2"
+
+[[files]]
 file = "config/flywheel-client.toml.pw.toml"
 hash = "9e5b7aafa53ae3bfb4574e7d07d65fffc86592e5e21dde4d75f9edbd11afb6b9"
 metafile = true
@@ -15,11 +19,28 @@ hash = "422f5d3f4d29a93843b0dac06fae4fd660f5018fe330300c094c190cc0edb114"
 
 [[files]]
 file = "config/immersive_armors.json"
-hash = "e4fa9d0b6c8804d9bc1f2783ea41dc628daea2af4755af80a0eb50035fb72b93"
+hash = "360112cbc0292bf56f94b9546fd966c8975ee4bfca8870bb342df0ec8090fa9b"
 
 [[files]]
 file = "config/irons_spellbooks-server.toml"
 hash = "6fca417a038c373fa0289bcc04f0f24400acfb026fd614e451e06b1df9e7792f"
+
+[[files]]
+file = "config/paxi/datapacks/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.pw.toml"
+hash = "86dee99ac3d1629e475793df41732dd8d2b8ae58b7ac6e7477e20cf5abcf6fe6"
+metafile = true
+
+[[files]]
+file = "config/paxi/datapacks/cultivation-climate-fix.zip"
+hash = "bb85989cc70c5dcb201e5e3fd6160532142015a09c633467b574b36c8ae9c270"
+
+[[files]]
+file = "config/paxi/datapacks/engine-fuels.zip"
+hash = "e09c72c55b0b86f1b576683dbb76bc91a45bf12cb344ce583cb8a0a05cb9f261"
+
+[[files]]
+file = "config/paxi/datapacks/mcpack-overrides/pack.mcmeta"
+hash = "2cfa5c9152c9d9e24cb4a21e7ea6cfb82ba4c67db71bf726a4f923911f7c3959"
 
 [[files]]
 file = "config/paxi/resourcepacks/BlackPigs.pw.toml"
@@ -447,6 +468,11 @@ file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_sniper_4.png"
 hash = "9f541c7e31c98faa4f21f0eb3756a31fdeb331234cc0a1c40bfca447671d3d4d"
 
 [[files]]
+file = "kubejs/client_scripts/hide_items.js.pw.toml"
+hash = "7aa751b4e6426aaa3da085c755d3d7dc4d8a2ceab8b6d637d2c3477819c273ba"
+metafile = true
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/ancient_city_modifier.json"
 hash = "3a777c157cf680a73beb12ff7719b054322cc17247d69d0061e116840cd74fcb"
 
@@ -571,6 +597,10 @@ file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
 [[files]]
+file = "kubejs/server_scripts/armor.js"
+hash = "720b68e071fc82910589339f505654773a1803a9ec5556063d1069211496a438"
+
+[[files]]
 file = "kubejs/server_scripts/blueprints.js"
 hash = "506289c97cb8387f087263e8692879934b7cd86ee854f227c8a94caea5419674"
 
@@ -581,6 +611,10 @@ hash = "ec55f2624bb0f2f46698be61b8f7562d42fe65bb63fd4f3a7cb14b01e0541796"
 [[files]]
 file = "kubejs/server_scripts/economy.js"
 hash = "d4bf749b0600e118a777cfd84cd3e3f618244f8da49e422e9c028e937762570e"
+
+[[files]]
+file = "kubejs/server_scripts/electricity.js"
+hash = "9f25b68f00f1cab3ec3d6308e79b43eaa7e733a2147dd692d2bffed7636b2e06"
 
 [[files]]
 file = "kubejs/server_scripts/enchantments_expansion_tweaks.js"
@@ -628,7 +662,7 @@ hash = "c899dab5ba8b2b393cb206d29b1ff574e4c1b45da9b5a65ef1b8092c193dfc19"
 
 [[files]]
 file = "kubejs/startup_scripts/zrikons_armor_fix.js"
-hash = "119cd3e5928191dcf2b6cec90775b9d48bdf115c1d0c55f2960f006643c86462"
+hash = "394ed5116bfc51cd9b2d63d93ce2392c1b04e3f796072dceec0ffce7ef701ffe"
 
 [[files]]
 file = "mods/AutochefsDelight-1.21.1-NeoForge-2.0.3.pw.toml"
@@ -727,7 +761,7 @@ metafile = true
 
 [[files]]
 file = "mods/Paxi-1.21.1-NeoForge-5.1.3.pw.toml"
-hash = "f653c550b1ce4e6a533d7efd3694748f58fb4192a916d6a55828de00104444e9"
+hash = "cb1ff143f55567d82723801e126f9f5df6694ca94a3c5160c22856fb726e5089"
 metafile = true
 
 [[files]]
@@ -1829,19 +1863,4 @@ metafile = true
 [[files]]
 file = "tacz/cyber_armorer-1.1.5.pw.toml"
 hash = "8720b13c0319e8bd598802cf4149430a8e8da59ca3e29390548fd637ea1387cc"
-metafile = true
-
-[[files]]
-file = "world/datapacks/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.pw.toml"
-hash = "816fd0005f4c3715c3a0a1b6d5926fd374554ca51ca78de713ad5759971f967f"
-metafile = true
-
-[[files]]
-file = "world/datapacks/cultivation-climate-fix.pw.toml"
-hash = "795d3fa4476baedc9ffa513d8ca1d2871aba694c9df891204386b2ca6734e96a"
-metafile = true
-
-[[files]]
-file = "world/datapacks/engine-fuels.pw.toml"
-hash = "02cf42d6384d0a938b2943a8cbc2155e0b55cb1348114f0e2e042a2deeefe95c"
 metafile = true

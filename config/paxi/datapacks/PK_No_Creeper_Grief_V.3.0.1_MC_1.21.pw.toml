@@ -1,6 +1,6 @@
 name = "PK_No_Creeper_Grief_V.3.0.1_MC_1.21"
 filename = "PK_No_Creeper_Grief_V.3.0.1_MC_1.21.zip"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/WCR1qfos/versions/coJcFs0W/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.zip"

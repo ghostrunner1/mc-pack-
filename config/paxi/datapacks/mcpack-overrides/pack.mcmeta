@@ -1,0 +1,9 @@
+{
+  "pack": { "pack_format": 48, "description": "mc-pack: вырезает из ганпака Cyber Armorer клинки богомола (они есть в Chromeware)" },
+  "filter": {
+    "block": [
+      { "namespace": "cyber_armorer", "path": "index/guns/mantis_blade.*\\.json" },
+      { "namespace": "cyber_armorer", "path": "recipes?/gun/mantis_blade.*\\.json" }
+    ]
+  }
+}

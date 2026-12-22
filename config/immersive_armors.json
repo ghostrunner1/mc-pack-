@@ -9,7 +9,7 @@
   "hudCompassX": 95,
   "hudCompassXOffhand": 124,
   "hudCompassY": -20,
-  "lootChance": 0.025,
+  "lootChance": 0.0,
   "mobEntityUseImmersiveArmorChance": 0.0,
   "overwriteValues": {},
   "version": 1
