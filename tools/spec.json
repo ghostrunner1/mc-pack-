@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.65",
+ "version": "2.0.0-alpha.66",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2054,11 +2054,6 @@
   {
    "path": "kubejs/server_scripts/electricity.js",
    "local": "repo:kubejs/server_scripts/electricity.js",
-   "side": "both"
-  },
-  {
-   "path": "config/createdeliveryrequired-market-item-prices.toml",
-   "local": "repo:config/createdeliveryrequired-market-item-prices.toml",
    "side": "both"
   },
   {

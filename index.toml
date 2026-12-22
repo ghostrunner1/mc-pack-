@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/createdeliveryrequired-market-item-prices.toml"
-hash = "a68b6e293b624b3509bb458314762ef40beb192d25411abbed3e237319dc8cb2"
-
-[[files]]
 file = "config/flywheel-client.toml.pw.toml"
 hash = "9e5b7aafa53ae3bfb4574e7d07d65fffc86592e5e21dde4d75f9edbd11afb6b9"
 metafile = true
