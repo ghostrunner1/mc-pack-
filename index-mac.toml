@@ -78,6 +78,10 @@ hash = "b257a65cfec99609015dfcc0637b5565426518e73334d022059b50a548d40b8f"
 metafile = true
 
 [[files]]
+file = "config/servercore/config.yml"
+hash = "21268235e6b0874545d634ceae877bbdf96f166cf9e328f8c3b8b29b770aabc3"
+
+[[files]]
 file = "defaultconfigs/chromeware-server.toml"
 hash = "960491e39fd0447adddabc9479a0cb8273409a591fadac9391b98d132ea24088"
 
@@ -535,6 +539,22 @@ file = "kubejs/data/create_pillagers_arise/worldgen/structure_set/cathedral_crea
 hash = "a45911e4ab6ed123575018ebe444e62cbdc824b855db46604f85822a7728fa6d"
 
 [[files]]
+file = "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/chicken.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/cow.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/pig.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/sheep.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/loot_modifiers/chest_loot/ancient_city_modifier.json"
 hash = "3a777c157cf680a73beb12ff7719b054322cc17247d69d0061e116840cd74fcb"
 
@@ -659,12 +679,32 @@ file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
 [[files]]
+file = "kubejs/data/mcpack/neoforge/biome_modifier/more_farm_animals.json"
+hash = "2b29de0915a00358eca35fe67b3283792a49df1c40971e7cd7ebed352522a62c"
+
+[[files]]
 file = "kubejs/data/mcpack/tags/item/hats.json"
 hash = "d6f60846c27c6bdee664a764dd58055193296792b5c97645af418c00438c4d2f"
 
 [[files]]
+file = "kubejs/data/mcpack/tags/worldgen/biome/farm_animals.json"
+hash = "d274039576dac10e911719df644d89b68a8d504991ebb36f059743c4418bec44"
+
+[[files]]
 file = "kubejs/data/mcpack/tags/worldgen/structure/raider_hq.json"
 hash = "d87e384ea58d1a81aaa5e1ea0922cb7a0244ec3cf1dfc65f15b4c3cc43c95773"
+
+[[files]]
+file = "kubejs/data/naturalist/neoforge/biome_modifier/remove_farm_animals_savanna.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/naturalist/neoforge/biome_modifier/remove_farm_animals_swamp.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/naturalist/neoforge/biome_modifier/remove_forest_pigs.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "kubejs/server_scripts/armor.js"

@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.75",
+ "version": "2.0.0-alpha.76",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2401,6 +2401,56 @@
   {
    "path": "config/ftbquests/quests/lang/ru_ru.snbt",
    "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/cow.json",
+   "local": "repo:kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/cow.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/sheep.json",
+   "local": "repo:kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/sheep.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/pig.json",
+   "local": "repo:kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/pig.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/chicken.json",
+   "local": "repo:kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/chicken.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/naturalist/neoforge/biome_modifier/remove_farm_animals_savanna.json",
+   "local": "repo:kubejs/data/naturalist/neoforge/biome_modifier/remove_farm_animals_savanna.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/naturalist/neoforge/biome_modifier/remove_farm_animals_swamp.json",
+   "local": "repo:kubejs/data/naturalist/neoforge/biome_modifier/remove_farm_animals_swamp.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/naturalist/neoforge/biome_modifier/remove_forest_pigs.json",
+   "local": "repo:kubejs/data/naturalist/neoforge/biome_modifier/remove_forest_pigs.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/tags/worldgen/biome/farm_animals.json",
+   "local": "repo:kubejs/data/mcpack/tags/worldgen/biome/farm_animals.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/neoforge/biome_modifier/more_farm_animals.json",
+   "local": "repo:kubejs/data/mcpack/neoforge/biome_modifier/more_farm_animals.json",
+   "side": "both"
+  },
+  {
+   "path": "config/servercore/config.yml",
+   "local": "repo:config/servercore/config.yml",
    "side": "both"
   }
  ]
