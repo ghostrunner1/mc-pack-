@@ -669,6 +669,10 @@ file = "kubejs/server_scripts/general.js"
 hash = "73db8eaab2ffbbb8e8a8e89337d12421ba70dd6b2e2bcab8e89c5a8c78847528"
 
 [[files]]
+file = "kubejs/server_scripts/loot.js"
+hash = "2e8bc4c1b79498ddff2a0da50f203fbb32c24e5c960e13e5b12879507f5f7d15"
+
+[[files]]
 file = "kubejs/server_scripts/magic.js"
 hash = "3c0e7604df37deffe6325ec362b9947fc9102c8393ec184982b9df290201bf6d"
 
@@ -1512,8 +1516,8 @@ hash = "560e80e531cc177883b43eb9193f0b4d39d1c8ad630c8bc46b67f44e131d501d"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.2.0.jar"
-hash = "dfd98a68236b4ee9b3b6bb13f41ccfa41120c9ce9ef51e94c24c3f8017d774cc"
+file = "mods/mcpack-fixes-1.3.0.jar"
+hash = "2da238e2928864c6b5fa3cbdf16f9f797a75e9c46d0ec315f26cafdfe8701b83"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"
