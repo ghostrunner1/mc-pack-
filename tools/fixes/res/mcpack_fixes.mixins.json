@@ -3,6 +3,6 @@
   "package": "ru.oleg.fixes.mixin",
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
-  "mixins": ["HatSlotMixin", "NumismaticsBankAccessMixin", "OneTimeEventReceiverMixin", "PhysicsStaffActionPacketMixin"],
+  "mixins": ["GreenhouseHarvestMixin", "HatSlotMixin", "NumismaticsBankAccessMixin", "OneTimeEventReceiverMixin", "PhysicsStaffActionPacketMixin"],
   "injectors": {"defaultRequire": 1}
 }
