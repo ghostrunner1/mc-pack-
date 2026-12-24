@@ -1787,11 +1787,6 @@ hash = "533bfcbe3bb3b9d485bd761ea4806f5aaa689fa1fae31fbd64501d1e7a5d7fbb"
 metafile = true
 
 [[files]]
-file = "mods/slipstream-1.21.1-neoforge-0.2.0.pw.toml"
-hash = "9b30df3865835aff683a1072f5e024489fe65a23b8acce39d2d44c245943882a"
-metafile = true
-
-[[files]]
 file = "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.pw.toml"
 hash = "0d3c66332d10fda0dc12fd3603f42a6bc09bc6a634affbff69e2f7cfb7647966"
 metafile = true
