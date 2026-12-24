@@ -709,6 +709,26 @@ file = "kubejs/data/naturalist/neoforge/biome_modifier/remove_forest_pigs.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
+file = "kubejs/data/smelting_enchantment/function/player/use_pickaxe.mcfunction"
+hash = "92967fb4f956f19af4eb81c7c5cab94fe486b7636d4313cb922dcd922738983c"
+
+[[files]]
+file = "kubejs/data/veinminer_enchantment/function/veinminer/custom_mine.mcfunction"
+hash = "906cc28ffc33d1394408b6a78400ce54d760d0973de06d63173152a370e443a4"
+
+[[files]]
+file = "kubejs/data/veinminer_enchantment/function/veinminer/mine.mcfunction"
+hash = "cdda3cf24c49d60f830814c03602dabd071f05a7b037ae23e5a7e3a46ab16369"
+
+[[files]]
+file = "kubejs/data/veinminer_enchantment/function/veinminer/smelting/smelting.mcfunction"
+hash = "a350c57ec3e612febbee6554e7ec56b41e99cfd722decdd3a3505db28b05d5a4"
+
+[[files]]
+file = "kubejs/data/veinminer_enchantment/function/veinminer/use.mcfunction"
+hash = "dc6484ddb35b6185aa1ccd24c53316ba0bbd69120833567fe718f11254bb603a"
+
+[[files]]
 file = "kubejs/server_scripts/armor.js"
 hash = "720b68e071fc82910589339f505654773a1803a9ec5556063d1069211496a438"
 
@@ -737,6 +757,10 @@ file = "kubejs/server_scripts/enchantments_expansion_tweaks.js"
 hash = "bc0664f0edf24ee3bd7cd481bc27988da5d8163c61ac033cfa09682003b1c46e"
 
 [[files]]
+file = "kubejs/server_scripts/enchantments_ores.js"
+hash = "dd7ef07c9c796c584e071e8ff0d45fa131a4329e588f6510fd41ae6eeb1f434f"
+
+[[files]]
 file = "kubejs/server_scripts/epochs.js"
 hash = "dff63b7c7f374f8453496d13f769912a6f51576de937a67677827d9fa609e516"
 
@@ -761,6 +785,10 @@ file = "kubejs/server_scripts/quests.js"
 hash = "716d4f935680d605438c495a39e164573afc116b9b316ef4e31fe6fcc4a46c4d"
 
 [[files]]
+file = "kubejs/server_scripts/silt_dirt.js"
+hash = "286e1b5e88144750c5a1936602022d3bbff7fbe48ae50f74924ad03f09da3159"
+
+[[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"
 hash = "eee35afd5675b42c55c9607896375e4ca4edc3a79c3959fa0d447e72abaf907f"
 
@@ -778,7 +806,7 @@ hash = "1fbf04e8580d367182c21d25b4861433e69dd3cb4548ecc9aa60cff73435c7bf"
 
 [[files]]
 file = "kubejs/startup_scripts/economy_blocks.js"
-hash = "7e10e8b3ad7083e21c8c3150a1237b924bfab1f54ee52f75a8c70818d4c694aa"
+hash = "2a12b33fb512dcf7c0d5d9ae789966a5edb55e0efa360ff0708c18a39d6a88dd"
 
 [[files]]
 file = "kubejs/startup_scripts/hq_items.js"

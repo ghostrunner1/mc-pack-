@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.81",
+ "version": "2.0.0-alpha.82",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2415,6 +2415,41 @@
   {
    "path": "kubejs/data/mcpack/neoforge/biome_modifier/more_farm_animals.json",
    "local": "repo:kubejs/data/mcpack/neoforge/biome_modifier/more_farm_animals.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/smelting_enchantment/function/player/use_pickaxe.mcfunction",
+   "local": "repo:kubejs/data/smelting_enchantment/function/player/use_pickaxe.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/veinminer_enchantment/function/veinminer/custom_mine.mcfunction",
+   "local": "repo:kubejs/data/veinminer_enchantment/function/veinminer/custom_mine.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/veinminer_enchantment/function/veinminer/mine.mcfunction",
+   "local": "repo:kubejs/data/veinminer_enchantment/function/veinminer/mine.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/veinminer_enchantment/function/veinminer/smelting/smelting.mcfunction",
+   "local": "repo:kubejs/data/veinminer_enchantment/function/veinminer/smelting/smelting.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/veinminer_enchantment/function/veinminer/use.mcfunction",
+   "local": "repo:kubejs/data/veinminer_enchantment/function/veinminer/use.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/enchantments_ores.js",
+   "local": "repo:kubejs/server_scripts/enchantments_ores.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/silt_dirt.js",
+   "local": "repo:kubejs/server_scripts/silt_dirt.js",
    "side": "both"
   },
   {
