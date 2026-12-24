@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.77",
+ "version": "2.0.0-alpha.78",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -416,6 +416,12 @@
    "path": "mods/culturaldelights-1.21.1-0.19.8.jar",
    "url": "https://cdn.modrinth.com/data/YttyNOFA/versions/LYCtSz7r/culturaldelights-1.21.1-0.19.8.jar",
    "hash": "e4f9fbd0476c41999a41b7defd5c4d648bd4b4df",
+   "side": "both"
+  },
+  {
+   "path": "mods/cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/6cpT8CUC/versions/U6kExSSz/cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.jar",
+   "hash": "4f090e6cd4e43d003b1b0518f8f8d6ee30f3363a",
    "side": "both"
   },
   {

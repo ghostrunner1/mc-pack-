@@ -74,7 +74,7 @@ hash = "2cfa5c9152c9d9e24cb4a21e7ea6cfb82ba4c67db71bf726a4f923911f7c3959"
 
 [[files]]
 file = "config/paxi/resourcepacks/BlackPigs.pw.toml"
-hash = "b257a65cfec99609015dfcc0637b5565426518e73334d022059b50a548d40b8f"
+hash = "16e7707914604f431fd02d750dc3c4a222612cd6f815cde80924dfcf6bf987c2"
 metafile = true
 
 [[files]]
@@ -1079,6 +1079,11 @@ metafile = true
 [[files]]
 file = "mods/corpse-neoforge-1.21.1-1.1.22.pw.toml"
 hash = "163a31a0103f2b66f061f4b1ca8e978925629feeace176155fc9f086962d26cb"
+metafile = true
+
+[[files]]
+file = "mods/cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.pw.toml"
+hash = "e2529dc490f686c759c241bd4abcbfbde2db21ee33a0499cd6a08eef4cb8a01e"
 metafile = true
 
 [[files]]

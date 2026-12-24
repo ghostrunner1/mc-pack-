@@ -5,4 +5,4 @@ side = "client"
 [download]
 url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/config/paxi/resourcepacks/BlackPigs.zip"
 hash-format = "sha1"
-hash = "98a960051bf94223c85ef4a9b514a7e70445b4c3"
+hash = "1e81edf5acbfe80e4f1a965add2cbd3f6920cae8"
