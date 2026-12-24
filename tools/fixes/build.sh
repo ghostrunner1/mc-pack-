@@ -1,5 +1,5 @@
 #!/bin/sh
-# Сборка: build.sh <main-dir portablemc с neoforge 21.1.266> <папка с jar'ами create, create-aeronautics-bundled, sable, CreateNumismatics, createdeliveryrequired, kubejs-neoforge> → mods/mcpack-fixes-1.3.2.jar
+# Сборка: build.sh <main-dir portablemc с neoforge 21.1.266> <папка с jar'ами create, create-aeronautics-bundled, sable, CreateNumismatics, createdeliveryrequired, kubejs-neoforge> → mods/mcpack-fixes-1.3.3.jar
 set -e
 cd "$(dirname "$0")"
 L="$1/libraries"
@@ -10,5 +10,5 @@ CP="$(ls "$2"/create-1.21.1-*.jar "$2"/CreateNumismatics-*.jar "$2"/createdelive
 CP="$L/net/neoforged/neoforge/21.1.266/neoforge-21.1.266-client.jar:$(ls build/jars/*.jar | tr '\n' ':')$CP"
 javac --release 21 -proc:none -nowarn -cp "$CP" -d build/classes $(find src -name '*.java')
 cp -r res/* build/classes/
-jar cf ../../mods/mcpack-fixes-1.3.2.jar -C build/classes .
+jar cf ../../mods/mcpack-fixes-1.3.3.jar -C build/classes .
 rm -rf build

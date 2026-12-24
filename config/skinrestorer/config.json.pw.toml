@@ -1,0 +1,8 @@
+name = "config.json"
+filename = "config.json"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/config/skinrestorer/config.json"
+hash-format = "sha1"
+hash = "0f1e0df34326044425ee70e90248a8236d56f84b"

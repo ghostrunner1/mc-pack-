@@ -94,6 +94,11 @@ file = "config/servercore/config.yml"
 hash = "21268235e6b0874545d634ceae877bbdf96f166cf9e328f8c3b8b29b770aabc3"
 
 [[files]]
+file = "config/skinrestorer/config.json.pw.toml"
+hash = "67c40f22ff7a3c4fdaba8b43f2dcfd6c21d2311b27679a4bc49a25358fae5f84"
+metafile = true
+
+[[files]]
 file = "defaultconfigs/chromeware-server.toml"
 hash = "960491e39fd0447adddabc9479a0cb8273409a591fadac9391b98d132ea24088"
 
@@ -1649,8 +1654,8 @@ hash = "560e80e531cc177883b43eb9193f0b4d39d1c8ad630c8bc46b67f44e131d501d"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.3.2.jar"
-hash = "abaa5dadd4a60797e075945de6c56d7b8f856281bbd0265947abf3e4365125b5"
+file = "mods/mcpack-fixes-1.3.3.jar"
+hash = "ebf441f35c12fd9e7148e26957c367911aef86907f4f589766a49ccc7d904456"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"

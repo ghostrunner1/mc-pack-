@@ -4,5 +4,6 @@
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "mixins": ["GreenhouseHarvestMixin", "HatSlotMixin", "NumismaticsBankAccessMixin", "OneTimeEventReceiverMixin", "PhysicsStaffActionPacketMixin"],
+  "client": ["SkinSignatureMixin"],
   "injectors": {"defaultRequire": 1}
 }
