@@ -117,8 +117,8 @@ def put_pack():
     s = server(sid)
     print(line(s))
     if s["status"] not in (0, 7):
-        if (s.get("players") or {}).get("count"):
-            sys.exit("на сервере игроки, обновление отменено")
+        if (s.get("players") or {}).get("count") and os.environ.get("ARG") != "force":
+            sys.exit("на сервере игроки, обновление отменено (arg=force — всё равно)")
         req("GET", f"/servers/{sid}/stop/")
         wait_status(sid, {0, 7})
     if not (s.get("software") or {}).get("name", "").lower().startswith("neoforge"):
