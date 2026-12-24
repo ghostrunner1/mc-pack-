@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.80",
+ "version": "2.0.0-alpha.81",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2373,36 +2373,6 @@
    "side": "both"
   },
   {
-   "path": "config/ftbquests/quests/chapter_groups.snbt",
-   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/data.snbt",
-   "local": "repo:config/ftbquests/quests/data.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/raiders.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/start.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
-   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
-   "side": "both"
-  },
-  {
    "path": "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/cow.json",
    "local": "repo:kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/cow.json",
    "side": "both"
@@ -2450,6 +2420,51 @@
   {
    "path": "config/servercore/config.yml",
    "local": "repo:config/servercore/config.yml",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapter_groups.snbt",
+   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/data.snbt",
+   "local": "repo:config/ftbquests/quests/data.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch2.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch2.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch3.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch3.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch4.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch4.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/raiders.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/start.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
+   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
    "side": "both"
   }
  ]

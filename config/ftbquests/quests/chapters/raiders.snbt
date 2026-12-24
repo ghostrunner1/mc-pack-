@@ -1,7 +1,7 @@
 {
 	id: "1B04BAD57D3B2C6F"
 	group: "1FFFA1A111DDEF09"
-	order_index: 2
+	order_index: 5
 	filename: "raiders"
 	icon: {
 		id: "minecraft:crossbow"

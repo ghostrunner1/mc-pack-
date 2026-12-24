@@ -1,0 +1,585 @@
+{
+	id: "73435CBCAB46EC85"
+	group: "105548368DAD8113"
+	order_index: 4
+	filename: "epoch4"
+	icon: {
+		id: "tfmg:plastic_sheet"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "1FE9AC37F761E400"
+	quest_links: [
+		{
+			id: "5F19BE0838D6A416"
+			linked_quest: "5E2B6E4EC0440FE0"
+			x: 9.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+		}
+		{
+			id: "7636780F1FAA78D6"
+			linked_quest: "31B76B42CD4193D1"
+			x: 15.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.75d
+		}
+	]
+	quests: [
+		{
+			id: "31D43987DB2DA27B"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "tfmg:plastic_sheet"
+				count: 1
+			}
+			shape: "gear"
+			size: 2.0d
+			dependencies: [
+				"10F84392A0B2EFDD"
+			]
+			tasks: [
+				{
+					id: "1C3F4449E18F6740"
+					type: "item"
+					item: {
+						id: "tfmg:plastic_sheet"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "5E32820DBF35E716"
+					type: "item"
+					item: {
+						id: "tacz:ammo"
+						count: 1
+						components: {
+							"minecraft:custom_data": {
+								AmmoId: "tacz:308"
+							}
+						}
+					}
+					count: 60
+				}
+			]
+		}
+		{
+			id: "55678FFC175E3591"
+			x: -2.5d
+			y: 0.0d
+			icon: {
+				id: "tacz:modern_kinetic_gun"
+				count: 1
+				components: {
+					"minecraft:custom_data": {
+						GunId: "tacz:ai_awp"
+						GunFireMode: "SEMI"
+						GunCurrentAmmoCount: 0
+					}
+				}
+			}
+			shape: "square"
+			size: 1.75d
+			dependencies: [
+				"31D43987DB2DA27B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "73DB50EEECA1C3D3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "764EEC8A20230D97"
+			x: 0.0d
+			y: -3.0d
+			icon: {
+				id: "tfmg:rubber_sheet"
+				count: 1
+			}
+			dependencies: [
+				"31D43987DB2DA27B"
+			]
+			tasks: [
+				{
+					id: "5FEC5042A55E0EA8"
+					type: "item"
+					item: {
+						id: "tfmg:rubber_sheet"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1E6EC1D74DF00335"
+					type: "item"
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "13F67BE72745D5BE"
+			x: 2.5d
+			y: -4.25d
+			icon: {
+				id: "mcpack:receiver_rifle_4"
+				count: 1
+			}
+			dependencies: [
+				"764EEC8A20230D97"
+			]
+			tasks: [
+				{
+					id: "758397105AFE70FF"
+					type: "advancement"
+					advancement: "mcpack:quest/receiver_4"
+					criterion: ""
+					icon: {
+						id: "mcpack:receiver_rifle_4"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3526607D7EC60305"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "397CB1092B60BE26"
+			x: 2.5d
+			y: -3.0d
+			icon: {
+				id: "mcpack:gun_barrel_4"
+				count: 1
+			}
+			dependencies: [
+				"764EEC8A20230D97"
+			]
+			tasks: [
+				{
+					id: "7E4D21C7E0DE0579"
+					type: "item"
+					item: {
+						id: "mcpack:gun_barrel_4"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1532A885763C9BBD"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "7846E0374D4C9957"
+			x: 2.5d
+			y: -1.75d
+			icon: {
+				id: "mcpack:gun_stock_4"
+				count: 1
+			}
+			dependencies: [
+				"764EEC8A20230D97"
+			]
+			tasks: [
+				{
+					id: "5FCD668299D63B66"
+					type: "item"
+					item: {
+						id: "mcpack:gun_stock_4"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "55FB4739CAC020A0"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "3AA36556D67952D0"
+			x: 6.0d
+			y: -3.0d
+			icon: {
+				id: "mcpack:assembled_rifle_4"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"13F67BE72745D5BE"
+				"397CB1092B60BE26"
+				"7846E0374D4C9957"
+			]
+			tasks: [
+				{
+					id: "788AF9497E949BEF"
+					type: "advancement"
+					advancement: "mcpack:quest/assembled_4"
+					criterion: ""
+					icon: {
+						id: "mcpack:assembled_rifle_4"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "52B35644A69A3C52"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7FD1966B5FC7CCC2"
+			x: 9.0d
+			y: -3.0d
+			icon: {
+				id: "tacz:modern_kinetic_gun"
+				count: 1
+				components: {
+					"minecraft:custom_data": {
+						GunId: "tacz:ai_awp"
+						GunFireMode: "SEMI"
+						GunCurrentAmmoCount: 0
+					}
+				}
+			}
+			shape: "gear"
+			size: 1.75d
+			dependencies: [
+				"3AA36556D67952D0"
+				"5E2B6E4EC0440FE0"
+			]
+			tasks: [
+				{
+					id: "37579F54AFE78324"
+					type: "advancement"
+					advancement: "mcpack:quest/gun_4"
+					criterion: ""
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						count: 1
+						components: {
+							"minecraft:custom_data": {
+								GunId: "tacz:ai_awp"
+								GunFireMode: "SEMI"
+								GunCurrentAmmoCount: 0
+							}
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3571EB8943F58AC1"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 4
+				}
+				{
+					id: "3205EBAB075EFCC5"
+					type: "item"
+					item: {
+						id: "tacz:ammo"
+						count: 1
+						components: {
+							"minecraft:custom_data": {
+								AmmoId: "tacz:338"
+							}
+						}
+					}
+					count: 20
+				}
+			]
+		}
+		{
+			id: "1FE9AC37F761E400"
+			x: 3.0d
+			y: 1.5d
+			icon: {
+				id: "zrikons_military_armor:spec_ops_middle_helmet_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"31D43987DB2DA27B"
+			]
+			tasks: [
+				{
+					id: "19A326971FF19912"
+					type: "advancement"
+					advancement: "mcpack:quest/armor_middle"
+					criterion: ""
+					icon: {
+						id: "zrikons_military_armor:spec_ops_middle_helmet_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5FDE6384C49279DA"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "55FA062247D0E5B0"
+			x: 6.0d
+			y: 1.5d
+			icon: {
+				id: "zrikons_military_armor:military_armor_spec_ops_black_chestplate"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"1FE9AC37F761E400"
+			]
+			tasks: [
+				{
+					id: "3731D879AAB2EC95"
+					type: "advancement"
+					advancement: "mcpack:quest/armor_full"
+					criterion: ""
+					icon: {
+						id: "zrikons_military_armor:military_armor_spec_ops_black_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3570C0FB513FFB85"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "36673BF28CD49001"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "55A03868D0715FC1"
+			x: 6.0d
+			y: 3.25d
+			icon: {
+				id: "zrikons_military_armor:pilot_suite_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"1FE9AC37F761E400"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "7123E02B521E6B15"
+					type: "item"
+					item: {
+						id: "zrikons_military_armor:pilot_suite_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "701504A6C3B36B8F"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "3A40282702F8D605"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:bell"
+				count: 1
+			}
+			shape: "gear"
+			size: 2.0d
+			dependencies: [
+				"7FD1966B5FC7CCC2"
+				"55FA062247D0E5B0"
+			]
+			tasks: [
+				{
+					id: "780F6DD02ACA844A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "178768D885263984"
+					type: "item"
+					item: {
+						id: "minecraft:golden_carrot"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "3ADC87AC2C53AF90"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1F2B27F517AB4E1A"
+			x: 0.0d
+			y: 6.5d
+			icon: {
+				id: "irons_spellbooks:legendary_ink"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"76FA93AD21C9F6BD"
+				"31D43987DB2DA27B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "51F48AC069312441"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:legendary_ink"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "5C628020687BB588"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7EFF564E22498EBE"
+			x: 3.0d
+			y: 6.5d
+			icon: {
+				id: "irons_spellbooks:scroll"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"1F2B27F517AB4E1A"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "74A8AEDE1C7E44D9"
+					type: "advancement"
+					advancement: "mcpack:quest/scroll_4"
+					criterion: ""
+					icon: {
+						id: "irons_spellbooks:scroll"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "56430FBD8BF1FA6A"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "77451B8B22217381"
+			x: 6.0d
+			y: 6.5d
+			icon: {
+				id: "irons_spellbooks:netherite_spell_book"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"7EFF564E22498EBE"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1AE6FAAEEFF15791"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:netherite_spell_book"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "77D8D51613C2CB52"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+}

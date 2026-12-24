@@ -536,5 +536,73 @@
 				}
 			]
 		}
+		{
+			id: "5F8670F733DC8CB0"
+			x: 10.0d
+			y: 3.0d
+			icon: {
+				id: "irons_spellbooks:arcane_essence"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"16046FBC9A69E611"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "5AB341B0AA502BE2"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:arcane_essence"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "593F33663B555A37"
+					type: "item"
+					item: {
+						id: "minecraft:lapis_lazuli"
+						count: 1
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "386F00F7F8AB176F"
+			x: 12.0d
+			y: 3.0d
+			icon: {
+				id: "irons_spellbooks:common_ink"
+				count: 1
+			}
+			dependencies: [
+				"5F8670F733DC8CB0"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "7AFD26ED8137DA39"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:common_ink"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "78985BF5DB3F07A6"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
 	]
 }

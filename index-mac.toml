@@ -21,15 +21,27 @@ hash = "b347f1367484be84e150d2f9949eac501e36671bbce80f278cb42097690d78f9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch1.snbt"
-hash = "8611ede3324926305ee3c79cbd4281a4e5a8fa96b675c2478230b8d27d3e6836"
+hash = "ad0fb72c73edac44753fbfe4c5b422d51e4525005c1487aee36af7116b598cc0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/epoch2.snbt"
+hash = "cf1317454322e1a15f69c2de25044f33628239e0a37d9acc868b232ba4a9e57c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/epoch3.snbt"
+hash = "9a7a0dbbf980ab8f8459dcfb5c6f631e9221a2fd1c706ce70eb8bfad67ad0837"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/epoch4.snbt"
+hash = "9732f25aa22cdb70de3f3804b1ede9c37c9739b9f735ad139641f445663d5012"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/raiders.snbt"
-hash = "e169f409095fcd82066bbab70bda3cddad5ff6280782d840c37cd8e4c7bd6eab"
+hash = "d4c7c96a6b012ed1514e6910cf0837b372590c0cf4fbaf7c41fe4e23b42308ae"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
-hash = "91760cfce2ae8f63ee014fcd7689e9b39a6a58e1c6e6e1d6ea598a1847742bfe"
+hash = "c9922fbb95d9ece8b290132b1b2fc6bff432e9ab3295b6e3638c29201dd43f36"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -37,7 +49,7 @@ hash = "4caceece5c0613afb9417209d643579ceb7130d5b07c9aff21b6f2250dc3a19d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "6cc4efb3163d3b8cc8f93b3d055ae34028af389aa9de2441f9bf0750e9419fea"
+hash = "334152c859f4e8212201c86f7335c3e0b67f5e90c3ac62db2c4d34da70014298"
 
 [[files]]
 file = "config/graveyard.json5"
@@ -756,7 +768,7 @@ hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 
 [[files]]
 file = "kubejs/server_scripts/quests.js"
-hash = "1df792ef9523ed3dd3dda6d5cf4f58cd89675b2f5453235f300680eb98a14407"
+hash = "716d4f935680d605438c495a39e164573afc116b9b316ef4e31fe6fcc4a46c4d"
 
 [[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"

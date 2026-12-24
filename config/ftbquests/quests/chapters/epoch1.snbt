@@ -9,7 +9,7 @@
 	}
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
-	autofocus_id: "7218691C1E1A6B38"
+	autofocus_id: "39B58A3B585CB83B"
 	quest_links: [
 		{
 			id: "764C28AF01D6313E"
@@ -619,6 +619,303 @@
 						id: "numismatics:cog"
 						count: 1
 					}
+				}
+			]
+		}
+		{
+			id: "59E9FC6E78092058"
+			x: -2.5d
+			y: 0.0d
+			icon: {
+				id: "tacz:modern_kinetic_gun"
+				count: 1
+				components: {
+					"minecraft:custom_data": {
+						GunId: "tacz:m1911"
+						GunFireMode: "SEMI"
+						GunCurrentAmmoCount: 0
+					}
+				}
+			}
+			shape: "square"
+			size: 1.75d
+			dependencies: [
+				"764E321E86084B39"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "19DB2AAC601444C3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5CCFB0099E426A40"
+			x: 0.0d
+			y: 6.5d
+			icon: {
+				id: "irons_spellbooks:fire_rune"
+				count: 1
+			}
+			dependencies: [
+				"386F00F7F8AB176F"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1579CC717A4CF563"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:blank_rune"
+						count: 1
+					}
+					count: 2L
+				}
+				{
+					id: "5334BF3687540A31"
+					type: "advancement"
+					advancement: "mcpack:quest/rune"
+					criterion: ""
+					icon: {
+						id: "irons_spellbooks:fire_rune"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "121BF3823F348972"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "54C613089FA9D74B"
+			x: 2.5d
+			y: 5.5d
+			icon: {
+				id: "irons_spellbooks:magic_cloth"
+				count: 1
+			}
+			dependencies: [
+				"5CCFB0099E426A40"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "5FC056A490225AC2"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:magic_cloth"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "703D64997821815B"
+					type: "item"
+					item: {
+						id: "minecraft:white_wool"
+						count: 1
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3B1D3865CE775168"
+			x: 2.5d
+			y: 7.5d
+			icon: {
+				id: "irons_spellbooks:scroll"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"5CCFB0099E426A40"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "37F135358D131179"
+					type: "advancement"
+					advancement: "mcpack:quest/scroll_0"
+					criterion: ""
+					icon: {
+						id: "irons_spellbooks:scroll"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "59C1B44B5289AA1C"
+					type: "item"
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5DE089CD405221A4"
+			x: 5.0d
+			y: 5.5d
+			icon: {
+				id: "irons_spellbooks:copper_spell_book"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"54C613089FA9D74B"
+				"3B1D3865CE775168"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "541B5111A71B0824"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:copper_spell_book"
+						count: 1
+					}
+				}
+				{
+					id: "15FD1367F18E76CF"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:inscription_table"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1CC0E945BB94B33B"
+					type: "item"
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "560485AC01E541E4"
+			x: 7.5d
+			y: 7.5d
+			icon: {
+				id: "irons_spellbooks:uncommon_ink"
+				count: 1
+			}
+			dependencies: [
+				"5DE089CD405221A4"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "59D0F24C33019AAB"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:uncommon_ink"
+						count: 1
+					}
+					count: 2L
+				}
+				{
+					id: "56083775AF639FA5"
+					type: "advancement"
+					advancement: "mcpack:quest/scroll_1"
+					criterion: ""
+					icon: {
+						id: "irons_spellbooks:scroll"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "740328D7E8342517"
+					type: "item"
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7BED35CCFBBE47D5"
+			x: 10.0d
+			y: 5.5d
+			icon: {
+				id: "irons_spellbooks:iron_spell_book"
+				count: 1
+			}
+			dependencies: [
+				"560485AC01E541E4"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "7807C6EAD2DB6EDF"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:iron_spell_book"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7A7473490A54055D"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3B09F56033ECD491"
+			x: 10.0d
+			y: 7.5d
+			icon: {
+				id: "irons_spellbooks:wandering_magician_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"560485AC01E541E4"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "760B775E148F10AD"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:wandering_magician_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "39D8D187FE8DF81C"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:wandering_magician_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13B618AD86601870"
+					type: "xp"
+					xp: 50
 				}
 			]
 		}

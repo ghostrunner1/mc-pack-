@@ -19,6 +19,21 @@ ServerEvents.generateData('after_mods', event => {
   QUEST_EVENTS.forEach(name => event.json('mcpack:advancement/quest/' + name, { criteria: { done: { trigger: 'minecraft:impossible' } } }))
   any('blueprint', W.guns.map(g => 'mcpack:blueprint_' + g[2]))
   any('ammo', ['tacz:ammo'])
+  any('rune', Object.keys(MAGIC_RUNES).map(r => 'irons_spellbooks:' + r + '_rune'))
+  any('robe_school', MAGIC_ROBES.filter(a => a.rune).map(a => 'irons_spellbooks:' + a.set + '_chestplate'))
+  any('armor_light', ZA_COLORS.map(c => ZA + c.light[1]))
+  any('armor_middle', ZA_COLORS.map(c => ZA + c.middle[1]))
+  any('armor_full', ZA_COLORS.map(c => ZA + c.full + 'chestplate'))
+  // Свиток эпохи — по уровню заклинания; если уровень с эпохой не вырос, он засчитан за более раннюю.
+  var scrolls = [{}, {}, {}, {}, {}]
+  for (var sp in MAGIC_SPELLS) {
+    var lv = MAGIC_SPELLS[sp].levels
+    for (var n = 0; n < lv.length; n++) {
+      if (n > 0 && lv[n] === lv[n - 1]) continue
+      scrolls[MAGIC_SPELLS[sp].epoch + n][sp] = { trigger: 'minecraft:inventory_changed', conditions: { items: [{ items: 'irons_spellbooks:scroll', components: magicScroll(sp, lv[n]).components }] } }
+    }
+  }
+  scrolls.forEach((c, ep) => event.json('mcpack:advancement/quest/scroll_' + ep, { criteria: c, requirements: [Object.keys(c)] }))
   for (var e = 1; e <= 4; e++) {
     any('receiver_' + e, W.classes[e].map(c => 'mcpack:receiver_' + c + '_' + e))
     any('assembled_' + e, W.classes[e].map(c => 'mcpack:assembled_' + c + '_' + e))
