@@ -1454,8 +1454,8 @@ hash = "607a0c89b3c88886e9a87f6b483346c361bc5d52ac946b6aec225f120ff50f23"
 metafile = true
 
 [[files]]
-file = "mods/gla-1.2.0.pw.toml"
-hash = "76a8148b8e1f00b8470fd03be72c12f33008814f38dac8bdeb225eda322ef11f"
+file = "mods/gla-1.3.0.pw.toml"
+hash = "0698a17d917b5963baf335504816fe85063a38af0911674268061cc82eed795a"
 metafile = true
 
 [[files]]
