@@ -1,0 +1,8 @@
+name = "assembled_smg_3.png"
+filename = "assembled_smg_3.png"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/textures/item/weapons3d/assembled_smg_3.png"
+hash-format = "sha1"
+hash = "b9f4976413b6d8ea46817c0e2e87acdf1a8647e2"

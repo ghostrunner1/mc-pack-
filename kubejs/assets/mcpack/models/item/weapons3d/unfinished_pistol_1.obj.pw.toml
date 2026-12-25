@@ -1,0 +1,8 @@
+name = "unfinished_pistol_1.obj"
+filename = "unfinished_pistol_1.obj"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/weapons3d/unfinished_pistol_1.obj"
+hash-format = "sha1"
+hash = "1d81d42ba0050d50ed343cf82c163dfcb6dc7899"

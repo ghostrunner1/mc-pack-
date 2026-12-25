@@ -1,0 +1,8 @@
+name = "assembled_pistol_2.obj"
+filename = "assembled_pistol_2.obj"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/weapons3d/assembled_pistol_2.obj"
+hash-format = "sha1"
+hash = "9dcc9d88e83678a16c7b678cb57b9ff0e064dbb4"

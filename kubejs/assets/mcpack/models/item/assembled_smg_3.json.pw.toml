@@ -1,0 +1,8 @@
+name = "assembled_smg_3.json"
+filename = "assembled_smg_3.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/assembled_smg_3.json"
+hash-format = "sha1"
+hash = "00e643394fc66f8f345760ba96305e4ea3d9e769"

@@ -1,0 +1,8 @@
+name = "assembled_rifle_3.json"
+filename = "assembled_rifle_3.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/assembled_rifle_3.json"
+hash-format = "sha1"
+hash = "36b6471d94f013677a7d908d9e9e615f6bfbb7a9"

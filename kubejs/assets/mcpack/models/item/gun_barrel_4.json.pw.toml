@@ -1,0 +1,8 @@
+name = "gun_barrel_4.json"
+filename = "gun_barrel_4.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/gun_barrel_4.json"
+hash-format = "sha1"
+hash = "4615850168da86e1d4ed36037acfb397ab184a34"

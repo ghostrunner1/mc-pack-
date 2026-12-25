@@ -1,0 +1,8 @@
+name = "receiver_shotgun_2.png"
+filename = "receiver_shotgun_2.png"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/textures/item/weapons3d/receiver_shotgun_2.png"
+hash-format = "sha1"
+hash = "15bb169d68290cc0a197b1ff628cf47651476a97"

@@ -1,0 +1,8 @@
+name = "assembled_shotgun_4.json"
+filename = "assembled_shotgun_4.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/assembled_shotgun_4.json"
+hash-format = "sha1"
+hash = "518f84bbead14420dfaa1ea8595414265c16b893"

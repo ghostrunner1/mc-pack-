@@ -1,0 +1,8 @@
+name = "gun_barrel_2.png"
+filename = "gun_barrel_2.png"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/textures/item/weapons3d/gun_barrel_2.png"
+hash-format = "sha1"
+hash = "3bf73775d1f964737fb9f871d66e0c9e58e5fc7a"

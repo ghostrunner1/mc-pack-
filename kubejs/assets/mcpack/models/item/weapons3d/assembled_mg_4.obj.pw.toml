@@ -1,0 +1,8 @@
+name = "assembled_mg_4.obj"
+filename = "assembled_mg_4.obj"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/weapons3d/assembled_mg_4.obj"
+hash-format = "sha1"
+hash = "8f30bfd5c9e5f2f7f9076eafca5e6d32b4cc9e30"

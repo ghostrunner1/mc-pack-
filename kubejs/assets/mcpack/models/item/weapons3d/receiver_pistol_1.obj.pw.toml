@@ -1,0 +1,8 @@
+name = "receiver_pistol_1.obj"
+filename = "receiver_pistol_1.obj"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/weapons3d/receiver_pistol_1.obj"
+hash-format = "sha1"
+hash = "accd29f1056ecb70894ffcf0f9705d179cc32474"

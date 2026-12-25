@@ -1,0 +1,8 @@
+name = "receiver_sniper_1.png"
+filename = "receiver_sniper_1.png"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/textures/item/weapons3d/receiver_sniper_1.png"
+hash-format = "sha1"
+hash = "fb6c146e61068dab633d19d8db7f4002e3952563"

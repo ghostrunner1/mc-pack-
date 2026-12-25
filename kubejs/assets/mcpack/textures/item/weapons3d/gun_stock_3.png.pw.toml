@@ -1,0 +1,8 @@
+name = "gun_stock_3.png"
+filename = "gun_stock_3.png"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/textures/item/weapons3d/gun_stock_3.png"
+hash-format = "sha1"
+hash = "14c1b7931aa10d9d42153dcfd003318e6a79b37a"

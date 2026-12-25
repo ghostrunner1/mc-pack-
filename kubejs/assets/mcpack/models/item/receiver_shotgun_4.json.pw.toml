@@ -1,0 +1,8 @@
+name = "receiver_shotgun_4.json"
+filename = "receiver_shotgun_4.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/receiver_shotgun_4.json"
+hash-format = "sha1"
+hash = "4d4b4af2cd37561f134ab4f5543195757730d965"

@@ -1,0 +1,8 @@
+name = "receiver_launcher_3.json"
+filename = "receiver_launcher_3.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/receiver_launcher_3.json"
+hash-format = "sha1"
+hash = "ac82c2b24b0639aca9a79899f070deec3a987fad"

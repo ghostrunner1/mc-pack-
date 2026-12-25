@@ -1,0 +1,8 @@
+name = "unfinished_sniper_2.json"
+filename = "unfinished_sniper_2.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/unfinished_sniper_2.json"
+hash-format = "sha1"
+hash = "48f159c550329aa9540671b6e43b24f92fe4cab9"

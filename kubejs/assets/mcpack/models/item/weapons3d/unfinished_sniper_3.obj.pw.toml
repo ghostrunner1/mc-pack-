@@ -1,0 +1,8 @@
+name = "unfinished_sniper_3.obj"
+filename = "unfinished_sniper_3.obj"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/weapons3d/unfinished_sniper_3.obj"
+hash-format = "sha1"
+hash = "4ddd36ed82e129e566f06abcb41e1ff2e2e8274a"
