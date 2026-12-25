@@ -1,0 +1,8 @@
+name = "effortless-1.21.1-4.2.2"
+filename = "effortless-1.21.1-4.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EF68hjiy/versions/ienF5POL/effortless-1.21.1-4.2.2.jar"
+hash-format = "sha1"
+hash = "7ad76ed2d1dad4f1907d1455a2309b33f65e8a96"

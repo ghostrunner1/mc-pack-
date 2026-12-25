@@ -3,6 +3,6 @@ filename = "BSL_v10.1.8.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip"
+url = "https://cdn.modrinth.com/data/Q1vvjJYV/versions/7va59jcf/BSL_v10.1.10.zip"
 hash-format = "sha1"
-hash = "e89818c8827d0131c102fb480c3c3446624db0df"
+hash = "c9e4e5a1b3be923201347335a8e3fbd152b4147e"

@@ -1,0 +1,8 @@
+name = "culturaldelights-1.21.1-0.19.9"
+filename = "culturaldelights-1.21.1-0.19.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YttyNOFA/versions/1KxbKFYC/culturaldelights-1.21.1-0.19.9.jar"
+hash-format = "sha1"
+hash = "f2e221d05bbab579190ff845c427b42210ce6b3b"

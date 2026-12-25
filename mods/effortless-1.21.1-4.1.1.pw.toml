@@ -1,8 +1,0 @@
-name = "effortless-1.21.1-4.1.1"
-filename = "effortless-1.21.1-4.1.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/EF68hjiy/versions/8XnDFStU/effortless-1.21.1-4.1.1.jar"
-hash-format = "sha1"
-hash = "e35e5371fb9d981ea331f0622dcb82d2d56a401b"

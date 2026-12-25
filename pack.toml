@@ -1,12 +1,12 @@
 name = "Create Aeronautics"
 author = "ghostrunner1"
-version = "2.0.0-alpha.84"
+version = "2.0.0-alpha.85"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "01af11d52d30b0ec7a1832ac3355f3e31590655c7b68da25ad812567c277dcfc"
+hash = "d0ff1d2cfe65e5f233756b4430247d02c5ca838c686ae391f9aa5a621bf54ee4"
 
 [versions]
 minecraft = "1.21.1"

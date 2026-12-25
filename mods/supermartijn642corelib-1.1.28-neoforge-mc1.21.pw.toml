@@ -1,8 +1,0 @@
-name = "supermartijn642corelib-1.1.28-neoforge-mc1.21"
-filename = "supermartijn642corelib-1.1.28-neoforge-mc1.21.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/rOUBggPv/versions/64HIDKO1/supermartijn642corelib-1.1.28-neoforge-mc1.21.jar"
-hash-format = "sha1"
-hash = "292529a45b87eb3191196752cb1b9694b634ab57"

@@ -1,0 +1,8 @@
+name = "create-integrated-farming-1.4.5"
+filename = "create-integrated-farming-1.4.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9k1pAsfR/versions/uNiiTscR/create-integrated-farming-1.4.5.jar"
+hash-format = "sha1"
+hash = "480e7b9c344b98c61052a7ffb005dd0a07dde15c"
