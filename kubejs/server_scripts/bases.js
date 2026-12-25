@@ -1,5 +1,5 @@
 // Базы разбойников: гарнизон вместо спавнеров и награда за зачистку.
-// База — постройка Create: Pillagers Arise или ванильный аванпост. Когда игрок подходит, спавнеры в ней
+// База — постройка из BASE_KINDS (Pillagers Arise, ванильный аванпост, замки LTAB, корабли Structures Arise). Когда игрок подходит, спавнеры в ней
 // убираются и один раз появляется гарнизон с капитанами (оружие и броню выдаёт epochs.js: защитники всегда
 // по текущей эпохе). Перебили капитанов и три четверти охраны (в штабе ещё и Генерала, general.js) — база зачищена, участники получают награду.
 // Через BASE_RESPAWN_DAYS база заселяется снова, но чертёж даёт только один раз.
@@ -16,7 +16,16 @@ const BASE_KINDS = {
   'create_pillagers_arise:createpillagerfortgate': ['Застава разбойников', 'large'],
   'create_pillagers_arise:createchinatower': ['Пагода разбойников', 'large'],
   'create_pillagers_arise:createpillagerblimp': ['Дирижабль разбойников', 'large'],
-  'create_pillagers_arise:cathedral_create': ['Собор разбойников', 'hq']
+  'create_pillagers_arise:cathedral_create': ['Собор разбойников', 'hq'],
+  // Чужие постройки, где моды селят своих разбойников: их заменяет наш гарнизон
+  'create_ltab:snow_fort': ['Снежный форт разбойников', 'small'],
+  'create_structures_arise:crimsite_tower': ['Багровая башня разбойников', 'small'],
+  'create_ltab:kings_castle': ['Королевский замок разбойников', 'large'],
+  'create_ltab:thecastle': ['Замок разбойников', 'large'],
+  'create_ltab:pillage': ['Захваченная деревня', 'large'],
+  'create_ltab:oil_rig': ['Нефтяная вышка разбойников', 'large'],
+  'create_structures_arise:pillagersteampunkairship': ['Паровой дирижабль разбойников', 'large'],
+  'create_structures_arise:pillager_boat': ['Корабль разбойников', 'large']
 }
 // guards — рядовых (от, до); spurs — доля от награды за капитана; parts — множитель деталей
 const BASE_TIERS = {
@@ -210,17 +219,19 @@ function baseSpawnGuard(level, pos, key, captain) {
   return level.addFreshEntity(mob)
 }
 
-// Те, кого спавнеры или аванпост успели выпустить до нас: в гарнизон не входят, только путают счёт.
-function baseSweepStrays(level, b) {
+// Местные разбойники (от спавнеров, аванпоста, самой постройки): в гарнизон не входят, только путают счёт.
+// late — база уже заселена: убираем лишь жильцов дальних чанков, которых не было при заселении; патрули не трогаем.
+function baseSweepStrays(level, b, late) {
   level.getEntitiesWithin(AABB.of(b.x0 - 8, b.y0 - 8, b.z0 - 8, b.x1 + 8, b.y1 + 8, b.z1 + 8)).forEach(e => {
     if (!/^minecraft:(pillager|evoker|vindicator|vex)$/.test(String(e.type))) return
-    if (e.persistentData.getString('mcpackBase') || e.isPersistenceRequired() || e.hasCustomName()) return
+    if (e.persistentData.getString('mcpackBase') || e.hasCustomName()) return
+    if (late && !e.isPersistenceRequired()) return
     e.discard()
   })
 }
 
 function baseSettle(level, b, st, spawners) {
-  baseSweepStrays(level, b)
+  baseSweepStrays(level, b, false)
   var tier = BASE_TIERS[BASE_KINDS[b.id][1]]
   var anchors = baseAnchors(level, b, spawners)
   var guards = tier.guards[0] + Math.floor(Math.random() * (tier.guards[1] - tier.guards[0] + 1))
@@ -281,6 +292,8 @@ function baseVisit(level, player, b) {
     st.putString('state', 'new')
   }
   if (st.getString('state') === 'new') {
+    // Кто-то уже живёт здесь — гарнизон ему на голову не сажаем
+    if (baseHasHome(server, b)) return
     if (!baseSettle(level, b, st, spawners)) return
     var left = baseLeft(st)
     server.players.forEach(p => {
@@ -288,6 +301,7 @@ function baseVisit(level, player, b) {
     })
     return
   }
+  baseSweepStrays(level, b, true)
   // Штаб заняли ещё до эпохи Генерала и не добили — он приходит туда позже
   generalArrive(level, b, st, null)
   generalWatch(level, b, st)
@@ -295,9 +309,12 @@ function baseVisit(level, player, b) {
   if (baseDistance(b, player) <= 16) player.displayClientMessage(Text.gold(name + ': ' + (l.general ? 'Генерал жив, ' : '') + 'капитанов ' + l.captains + ', охраны ещё ' + Math.max(l.kills, l.captains)), true)
 }
 
-function baseRandomGun(epoch) {
-  var pool = global.mcpackWeapons.guns.filter(g => g[0] === Math.max(1, epoch))
-  return pool[Math.floor(Math.random() * pool.length)][2]
+// Разные пушки эпохи, без повторов
+function baseRandomGuns(epoch, count) {
+  var pool = global.mcpackWeapons.guns.filter(g => g[0] === Math.max(1, epoch)).map(g => g[2])
+  var out = []
+  while (out.length < count && pool.length > 0) out.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0])
+  return out
 }
 
 function baseGiveAmmo(player, gun, count) {
@@ -332,8 +349,7 @@ function baseClear(level, b, killer) {
   if (team.length === 0) return
   var spurs = ECO_BOUNTY[Math.max(0, Math.min(5, server.persistentData.getInt('epoch')))] * tier.spurs
   if (!first && epoch >= 1) spurs = Math.floor(spurs / 2)
-  var guns = []
-  for (var i = 0; i < tier.blueprints; i++) guns.push(baseRandomGun(epoch))
+  var guns = baseRandomGuns(epoch, tier.blueprints)
   var owner = killer && !killer.isFake() ? killer : team[0]
   if (first) {
     given.putBoolean(b.key, true)
@@ -390,13 +406,15 @@ EntityEvents.death('minecraft:pillager', event => {
   if (b) baseClear(event.level, b, event.source.player)
 })
 
-// Ванильный аванпост сам бесконечно плодит разбойников: их заменяет гарнизон.
-EntityEvents.checkSpawn('minecraft:pillager', event => {
+// Аванпост и замки сами бесконечно плодят разбойников: их заменяет гарнизон.
+function baseNoNatural(event) {
   if (String(event.type) !== 'NATURAL') return
   var hit = false
   basesInChunk(event.level, Math.floor(event.x / 16), Math.floor(event.z / 16)).forEach(() => { hit = true })
   if (hit) event.cancel()
-})
+}
+EntityEvents.checkSpawn('minecraft:pillager', event => baseNoNatural(event))
+EntityEvents.checkSpawn('minecraft:vindicator', event => baseNoNatural(event))
 
 function baseCommand(ctx, action) {
   try {

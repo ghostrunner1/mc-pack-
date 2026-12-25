@@ -39,7 +39,7 @@ hash = "4caceece5c0613afb9417209d643579ceb7130d5b07c9aff21b6f2250dc3a19d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "334152c859f4e8212201c86f7335c3e0b67f5e90c3ac62db2c4d34da70014298"
+hash = "2ef00ca6add74a9833ae1f5d8d9192e51490a77669b4ebc577a595c6d1e3cde6"
 
 [[files]]
 file = "config/graveyard.json5"
@@ -739,7 +739,7 @@ hash = "720b68e071fc82910589339f505654773a1803a9ec5556063d1069211496a438"
 
 [[files]]
 file = "kubejs/server_scripts/bases.js"
-hash = "80d30823dce438079272c8b2bfd1a09040813a7b170df64d978e74232a405616"
+hash = "ad0f23e234878613e960965420836c1f4922c44b9abc3b54f1f8ba36624daec5"
 
 [[files]]
 file = "kubejs/server_scripts/blueprints.js"
@@ -788,6 +788,10 @@ hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 [[files]]
 file = "kubejs/server_scripts/quests.js"
 hash = "716d4f935680d605438c495a39e164573afc116b9b316ef4e31fe6fcc4a46c4d"
+
+[[files]]
+file = "kubejs/server_scripts/raider_damage.js"
+hash = "05863f13708458080c4f62d61f32d323b39da348e863d6d3274ffde47c224ada"
 
 [[files]]
 file = "kubejs/server_scripts/silt_dirt.js"
