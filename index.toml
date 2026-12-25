@@ -1756,7 +1756,7 @@ hash = "a350c57ec3e612febbee6554e7ec56b41e99cfd722decdd3a3505db28b05d5a4"
 
 [[files]]
 file = "kubejs/data/veinminer_enchantment/function/veinminer/use.mcfunction"
-hash = "dc6484ddb35b6185aa1ccd24c53316ba0bbd69120833567fe718f11254bb603a"
+hash = "4174f9c447ce000fbe8d7046a75c7b11e73b2bfbb6f13b52833c8de19fc20517"
 
 [[files]]
 file = "kubejs/server_scripts/armor.js"
@@ -1788,7 +1788,7 @@ hash = "bc0664f0edf24ee3bd7cd481bc27988da5d8163c61ac033cfa09682003b1c46e"
 
 [[files]]
 file = "kubejs/server_scripts/enchantments_ores.js"
-hash = "dd7ef07c9c796c584e071e8ff0d45fa131a4329e588f6510fd41ae6eeb1f434f"
+hash = "ca3ad577f3bae6567fa0058ddd60cb0c9e115f410048f29bbce2cab8905efc41"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
