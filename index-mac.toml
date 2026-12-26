@@ -2422,6 +2422,42 @@ file = "kubejs/data/naturalist/neoforge/biome_modifier/remove_forest_pigs.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
+file = "kubejs/data/null_presence/function/features/chilled_lights_try.mcfunction"
+hash = "0f1e010aa0da3b9bb32ac95bb056cbcc8e5f18b79d25117e6993b722f43c6f7c"
+
+[[files]]
+file = "kubejs/data/null_presence/function/features/light_interference.mcfunction"
+hash = "7ed4db718c72f063c618d174b698e29ffa905e089d26f48c6590430fbba83888"
+
+[[files]]
+file = "kubejs/data/null_presence/function/features/mark_passage.mcfunction"
+hash = "cdb9cede227e938a9072d06c8a0bb7f45cbc3bde12797825816f7013b8660a08"
+
+[[files]]
+file = "kubejs/data/null_presence/function/features/redstone_trace_place.mcfunction"
+hash = "7ed4db718c72f063c618d174b698e29ffa905e089d26f48c6590430fbba83888"
+
+[[files]]
+file = "kubejs/data/null_presence/function/features/redstone_trail_torch.mcfunction"
+hash = "7ed4db718c72f063c618d174b698e29ffa905e089d26f48c6590430fbba83888"
+
+[[files]]
+file = "kubejs/data/null_presence/function/features/remnants/black_marker.mcfunction"
+hash = "7ed4db718c72f063c618d174b698e29ffa905e089d26f48c6590430fbba83888"
+
+[[files]]
+file = "kubejs/data/null_presence/function/features/remnants/debug_marker.mcfunction"
+hash = "7ed4db718c72f063c618d174b698e29ffa905e089d26f48c6590430fbba83888"
+
+[[files]]
+file = "kubejs/data/null_presence/function/features/remnants/redstone_shrine.mcfunction"
+hash = "7ed4db718c72f063c618d174b698e29ffa905e089d26f48c6590430fbba83888"
+
+[[files]]
+file = "kubejs/data/null_presence/function/features/remnants/watcher_frame.mcfunction"
+hash = "7ed4db718c72f063c618d174b698e29ffa905e089d26f48c6590430fbba83888"
+
+[[files]]
 file = "kubejs/data/smelting_enchantment/function/player/use_pickaxe.mcfunction"
 hash = "92967fb4f956f19af4eb81c7c5cab94fe486b7636d4313cb922dcd922738983c"
 

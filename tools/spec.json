@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test15",
+ "version": "2.0.0-alpha.90-test16",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4379,6 +4379,51 @@
   {
    "path": "config/ftbquests/quests/lang/ru_ru.snbt",
    "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/chilled_lights_try.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/chilled_lights_try.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/light_interference.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/light_interference.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/mark_passage.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/mark_passage.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/redstone_trace_place.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/redstone_trace_place.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/redstone_trail_torch.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/redstone_trail_torch.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/remnants/black_marker.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/remnants/black_marker.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/remnants/debug_marker.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/remnants/debug_marker.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/remnants/redstone_shrine.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/remnants/redstone_shrine.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/remnants/watcher_frame.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/remnants/watcher_frame.mcfunction",
    "side": "both"
   }
  ]
