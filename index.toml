@@ -2388,6 +2388,14 @@ file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
 [[files]]
+file = "kubejs/data/mcpack/lithostitched/biome_injector/vampire_forest.json"
+hash = "18fb05049c202e8d4cd46a6c1f0b22e949de1b61d18d7ec15063535ff4160b1b"
+
+[[files]]
+file = "kubejs/data/mcpack/lithostitched/fast_noise_config/vampire_cells.json"
+hash = "42a28759d17f06ea73cb6fe3de0a36d992f84f76bfda51beefe0e9cad9b2f07f"
+
+[[files]]
 file = "kubejs/data/mcpack/neoforge/biome_modifier/more_farm_animals.json"
 hash = "2b29de0915a00358eca35fe67b3283792a49df1c40971e7cd7ebed352522a62c"
 
@@ -2402,6 +2410,10 @@ hash = "d274039576dac10e911719df644d89b68a8d504991ebb36f059743c4418bec44"
 [[files]]
 file = "kubejs/data/mcpack/tags/worldgen/structure/raider_hq.json"
 hash = "d87e384ea58d1a81aaa5e1ea0922cb7a0244ec3cf1dfc65f15b4c3cc43c95773"
+
+[[files]]
+file = "kubejs/data/mcpack/worldgen/density_function/vampire_cells.json"
+hash = "b15f8e4390554c3a17a7f1bfd78c986f7a9b1d871af6f13d5b42d06411914ca0"
 
 [[files]]
 file = "kubejs/data/naturalist/neoforge/biome_modifier/remove_farm_animals_savanna.json"

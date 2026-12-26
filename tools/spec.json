@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test20",
+ "version": "2.0.0-alpha.90-test21",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -3587,6 +3587,21 @@
   {
    "path": "config/vampirism-balance.toml",
    "local": "repo:config/vampirism-balance.toml",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/lithostitched/biome_injector/vampire_forest.json",
+   "local": "repo:kubejs/data/mcpack/lithostitched/biome_injector/vampire_forest.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/lithostitched/fast_noise_config/vampire_cells.json",
+   "local": "repo:kubejs/data/mcpack/lithostitched/fast_noise_config/vampire_cells.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/worldgen/density_function/vampire_cells.json",
+   "local": "repo:kubejs/data/mcpack/worldgen/density_function/vampire_cells.json",
    "side": "both"
   },
   {
