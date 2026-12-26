@@ -101,7 +101,10 @@ ServerEvents.generateData('after_mods', event => {
   event.json('neoforge:loot_modifiers/global_loot_modifiers', { replace: false, entries: ['mcpack:epoch_chests'] })
   event.json('mcpack:loot_modifiers/epoch_chests', {
     type: 'mcpack_fixes:epoch_chests', conditions: [], junk_keep: LOOT_JUNK_KEEP, cell: LOOT_CELL, decay: LOOT_DECAY, tiers: LOOT_TIERS,
-    gates: [{ match: '^minecraft:chests/bastion_', home: 'minecraft:the_nether', epoch: LOOT_NETHERITE_EPOCH, tag: 'mcpack:loot_netherite' }]
+    gates: [
+      { match: '^minecraft:chests/bastion_|^vampirism:', home: 'minecraft:the_nether', epoch: LOOT_NETHERITE_EPOCH, tag: 'mcpack:loot_netherite' },
+      { match: '^vampirism:', home: 'minecraft:the_nether', epoch: LOOT_NETHERITE_EPOCH, tag: 'mcpack:loot_hunter_top' }
+    ]
   })
   for (var id in LOOT_POOLS) {
     event.json('mcpack:loot_table/epoch/' + id, { type: 'minecraft:chest', pools: [{ rolls: 1, entries: LOOT_POOLS[id].map(e => lootEntry(e)) }] })
@@ -111,5 +114,6 @@ ServerEvents.generateData('after_mods', event => {
 ServerEvents.tags('item', event => {
   event.add('mcpack:loot_junk', LOOT_JUNK)
   event.add('mcpack:loot_netherite', LOOT_NETHERITE)
+  event.add('mcpack:loot_hunter_top', /^vampirism:(hunter_coat|armor_of_swiftness|hunter_axe|heart_seeker|heart_striker).*_ultimate$/)
   for (var epoch in LOOT_GATE) event.add('mcpack:epoch_gate/' + epoch, LOOT_GATE[epoch])
 })

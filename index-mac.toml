@@ -1846,7 +1846,7 @@ hash = "fc80cbcacd2be0c51cec57e7b632df3dec7be70a85fbf530ac8af61eb03e3855"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
-hash = "4397c2a287c2114a2fd2f1fc3dbd0ba3944c9e43a5d2aff41ce6c5987b264f57"
+hash = "2ea514d07cba01e6f2c48d8925fc5aa1be2e7508aa61c59b04bcbdb71c8a3042"
 
 [[files]]
 file = "kubejs/server_scripts/magic.js"
