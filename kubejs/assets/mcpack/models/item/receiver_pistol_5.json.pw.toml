@@ -5,4 +5,4 @@ side = "client"
 [download]
 url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/receiver_pistol_5.json"
 hash-format = "sha1"
-hash = "38de2aca125b8e1cb3b4975e324578bfda09f488"
+hash = "b224483ff244b9e9f0c06ba809e7859d7c882312"

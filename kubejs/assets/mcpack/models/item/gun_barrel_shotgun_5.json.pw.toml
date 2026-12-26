@@ -1,0 +1,8 @@
+name = "gun_barrel_shotgun_5.json"
+filename = "gun_barrel_shotgun_5.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/gun_barrel_shotgun_5.json"
+hash-format = "sha1"
+hash = "1fe80a880e164a00a8ab8c9eb3b1f1cea388c4f5"

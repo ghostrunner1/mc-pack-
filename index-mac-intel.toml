@@ -174,7 +174,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/assembled_pistol_5.json.pw.toml"
-hash = "8287fa5e0117ebbb76da421d12fd5cd0f0e8b8d44903ac8e0eac87cace7d6ad0"
+hash = "fd96b5bf23e130b56065a6f6b2e03025abd375b28e03b5bc82d10f384ba667cf"
 metafile = true
 
 [[files]]
@@ -194,7 +194,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/assembled_rifle_5.json.pw.toml"
-hash = "afdf8dec407a8ad310b010aeed3a73126034061016d3cb1483a5c55af1286521"
+hash = "90a5cdc8edcb4a10549b04adffd3661b3e41b5c781270ce9521c08667d15974a"
 metafile = true
 
 [[files]]
@@ -214,7 +214,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/assembled_shotgun_5.json.pw.toml"
-hash = "aa285170ab597c12d80acd273bb7bd7a7b69b92867c399ce57edaa181cec1308"
+hash = "51aa3b41ebeb34b99abc16bd1ff98ad6d54904b7bce9056f706252c7172f8b13"
 metafile = true
 
 [[files]]
@@ -229,7 +229,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/assembled_smg_5.json.pw.toml"
-hash = "7f495871a3453a1a4af99f72bce798d95adff8db33e9ea2a53c5340c8fdefa36"
+hash = "f03b99ad61fda999498492f55809390a5a82c411431af6e2b88d58303200149e"
 metafile = true
 
 [[files]]
@@ -254,7 +254,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/assembled_sniper_5.json.pw.toml"
-hash = "d17a06b49392f82c92437f6413199886a1aad121c6320feebec738e01d2e77c5"
+hash = "13ce7a8be6732666687cc990ade00f383e67e0d2fc6b316c32f4bceef48089f7"
 metafile = true
 
 [[files]]
@@ -290,8 +290,28 @@ hash = "159694036741aaf849547e2da0c03b85a7c41b08a3d908b31c2f5d1d416196b8"
 metafile = true
 
 [[files]]
-file = "kubejs/assets/mcpack/models/item/gun_barrel_5.json.pw.toml"
-hash = "2c18446244110950643664a181b4fbb16e7849f26344fe8362bb5b7de35fd797"
+file = "kubejs/assets/mcpack/models/item/gun_barrel_pistol_5.json.pw.toml"
+hash = "a1861504050a57cb275a994817487420ea0fbb13be5da2d007831ceef027a8ef"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/gun_barrel_rifle_5.json.pw.toml"
+hash = "cabd5c4ef9f0a05651763588a9c3cb58f3b0d2f4f8ec8e78ea11af8f5b3d7ada"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/gun_barrel_shotgun_5.json.pw.toml"
+hash = "3428589c08c9baee83d3783ced56a6d9221adc3e1e63bf5d3dc9796ce47e7b29"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/gun_barrel_smg_5.json.pw.toml"
+hash = "0ca17972c97e3a7172e7f8d61755e2f3b2c389c09b16bbafe654a6e308bdbc1d"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/gun_barrel_sniper_5.json.pw.toml"
+hash = "8b24a97cc8480178f3d25bea24abaa43fd53f8123dd85da50d2cef96439f545d"
 metafile = true
 
 [[files]]
@@ -315,8 +335,23 @@ hash = "ba5bb0d6a77fd5e01cbb8ab6830b3ef6cd6c449d726c512670bf46b8aeed99ec"
 metafile = true
 
 [[files]]
-file = "kubejs/assets/mcpack/models/item/gun_stock_5.json.pw.toml"
-hash = "d7053fdcf3739e9d2f4f8720d78f502e73b706aab15add91d069e4fb49199735"
+file = "kubejs/assets/mcpack/models/item/gun_stock_rifle_5.json.pw.toml"
+hash = "d48c1cbc2b2d87e1b10596081d14da739908c8ad6b3a80afd841a4bbe98089dc"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/gun_stock_shotgun_5.json.pw.toml"
+hash = "ead7764026f1d4600d4f317812a274765005a126c94974bab472156730b4419e"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/gun_stock_smg_5.json.pw.toml"
+hash = "a72efe84443d70915596a7df1f9b2885349f3a0652bca8d156c3d0f250b16044"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/gun_stock_sniper_5.json.pw.toml"
+hash = "9151be1e8c8f10a81598cd6912d31a3761cdf778a353e263c14afd1c6323b700"
 metafile = true
 
 [[files]]
@@ -361,7 +396,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/receiver_pistol_5.json.pw.toml"
-hash = "35ecb0758c74a3c0d886712aebbaee7a7d74a9b23f68fde443893277736dede2"
+hash = "b6deac2ce8c448e1ee4f1d795621e6d420eb49d9c6f2b2be5540027cf90fbcf0"
 metafile = true
 
 [[files]]
@@ -381,7 +416,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/receiver_rifle_5.json.pw.toml"
-hash = "c5b969b76b2ad6c9a112c3dca746f95d57b2cd19c7160f0e59e35619dbcaff4e"
+hash = "bbae576736651aee8d08ac342b33ed7d150a33018813ae1cc59972eecda26a6a"
 metafile = true
 
 [[files]]
@@ -401,7 +436,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/receiver_shotgun_5.json.pw.toml"
-hash = "c988211397f9a771cb01055e3a7e1544ebc66088cdbe6e859fa2f8c3d72ea5f9"
+hash = "6faad5eacd23b036be52be644e4117a6f257c9868da41ca73e71ea12a07bd1c4"
 metafile = true
 
 [[files]]
@@ -416,7 +451,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/receiver_smg_5.json.pw.toml"
-hash = "7058cbdde06ae328bc72b915bb0e304c50d69028bba053ae4262c48f508bb693"
+hash = "30f07444064e8245aa781fafcac19bcebfda1e77c56dc5845c7dddf6f66fb5dc"
 metafile = true
 
 [[files]]
@@ -441,7 +476,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/receiver_sniper_5.json.pw.toml"
-hash = "996998d4466362ed6493b015de7c3200cd4cd00305cb0f9ba05b01d03d273ba7"
+hash = "e2b35c2505cc2f01dedb1a3f934f059e591bb356e739cf41654ac5b444c27d73"
 metafile = true
 
 [[files]]
@@ -486,7 +521,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/unfinished_pistol_5.json.pw.toml"
-hash = "4de922faa3c8b21f67e836c3059b1734c6ae3b698f5b474852d583b551a1d5f3"
+hash = "0173f9442eb1f89a9aa02b2c1a59f744bc650a3349b260c0e0bcdb85e875d1cc"
 metafile = true
 
 [[files]]
@@ -506,7 +541,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/unfinished_rifle_5.json.pw.toml"
-hash = "eabde628c5155555f56af1434bcd4c7829b075b83b5519ab255bf94fb4fd9c76"
+hash = "738e3fc8d2d053701fd4e2f387d8a19e04bb76c8917f209a61a6557ebe4fe1ca"
 metafile = true
 
 [[files]]
@@ -526,7 +561,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/unfinished_shotgun_5.json.pw.toml"
-hash = "6ee27d7bd464f9c05bf487d97a0e984bf0d015eb36679728087e30ee6dc3ce80"
+hash = "2ab98e032e51f935474cd316823420710cdb4cff7c1657de9daf5d7a6b4c26f9"
 metafile = true
 
 [[files]]
@@ -541,7 +576,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/unfinished_smg_5.json.pw.toml"
-hash = "6e63eea8e7db14908d20e831cb894a8cea4a6000affc67a01b7edcd230156c30"
+hash = "90f0d3112e4f4d62fba33b879031b4cf5c0c818e8ff6ffb56e44633107e983a5"
 metafile = true
 
 [[files]]
@@ -566,7 +601,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/models/item/unfinished_sniper_5.json.pw.toml"
-hash = "51f728ea2df7968971232a5aebe0cd7f9e1cce4c0174f9f14f1ecd1a79ce26fa"
+hash = "4c8ead8c5147a59a4e00e72b93896354c74ca9df28d8e8aa77e6e7fcf28ff1da"
 metafile = true
 
 [[files]]
@@ -610,6 +645,11 @@ hash = "facb1dd0a40c0a8d69a977f74a15cc8d194431034ce6c6b8a18c9a5e49ec12ef"
 metafile = true
 
 [[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/assembled_pistol_5.obj.pw.toml"
+hash = "dbd4aa782d56cb43764ea3744924c2153632102bf5ee0e9a29987b5511a138c1"
+metafile = true
+
+[[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/assembled_rifle_2.obj.pw.toml"
 hash = "43e74b39d49e28687a8e57c278103a632b7f295bf39c524c560754669787448e"
 metafile = true
@@ -622,6 +662,11 @@ metafile = true
 [[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/assembled_rifle_4.obj.pw.toml"
 hash = "d1bc5b3b0ef95273d146745e188e1d70c1e4f757ea536e8461a1ff78f9e26997"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/assembled_rifle_5.obj.pw.toml"
+hash = "efdd9d18dc9d38bff61606c48bbe24e37a936b07d92e67ad76c8ea44508f6f4b"
 metafile = true
 
 [[files]]
@@ -640,6 +685,11 @@ hash = "cd514813002c91f357a004c9b2cf83133aa2d294cb56007593c01fb775e22878"
 metafile = true
 
 [[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/assembled_shotgun_5.obj.pw.toml"
+hash = "ee4df74172af06664328a6207d2c075ec0bc97f1f0753b3bb6f836e46edf2466"
+metafile = true
+
+[[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/assembled_smg_2.obj.pw.toml"
 hash = "f1606afe5a09dee94be740a85e0de0223cb7eaf0e447b6977da289d54b8b54ea"
 metafile = true
@@ -647,6 +697,11 @@ metafile = true
 [[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/assembled_smg_3.obj.pw.toml"
 hash = "b0b7e3069934b0661f752a7a89143313c150e760e10fce7e37a39d905149fc1a"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/assembled_smg_5.obj.pw.toml"
+hash = "fb6fbaeea658e149ece922198d39684f1c5128f0f17960c903892d2abb774df8"
 metafile = true
 
 [[files]]
@@ -667,6 +722,11 @@ metafile = true
 [[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/assembled_sniper_4.obj.pw.toml"
 hash = "c2cdeeaf00e022f4f0711385f1045715462310b5dc2a01a4453444a3ed2d4d7e"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/assembled_sniper_5.obj.pw.toml"
+hash = "3ff77a6480125e6a8f2ddea42db211fe3a5c24e9c35ad87fa757f8dac10188ac"
 metafile = true
 
 [[files]]
@@ -695,6 +755,31 @@ hash = "86807c80aa29006c78d6f5f69a12f817fb2efb4ecff8d874d4724d209253764d"
 metafile = true
 
 [[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/gun_barrel_pistol_5.obj.pw.toml"
+hash = "8907d7e840983ca18112b530031696552393fc01b9d81f94f2186d655e0d4592"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/gun_barrel_rifle_5.obj.pw.toml"
+hash = "48515d0a7a9e5ae5e06f25140e0956a7044ec922fb3de19e31f02ac5d28a2584"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/gun_barrel_shotgun_5.obj.pw.toml"
+hash = "3901cec1e670cf8dde064b81e1f8b830ac0d03051e017a36088c8cb5c02e6ba1"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/gun_barrel_smg_5.obj.pw.toml"
+hash = "41d2400b3781fc5cf43e85a3b33f366bd5ae6aefe45633ee1dc2a0d670404d29"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/gun_barrel_sniper_5.obj.pw.toml"
+hash = "afa7b0a43c018a858ab661d3d658664babcb8ae28998b897348c85b3ffd7a3bb"
+metafile = true
+
+[[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/gun_stock_1.obj.pw.toml"
 hash = "759d724a2b77e5fe0e954d73910db37d37c6d4ec9a7a596b1fd39d54e0cd61fe"
 metafile = true
@@ -712,6 +797,26 @@ metafile = true
 [[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/gun_stock_4.obj.pw.toml"
 hash = "4e3ed48e6a09c1fe2684a17c454699e90d87e3350cfd3a96e37b259d6ae52efb"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/gun_stock_rifle_5.obj.pw.toml"
+hash = "36dd90ecafe6bc37fd5acbe0bc119a9b1b0bcb6c8a0f0d288051053af7972124"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/gun_stock_shotgun_5.obj.pw.toml"
+hash = "3dfb85249cb21b65d49d52256c6579c148254b78ce008dd5b3bd7fe76d09a720"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/gun_stock_smg_5.obj.pw.toml"
+hash = "cfa07c2715fc4a31a74060a0f3be4fde10fcbe9c64a9032c9cd650942d37ca4d"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/gun_stock_sniper_5.obj.pw.toml"
+hash = "2cf932c9e7e69276ef49c0f3157bb45bf13c937e2a19aa303e94dca56b9ed77b"
 metafile = true
 
 [[files]]
@@ -755,6 +860,11 @@ hash = "5f0e155794795a1173ef33ea88306f9fd9dce97167b39ed542daae1d060c56be"
 metafile = true
 
 [[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/receiver_pistol_5.obj.pw.toml"
+hash = "c278f3260ce0bd8707fa3f889dcf08d9d44599ee58c611da392defa55c587a71"
+metafile = true
+
+[[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/receiver_rifle_2.obj.pw.toml"
 hash = "0c3a99eed1c6ea2a7bb63301809360b15ab6e11a0cf11a4998adc49fff2cb747"
 metafile = true
@@ -767,6 +877,11 @@ metafile = true
 [[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/receiver_rifle_4.obj.pw.toml"
 hash = "12e2394865427ec9a808b2e913a3fc8285e8b1bab21fcd0218f0c3a30d671bd9"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/receiver_rifle_5.obj.pw.toml"
+hash = "d701d4952d4bfb9543e26e26bee250305f38206eb64579cb49624dc3380ddde1"
 metafile = true
 
 [[files]]
@@ -785,6 +900,11 @@ hash = "967e461168142760cea98240edd2ca4e6af2e934a524fbc12446fa9db7a38cc6"
 metafile = true
 
 [[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/receiver_shotgun_5.obj.pw.toml"
+hash = "80ea547c4b10a7cb3c9a0bb4fe7b4fd0dce1009d850248cb510722e4464490c8"
+metafile = true
+
+[[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/receiver_smg_2.obj.pw.toml"
 hash = "1fd24608a8b86a0250a9319a0573cf2da0d8e62c258bb7e196d83100ea223b1d"
 metafile = true
@@ -792,6 +912,11 @@ metafile = true
 [[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/receiver_smg_3.obj.pw.toml"
 hash = "b1f81cf17c919185911b3d9fae3eeee53b8d830c88ce1dd370a62ae6701c80a1"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/receiver_smg_5.obj.pw.toml"
+hash = "090ec4ae5828e9816f4ef9a827f1565b1dd9ebfc47c56461b2df1f1b732fceac"
 metafile = true
 
 [[files]]
@@ -812,6 +937,11 @@ metafile = true
 [[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/receiver_sniper_4.obj.pw.toml"
 hash = "a9ff30e553fb140b635fc57011eee45e520459c33ac638cad6be2514a8732eb1"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/receiver_sniper_5.obj.pw.toml"
+hash = "da221d5c2cdcddd6d02aa54d845bec6d0239ab53646fd49bd84e5307a5604e75"
 metafile = true
 
 [[files]]
@@ -855,6 +985,11 @@ hash = "c246613875589ef140ecace398078cedb6f9c62db5fcc1f40eba9cdb92b5f977"
 metafile = true
 
 [[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/unfinished_pistol_5.obj.pw.toml"
+hash = "c517b24c155e653be0eb02b72469491c957e3c7b97a7264dad10a2b8cf7c00ad"
+metafile = true
+
+[[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/unfinished_rifle_2.obj.pw.toml"
 hash = "d55791164fca30c0d6e0173e6cf37dd9f07411c6056d082561dbad59cfd8e238"
 metafile = true
@@ -867,6 +1002,11 @@ metafile = true
 [[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/unfinished_rifle_4.obj.pw.toml"
 hash = "b8e6008312cb04896cc09496b573f15eba3b6542366ec657f582fd3719e03e51"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/unfinished_rifle_5.obj.pw.toml"
+hash = "d12fee033a5da6ececd9c298f01586e4ea43b3a65af023f12ea6268489d51fea"
 metafile = true
 
 [[files]]
@@ -885,6 +1025,11 @@ hash = "d677ad0aad9b7bf78b922dcdf8c718146c49b83b9299b583e96663e5be61aadd"
 metafile = true
 
 [[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/unfinished_shotgun_5.obj.pw.toml"
+hash = "71aaa2431d879f1f9fd5a24cd30967034555176bd64eab0a1e0a167fba17ec12"
+metafile = true
+
+[[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/unfinished_smg_2.obj.pw.toml"
 hash = "9b43447f448b20fb8be1eba09ad319545047ce9fe47306a713ebaa853c04213d"
 metafile = true
@@ -892,6 +1037,11 @@ metafile = true
 [[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/unfinished_smg_3.obj.pw.toml"
 hash = "f9ca98c9ddcc1e10d41b74700778d4b495ada6fbf45c272f71248ec1ac0ac9d5"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/unfinished_smg_5.obj.pw.toml"
+hash = "157743c2de217ae6746cc558ed93ee0a1dfb37939dc8c0e652a760f80b3d1956"
 metafile = true
 
 [[files]]
@@ -912,6 +1062,11 @@ metafile = true
 [[files]]
 file = "kubejs/assets/mcpack/models/item/weapons3d/unfinished_sniper_4.obj.pw.toml"
 hash = "105ff61c9ad40e204835e176be8d41b77d8e1091b389a161c09cda3025e9bfb9"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/models/item/weapons3d/unfinished_sniper_5.obj.pw.toml"
+hash = "57ee2e31da8b1d3c2f9b5ba49eb0dafbb4635b934d03d50afaf79b3961da480a"
 metafile = true
 
 [[files]]
@@ -1020,7 +1175,7 @@ hash = "97a34f9c0228c85bf4501a79d53f53245f32f6e0b7186ec108999877a9062010"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_pistol_5.png"
-hash = "616d520805106fcde7e6cae8e4a9d0303537ba8fb7137d034725482832ebd65f"
+hash = "5043899ed8eb8ce6ca3798e27ea70a1e162a486cb7bac557a1e68dd62abc2b20"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_rifle_2.png"
@@ -1036,7 +1191,7 @@ hash = "86c910258b66abd7dc38c064139fe5f08f21dc6c3d11727847f505c2d237a71d"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_rifle_5.png"
-hash = "3caa859d51d998f812d82027d7dbc8b5abdc8f8f0584b15fcd35d61e5e835443"
+hash = "c360b0d5d0c353e1546d4c4a220e24a84f578691dc49a2f710bad57a87d2d82b"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_shotgun_1.png"
@@ -1052,7 +1207,7 @@ hash = "eae3e774d2616d4a8a6ed798bc01c06d2c15034e7118faa6046f15fa7c7ae7ce"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_shotgun_5.png"
-hash = "d1608fb49385c3e6e6a2279dfad0fff98ff037f1cd0f5876a8e1cc6a98b2586a"
+hash = "5fdb3633be611c3f481aea96fe9da587628f99832c85748625d0b58deec648bc"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_smg_2.png"
@@ -1064,7 +1219,7 @@ hash = "8c8371df2eda7ea10cd89ee514b6e0985cfb6a3415a128ec5ce4766b6caf1c0d"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_smg_5.png"
-hash = "3d006b448637b2810c8d6efb54cfdeb047343f0154f55415dd4e5a85179249c4"
+hash = "df59d9d9e70aedf416ac936e48d7f97ae879dee181db4726a806feb0ee1459df"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_sniper_1.png"
@@ -1084,7 +1239,7 @@ hash = "1362a897e02c6035f2bef73281931159b2d9c9decd4da078364ebc1977179729"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/assembled_sniper_5.png"
-hash = "c4379e6d31ab589083751edfad5b5cab6c1c2fd48e18ed366bd7bd77152bb33c"
+hash = "c861d5ac5916183aa8716c1b25937e88c02a3d4d1e626e4cfac4bb319e79bb74"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_launcher_3.png"
@@ -1120,11 +1275,11 @@ hash = "7b08d95e852c5a8a2f80bd8f70c65731aadacb6d7b8d1478449b2f275ab5a379"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_pistol_5.png"
-hash = "75ec52fb72b35730cf3d8fc16fdc5b6d07dcef650f2d44ca110d2d0e88b89cba"
+hash = "337fd4650eadf5cf16472dc97fcbc46b71b3ac8e68a6a4277534a77c891897a1"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_pistol_legend.png"
-hash = "8fb471e9ba64d172d04a3846caf1d1439255dfd3bbbdb55e3f7a3f6b621cda71"
+hash = "a46bb02e83617b447f67d2b697ceb9aa168b707b4df75138179c8c64e803e911"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_rifle_2.png"
@@ -1140,11 +1295,11 @@ hash = "c9e103fe94e8e406a82726bc37e333bdedfa542d669287cef5c2c694ac8f0368"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_rifle_5.png"
-hash = "12a00ed2ee233e5f8594d9912470df244094588609f6646c2470be1615d08230"
+hash = "c4b6085c0d313326ccaad2cbb274e75c7fa693c7938741f5785797c5e1c228b7"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_rifle_legend.png"
-hash = "daca6d5d7760a937379a557d540ba232e56348054d71c38b5dab80fd23e60d0d"
+hash = "a52c3b95464444604b48ff8e6a443429f019939c34236065cbe1ff537e7204fd"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_shotgun_1.png"
@@ -1160,11 +1315,11 @@ hash = "6da8891dda7440aed3d61dd4ecc0c724718ead3bc57be97360e64f07f31074f7"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_shotgun_5.png"
-hash = "419b446a1b3ba5a31bd1d9cbf0be1d1b15a4eb45a9040c5283e78c21787ad330"
+hash = "b512f46af854a5d695766177452cef5eedc54cf17c8ce8c192da7965511fa441"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_shotgun_legend.png"
-hash = "4d5abea3dcd5525b30a39060c7786810599103be8573031cf5c1d4c1b41045fb"
+hash = "d54570cc49b2f023af7fc39b35fed7de7dfcf75f9207913e8e94355b1e13ec3f"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_smg_2.png"
@@ -1176,11 +1331,11 @@ hash = "a903af2c6fdd656e452e7832878caa9b8461ae7bfcfe17fe4f65f0d64ed2ff6e"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_smg_5.png"
-hash = "1c13113e9a9a9de00dfd38324dc3aa500d9fc3bd7ebeb8172d1bad84fc3f2bf7"
+hash = "1d1d0cf30fc901ef7c2702c6665368710ab9948763c322942ab4c7e6adcf6a6d"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_smg_legend.png"
-hash = "e39fed67f9c0e53acfaa04c4d175a39bd96333d43e7b29688552d6d51d5ee6fe"
+hash = "b219d75bfa1996df7f7e24a4ee88db5f660a287b5078c0a0797c626ebf3512b3"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_1.png"
@@ -1200,11 +1355,11 @@ hash = "a960126191bc57953ae80d0b3b2d8efbb95cdc9399b4ef491394f28b77a29018"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_5.png"
-hash = "d167175fe4f3e9f88909a44b23f5801a275f5c66c1c3945fab46597df2aa10b2"
+hash = "bda432282ff525b4d2fed0ab97c28e84c8601ff9eba121879b87f4ca645691ee"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_legend.png"
-hash = "7b9daa0728aa9c4b0d218f8de9cf8bb6d2c25b80392e1fd7a27526c4b1546d90"
+hash = "31d23b6c8c7f6b17e4c6a5263ef0d0b74cead4fb81450ab49dab3a33f0b5a107"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_1.png"
@@ -1223,8 +1378,24 @@ file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_4.png"
 hash = "4a41a73b1562f8fa646fa33782238c158c5869916ae64eb1aa651d66f406b725"
 
 [[files]]
-file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_5.png"
-hash = "89c0b86bc4c11c3cf3d474e4ebab101fd10ca49b96c78b4eefb9046cb572ffdb"
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_pistol_5.png"
+hash = "ae87ac2ecc78e6cfe88a1036f2458718015bf9d83a3289ffed31312ea754be6a"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_rifle_5.png"
+hash = "fdd49754c2f6c0c950b5a574cc26544508912eff21a49ff4c72329842a53b69a"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_shotgun_5.png"
+hash = "a178c8e31e3c2a90cf21f7aac5926e2682a1a49c65842d3130eb730f6085c2a8"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_smg_5.png"
+hash = "bb8c9ec669c5176432c98bd0390eea9e0ebadaa97225d1156da5a64dafc65086"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_sniper_5.png"
+hash = "ada1d0c138294ffc1b9f2fb56b1f5b979d520c93477578af932c4795bb47d53a"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_1.png"
@@ -1243,8 +1414,20 @@ file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_4.png"
 hash = "4174cab29f0edfd54231587de504e4cf4b75748f7be5ee68d1df4f7c23c00f02"
 
 [[files]]
-file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_5.png"
-hash = "d8de910e477d50824b4d6c1b0b8fa866ad7bae59b747f19461a74b80ddb23c44"
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_rifle_5.png"
+hash = "f5fd85267e76073fbac24e23d8e3c2c5d48a33f2d5bf44de0a321573e33643e3"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_shotgun_5.png"
+hash = "19e563ede7f7271c39768a5da7216193a7366e51f747b4c107a69d4bfc6330d3"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_smg_5.png"
+hash = "219859dc07fa26ad99618b5bcdcaff2a15c05264bf6f9952069d117e06dfe763"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons/gun_stock_sniper_5.png"
+hash = "6e79ded8ff33d7f8bdc4df369cc6cdbe6abb1d76d10fd09ee594b835c7ac7cf5"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/receiver_launcher_3.png"
@@ -1280,7 +1463,7 @@ hash = "af12feeaf57977a156e6a499e4fdcae0fa9ffec53e4de207688bfa6d6b26584a"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/receiver_pistol_5.png"
-hash = "83baa9390f9cae59243f2ba60eb6ae314a45efcd73f658a8d80cfe1a57d36a9e"
+hash = "a91688abf320ae2ec483098d084486e715d0ae82f13be55c0abb696dd397d830"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/receiver_rifle_2.png"
@@ -1296,7 +1479,7 @@ hash = "bab0ff406545933ce2a6f5b5670cf128454a605082db74d59d2fa6e8735ee269"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/receiver_rifle_5.png"
-hash = "3324e46177b4e7cba9ad6bcd7a3db2d917c2ba01eb65c7b7d47fa74574dc6fc9"
+hash = "bea9542eba1c669a90f5904f9301e2e229094c1f58835126ab62fe81f786548b"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/receiver_shotgun_1.png"
@@ -1312,7 +1495,7 @@ hash = "cbf1248c63ddf4304305267f4d980211bdde68f0b86870d29815a10629dd845e"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/receiver_shotgun_5.png"
-hash = "26eb992523b15525e0ab7fd885f08b4e5cd46dbce212953bfed45d6a2620d978"
+hash = "ef1660203bba20419acb7bac7227612ac6424d7fbedb837c26e74e361e6540ea"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/receiver_smg_2.png"
@@ -1324,7 +1507,7 @@ hash = "8848bd7568add6861219498c1dbad34cc42e05271f0235e1dba80b0e325ae509"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/receiver_smg_5.png"
-hash = "36b64b96a15a91b9a815ddc19cb39ae46b9df278bf20115ec19061aaed201932"
+hash = "3aa06e659bf51be0cd82b5dec4fb2d262144f319480f5567627b5a9b182aacb9"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/receiver_sniper_1.png"
@@ -1344,7 +1527,7 @@ hash = "fa49fcc4447455f6cfd9ef1f7f702bc42063a2d20aa1dc945d81e2112918476c"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/receiver_sniper_5.png"
-hash = "703d51b02c5cea823684521133c749b23e2365f94672e00460701fb38e7317b9"
+hash = "72a6a5a550fdf218c2b338e64139952e337a12c366ba22a1cd9ddcf23282c32a"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_launcher_3.png"
@@ -1380,7 +1563,7 @@ hash = "262cc94d7123ded85796921b60449c3a30d8430a817fbb2a40b59b45107fe812"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_pistol_5.png"
-hash = "0dd72cb7d4c7ad3be5f93ea752ca5ba71b6c16375c6a8eab48eecd9bf337035d"
+hash = "3b0f0dc0f1887baaf73b0b3d7538439253accfc6beb3f0a6ec6717e36314ed39"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_rifle_2.png"
@@ -1396,7 +1579,7 @@ hash = "60d2f8e4e396b46446a0c981016257757bd509ac640298ca3f8b2bfcb82904c4"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_rifle_5.png"
-hash = "0298c263a52d5334ad54fa49939a622f8d11d7378b3f563b32729ea755745608"
+hash = "5e3655ab4e100baaf8c75447cf665131abf8e52de072a286cfa1a02584638671"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_shotgun_1.png"
@@ -1412,7 +1595,7 @@ hash = "64ff89e5938c71c7ae2c3eed29ff8cfb0bcce622537448dd8764a3c9bd97ea38"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_shotgun_5.png"
-hash = "acd1046c0d8beac0d76b683333d0417d216b08a0ec475eacd0f4dcb4ac3c6b71"
+hash = "3d8c0b7fa131feb961963cd9bfc0e6a5489a6e9146bc721d7a6a0b16aded7107"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_smg_2.png"
@@ -1424,7 +1607,7 @@ hash = "eee22b1524e1d7a11bb40ea8da2c56b2557d8eabbb0204401c8828a163e6f77e"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_smg_5.png"
-hash = "3b66af9ed479d2b522421aa99d4da16e671f3ade59b72dd445f18b11a56617cf"
+hash = "4f05dd5cf100928e63a5a7165641e19bdd23ec1e78822f04552240d6826b740a"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_sniper_1.png"
@@ -1444,7 +1627,7 @@ hash = "4f11f2f8b3b77ebbd23c25f0e8ab212a87ddaae9f24e3e4aa218acabe9685821"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons/unfinished_sniper_5.png"
-hash = "bd1db27ddcf1b462022c122099836decf064250c04f018a9c7aade6c83781dc2"
+hash = "ac3319866963587807310017cdfb1ef2315651003cf09df5445df47368ff6307"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/assembled_launcher_3.png.pw.toml"
@@ -1488,7 +1671,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/assembled_pistol_5.png.pw.toml"
-hash = "87d36192e36ab04cc37d058578e6b6eba406dc24c9e3d7f2a702a937b4b667fb"
+hash = "3e9101cf6d3f8e10f14a585fa816ff07ce48a7ac63cf9e4115a64f4e4cb1ccdd"
 metafile = true
 
 [[files]]
@@ -1508,7 +1691,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/assembled_rifle_5.png.pw.toml"
-hash = "24a24cc7b10aeed3f7050a03d7b591bba542cdb764583c42a5f5b2ae981ff51e"
+hash = "272650552bedb2f97bad52273653aebc59efd126a37f658388777c58a4946682"
 metafile = true
 
 [[files]]
@@ -1528,7 +1711,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/assembled_shotgun_5.png.pw.toml"
-hash = "3580252986b5d5cd1d110a0d2b7ab7d72558fd399bc4d666329f14b38fb40068"
+hash = "985f50bfc4e992a9c06839deb608fdcbf650832b87365c40105625e3c41fd8d0"
 metafile = true
 
 [[files]]
@@ -1543,7 +1726,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/assembled_smg_5.png.pw.toml"
-hash = "f614b1a9106cf42a28f5f6581bccf4254907a00e2b1ec359e43781a1ca646e27"
+hash = "c0aa91632f53cb5df386fbd77a11a7f3b61b272a17953a1f63844a81b8821ed6"
 metafile = true
 
 [[files]]
@@ -1568,7 +1751,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/assembled_sniper_5.png.pw.toml"
-hash = "c68d815bd6e2466bcc8223b781f8cefeb8d38dd67082a0b586dcb9549e39d9ca"
+hash = "cb4b2f8b43197f67c940b8bb8a4c6f44bf9ad5b6b833a771d9fcf92345d34dd5"
 metafile = true
 
 [[files]]
@@ -1592,8 +1775,28 @@ hash = "07adf0015fb021366995a8225b69f3248958dab38f31330e902c77351486b74e"
 metafile = true
 
 [[files]]
-file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_barrel_5.png.pw.toml"
-hash = "0693a4383656d3db9ee494911e7b8435a47f8994f2f38f49a60fca9982247454"
+file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_barrel_pistol_5.png.pw.toml"
+hash = "62ffab8cd3d992fc5f0820eb3d65fbfc0aa27221c8e7ac45ea6aa8baefd74b29"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_barrel_rifle_5.png.pw.toml"
+hash = "ec19421df2699cef527a3b8a5def853d65ffe60ea68effb8c7932da968b3c030"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_barrel_shotgun_5.png.pw.toml"
+hash = "c17ed9028385f74ad50d68ef47f1ff1ce20856d39b3fc0a88b81898afffbfc0d"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_barrel_smg_5.png.pw.toml"
+hash = "1c2eba25c33117cdbeedf12634906f7d03f1e33db0bfe889c327876dd217651d"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_barrel_sniper_5.png.pw.toml"
+hash = "8cee6f50dffa565eefc1025322fb60f8dccbcd74dd7fdc5e1a71e12f652d0cbc"
 metafile = true
 
 [[files]]
@@ -1617,8 +1820,23 @@ hash = "fc0350e1f2aab8488f86d5178ac5609af1a0bfde3d2dca176fa16a1b24628672"
 metafile = true
 
 [[files]]
-file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_stock_5.png.pw.toml"
-hash = "87987d95b03ea0b26c1edd5b563e83b22fbafc229465081a71be8caf138c96c2"
+file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_stock_rifle_5.png.pw.toml"
+hash = "2645552414a86ee05454b0159110208cda7b9e44d69f4fa8f81f9b57cb8aaf3a"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_stock_shotgun_5.png.pw.toml"
+hash = "c42164dc2e5ad7b70d96fff55617878a1e7c24eb3cc558f9f7045274473a2f6a"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_stock_smg_5.png.pw.toml"
+hash = "502056f6d1eb8c54742ffa62b26e5fec21188c92768f6cd4b7967c134fb3e7ae"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/weapons3d/gun_stock_sniper_5.png.pw.toml"
+hash = "10d1b06eb6b417ef3b4884b918a8232e0a3914843e2b5b37b5ac73b3f48aa513"
 metafile = true
 
 [[files]]
@@ -1663,7 +1881,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/receiver_pistol_5.png.pw.toml"
-hash = "64b136c025f946851043e9dc8cc7d8cedd06ce079ea3c42c10fcc4a0f989c41e"
+hash = "fbbf173791fef13c1eaf2f1d9040e360e0898756729fa035c96179bbecc0d391"
 metafile = true
 
 [[files]]
@@ -1683,7 +1901,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/receiver_rifle_5.png.pw.toml"
-hash = "3fab0779a9be40b90f41d20c2c759495b39951b7e5a885f7f12aa2c03f225315"
+hash = "ecff08098b9785bead141751e9ee3cf8be4ae6c63249498f64f9c5ad611d44e8"
 metafile = true
 
 [[files]]
@@ -1703,7 +1921,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/receiver_shotgun_5.png.pw.toml"
-hash = "9a52d090589030ffabbca97379e46ea3ee581bb992687ba12bbc63684f6c061b"
+hash = "f9592ca76399cb65ddfbc4654f68b2d103b36fecc7f4f690283e9724d2d93a5a"
 metafile = true
 
 [[files]]
@@ -1718,7 +1936,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/receiver_smg_5.png.pw.toml"
-hash = "5f015cf936cb2fdaec114640daa959b259cdd9f831aa4c13d9f1776b4b0787c3"
+hash = "6f0deeaae2a4bb6790dd680b7ee9d62d6460b6f48dc96e0fa749a9fed2e2fe5c"
 metafile = true
 
 [[files]]
@@ -1743,7 +1961,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/receiver_sniper_5.png.pw.toml"
-hash = "5cc06cd3b4eeb8ddd18cefc466a9c3f25b263f10fdcfae3f2b770c3fdea70bfd"
+hash = "3ecfd665dfb625b63a218a84064d7612e0596bcf6b33db6a474e6708209ad8bd"
 metafile = true
 
 [[files]]
@@ -1788,7 +2006,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/unfinished_pistol_5.png.pw.toml"
-hash = "a7c879ad57d24cc1d61ce9d980c24ef08c3b6eb5e754557d4c30ec979be11e09"
+hash = "dc253a0d3ae87c2a8006da9c4b4ce2e64a7e35ce9b7c8bae92e8699f94e18bc8"
 metafile = true
 
 [[files]]
@@ -1808,7 +2026,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/unfinished_rifle_5.png.pw.toml"
-hash = "a5b354e13bdc0f7c5b383e1508ea577515c0af553704b859a5875f741bc35d27"
+hash = "a1e85cf695465bf9ba8c69add6b134abd42487b43223d31b58e2880724b5aa77"
 metafile = true
 
 [[files]]
@@ -1828,7 +2046,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/unfinished_shotgun_5.png.pw.toml"
-hash = "8b4ac74eefc3085bd9af718ff2257fb5e69b5ba5cf893698dbec187ff459f599"
+hash = "6c67b1d9d5c5fba50df6b66ab1d28448d2550501382227e5031c181aca26b0aa"
 metafile = true
 
 [[files]]
@@ -1843,7 +2061,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/unfinished_smg_5.png.pw.toml"
-hash = "f4918db8ad41949c1463e58cd3717bf20900f8c24b0ee70b3f299c862ffcdf47"
+hash = "7a72f405ca91a68f9199747b0fc183e3fe16daf3d0b5ba7bbe5e14be545235b5"
 metafile = true
 
 [[files]]
@@ -1868,7 +2086,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/weapons3d/unfinished_sniper_5.png.pw.toml"
-hash = "8d8886a2194b868252ad77c81aa09ad9331b9e55e374289a4bfd71a30bc5ea0f"
+hash = "d804e7d10118f4b4e6c31df4cbf67c79ad61e6e53533bf9366fb6fef69d99a6b"
 metafile = true
 
 [[files]]
@@ -2273,7 +2491,7 @@ hash = "e588c5ddf5bbb6e0ded0ebcd1c7805f2ab2590201e0d50a1b0b1a899a749a6da"
 
 [[files]]
 file = "kubejs/server_scripts/weapons.js"
-hash = "72b5678a34f100415e5ed4422465d628eb83a867587a095e1f15f074f66fad20"
+hash = "74d189b2e7508652e2d730341cf904d30cd6730c72ff1e4dc054522f3d58b3d3"
 
 [[files]]
 file = "kubejs/startup_scripts/buyer_ui.js"
@@ -2305,7 +2523,7 @@ hash = "ae6b492753f3b170b2b9a1e3af1274401d691f20035f816c5f1045b15541b9c1"
 
 [[files]]
 file = "kubejs/startup_scripts/weapons_items.js"
-hash = "5895852a311d1b99e6f7d86dcd6ba88ccde1e9a69758d7fa4bc28913da8b66ca"
+hash = "78aa71b98e7debabcf30e970ae012b2e19191446787df234cb8b3c2474e4a5f3"
 
 [[files]]
 file = "mods/ApothicAttributes-1.21.1-2.11.0.pw.toml"

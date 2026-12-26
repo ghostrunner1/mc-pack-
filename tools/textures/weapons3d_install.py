@@ -24,7 +24,7 @@ def obj(p,o):
 n=0
 for p in sorted(glob.glob(src+'/*.obj')):
     name=os.path.basename(p)[:-4]; kind,cls,_=re.match(r'(\w+?)_(\w+)_(\d)',name).groups(); gun=kind in('assembled','unfinished')
-    s,gx,gy,fp=K[cls if gun or kind=='gun' else 'part']; RES=512 if gun else 256
+    s,gx,gy,fp=K[cls if gun else cls.split('_')[0] if kind=='gun' else 'part']; RES=512 if gun else 256
     obj(p,R+f'models/item/weapons3d/{name}.obj')
     im=Image.open(p[:-4]+'.png').convert('RGB').point(lambda v:min(255,int(255*(v/255)**0.78*1.08))).resize((RES,RES),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.2,90,2))
     ImageEnhance.Contrast(im).enhance(1.05).quantize(256).save(R+f'textures/item/weapons3d/{name}.png',optimize=True)

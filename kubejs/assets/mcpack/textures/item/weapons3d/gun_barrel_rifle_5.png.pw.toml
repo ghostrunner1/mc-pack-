@@ -1,0 +1,8 @@
+name = "gun_barrel_rifle_5.png"
+filename = "gun_barrel_rifle_5.png"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/textures/item/weapons3d/gun_barrel_rifle_5.png"
+hash-format = "sha1"
+hash = "d922123873ec5c711802689b4a6d49fd3b5b788e"

@@ -125,10 +125,15 @@ global.mcpackWeapons = {
 
 StartupEvents.registry('item', event => {
   var W = global.mcpackWeapons
-  var metal = { 1: 'латунный', 2: 'железный', 3: 'стальной', 4: 'усиленный', 5: 'алюминиевый' }
+  var metal = { 1: 'латунный', 2: 'железный', 3: 'стальной', 4: 'усиленный' }
   for (var e = 1; e <= 5; e++) {
-    event.create('mcpack:gun_barrel_' + e).displayName('Ствол: ' + metal[e] + ' (Э' + e + ')').texture('mcpack:item/weapons/gun_barrel_' + e)
-    event.create('mcpack:gun_stock_' + e).displayName('Приклад (Э' + e + ')').texture('mcpack:item/weapons/gun_stock_' + e)
+    // В эпоху 5 ствол и приклад у каждого класса свои, у пистолета приклада нет
+    if (e === 5) W.classes[5].forEach(c => {
+      event.create('mcpack:gun_barrel_' + c + '_5').displayName('Ствол ' + W.names[c][0] + ' (Э5)').texture('mcpack:item/weapons/gun_barrel_' + c + '_5')
+      if (c !== 'pistol') event.create('mcpack:gun_stock_' + c + '_5').displayName('Приклад ' + W.names[c][0] + ' (Э5)').texture('mcpack:item/weapons/gun_stock_' + c + '_5')
+    })
+    else event.create('mcpack:gun_barrel_' + e).displayName('Ствол: ' + metal[e] + ' (Э' + e + ')').texture('mcpack:item/weapons/gun_barrel_' + e)
+    if (e < 5) event.create('mcpack:gun_stock_' + e).displayName('Приклад (Э' + e + ')').texture('mcpack:item/weapons/gun_stock_' + e)
     W.classes[e].forEach(c => {
       var n = W.names[c]
       var fem = c === 'rifle' || c === 'sniper'

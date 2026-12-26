@@ -126,7 +126,7 @@ for o in F: o.hide_render=False; o.hide_set(False); o.select_set(True)
 A.select_set(True); bpy.context.view_layer.objects.active=A
 sc.render.bake.use_selected_to_active=True; sc.render.bake.cage_extrusion=0.012*L; sc.render.bake.max_ray_distance=0.03*L; sc.render.bake.margin=6
 A.visible_shadow=False; A.visible_diffuse=False
-print('INS до запекания',round(time.time()-T0));bpy.ops.object.bake(type='COMBINED',pass_filter={'DIRECT','INDIRECT','DIFFUSE','GLOSSY'}); print('INS после',round(time.time()-T0));img.scale(RES,RES); img.filepath_raw=OUT+'.png'; img.file_format='PNG'; img.save()
+print('INS до запекания',round(time.time()-T0));bpy.ops.object.bake(type='COMBINED',pass_filter={'DIRECT','INDIRECT','DIFFUSE','GLOSSY','EMIT'}); print('INS после',round(time.time()-T0));img.scale(RES,RES); img.filepath_raw=OUT+'.png'; img.file_format='PNG'; img.save()
 em=mt.node_tree.nodes.new('ShaderNodeEmission'); mt.node_tree.links.new(t.outputs[0],em.inputs[0]); mt.node_tree.links.new(em.outputs[0],[n for n in mt.node_tree.nodes if n.type=='OUTPUT_MATERIAL'][0].inputs[0])
 # масштаб в блок 0..1
 
