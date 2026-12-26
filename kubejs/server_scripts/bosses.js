@@ -1,6 +1,6 @@
 // Мини-боссы разбойников, с эпохи 3.
 // Килла — с РПК, ведёт каждый третий налёт на базу игроков (raids.js). Тагилла — с кувалдой, сидит на крупных базах (bases.js).
-// Награда каждому, кто был рядом: четыре награды за капитана. Чертёж текущей эпохи и редкий трофей — убившему.
+// Награда каждому, кто был рядом: четыре награды за капитана. Чертёж текущей эпохи (в эпоху 5 — легендарный) и редкий трофей — убившему.
 // Метка босса — persistentData.mcpackBoss, по ней его узнают остальные скрипты.
 // Админу: /epoch killa, /epoch tagilla.
 const BOSS_EPOCH = 3
@@ -111,7 +111,7 @@ function bossKilled(event) {
   var owner = killer || team[0]
   var spurs = ECO_BOUNTY[Math.max(0, Math.min(5, server.persistentData.getInt('epoch')))] * BOSS_SPURS
   team.forEach(p => ecoPay(p, spurs))
-  var plan = bpRandom(server)
+  var plan = server.persistentData.getInt('epoch') >= 5 ? bpLegend() : bpRandom(server)
   if (plan) owner.give(plan)
   var trophy = Math.random() < BOSS_TROPHY
   if (trophy) owner.give(Item.of(k.trophy))

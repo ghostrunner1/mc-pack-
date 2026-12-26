@@ -34,13 +34,14 @@ ServerEvents.generateData('after_mods', event => {
     }
   }
   scrolls.forEach((c, ep) => event.json('mcpack:advancement/quest/scroll_' + ep, { criteria: c, requirements: [Object.keys(c)] }))
-  for (var e = 1; e <= 4; e++) {
+  for (var e = 1; e <= 5; e++) {
     any('receiver_' + e, W.classes[e].map(c => 'mcpack:receiver_' + c + '_' + e))
     any('assembled_' + e, W.classes[e].map(c => 'mcpack:assembled_' + c + '_' + e))
     var criteria = {}
-    var ids = W.guns.filter(g => g[0] === e).map(g => g[2])
-    ids.forEach(id => {
-      criteria[id] = { trigger: 'minecraft:inventory_changed', conditions: { items: [{ items: 'tacz:modern_kinetic_gun', predicates: { 'minecraft:custom_data': '{GunId:"tacz:' + id + '"}' } }] } }
+    var models = W.guns.filter(g => g[0] === e)
+    var ids = models.map(g => g[2])
+    models.forEach(g => {
+      criteria[g[2]] = { trigger: 'minecraft:inventory_changed', conditions: { items: [{ items: 'tacz:modern_kinetic_gun', predicates: { 'minecraft:custom_data': '{GunId:"' + (g[5] || 'tacz') + ':' + g[2] + '"}' } }] } }
     })
     event.json('mcpack:advancement/quest/gun_' + e, { criteria: criteria, requirements: [ids] })
   }

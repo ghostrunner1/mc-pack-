@@ -38,7 +38,8 @@ const BASE_PARTS = {
   1: [['create:brass_sheet', 6], ['create:cogwheel', 12]],
   2: [['create:precision_mechanism', 2], ['create:brass_ingot', 8]],
   3: [['tfmg:heavy_plate', 6], ['tfmg:steel_mechanism', 1]],
-  4: [['tfmg:plastic_sheet', 8], ['tfmg:steel_mechanism', 2]]
+  4: [['tfmg:plastic_sheet', 8], ['tfmg:steel_mechanism', 2]],
+  5: [['tfmg:aluminum_sheet', 6], ['tfmg:circuit_board', 1]]
 }
 const BASE_RESPAWN_DAYS = 10
 const BASE_WAKE = 40          // с какого расстояния до постройки (блоков) просыпается гарнизон
@@ -314,14 +315,15 @@ function baseVisit(level, player, b) {
 
 // Разные пушки эпохи, без повторов
 function baseRandomGuns(epoch, count) {
-  var pool = global.mcpackWeapons.guns.filter(g => g[0] === Math.max(1, epoch)).map(g => g[2])
+  var pool = global.mcpackWeapons.guns.filter(g => g[0] === Math.max(1, epoch) && !g[6]).map(g => g[2])
   var out = []
   while (out.length < count && pool.length > 0) out.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0])
   return out
 }
 
 function baseGiveAmmo(player, gun, count) {
-  var index = BaseTacz.getCommonGunIndex(BaseLocation.fromNamespaceAndPath('tacz', gun))
+  var model = global.mcpackWeapons.guns.filter(g => g[2] === gun)[0]
+  var index = BaseTacz.getCommonGunIndex(BaseLocation.fromNamespaceAndPath((model && model[5]) || 'tacz', gun))
   if (!index.isPresent()) return
   // Снаряды гранатомётов и крупный калибр — поштучно, остальное пачками
   var per = Math.min(count, index.get().getGunData().getAmmoAmount() * 4)
@@ -336,7 +338,7 @@ function baseClear(level, b, killer) {
   var server = level.server
   var st = baseState(server, b.key)
   var tier = BASE_TIERS[BASE_KINDS[b.id][1]]
-  var epoch = Math.max(0, Math.min(4, server.persistentData.getInt('epoch')))
+  var epoch = Math.max(0, Math.min(5, server.persistentData.getInt('epoch')))
   st.putString('state', 'cleared')
   st.putInt('day', baseDay(server))
   var given = server.persistentData

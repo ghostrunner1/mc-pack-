@@ -9,7 +9,8 @@ const WPN_MAT = {
   1: { main: 'create:copper_sheet', second: 'create:brass_sheet', barrel: 'create:brass_ingot', stockBase: '#minecraft:planks', stockAdd: 'create:copper_sheet', mech: 'create:cogwheel', screw: 'minecraft:iron_nugget' },
   2: { main: 'create:iron_sheet', second: 'create:brass_sheet', barrel: 'minecraft:iron_ingot', stockBase: '#minecraft:planks', stockAdd: 'create:iron_sheet', mech: 'create:precision_mechanism', screw: 'minecraft:iron_nugget' },
   3: { main: 'tfmg:heavy_plate', second: 'create:brass_sheet', barrel: 'tfmg:steel_ingot', stockBase: '#minecraft:planks', stockAdd: 'tfmg:heavy_plate', mech: 'tfmg:steel_mechanism', screw: 'tfmg:screw' },
-  4: { main: 'tfmg:heavy_plate', second: 'tfmg:plastic_sheet', barrel: 'tfmg:heavy_plate', stockBase: 'tfmg:plastic_sheet', stockAdd: 'tfmg:rubber_sheet', mech: 'tfmg:steel_mechanism', screw: 'tfmg:screw' }
+  4: { main: 'tfmg:heavy_plate', second: 'tfmg:plastic_sheet', barrel: 'tfmg:heavy_plate', stockBase: 'tfmg:plastic_sheet', stockAdd: 'tfmg:rubber_sheet', mech: 'tfmg:steel_mechanism', screw: 'tfmg:screw' },
+  5: { main: 'tfmg:aluminum_sheet', second: 'tfmg:plastic_sheet', barrel: 'tfmg:aluminum_ingot', stockBase: 'tfmg:plastic_sheet', stockAdd: 'tfmg:aluminum_sheet', mech: 'tfmg:circuit_board', screw: 'tfmg:screw' }
 }
 const WPN_SHAPE = {
   pistol: ['MM', ' S'],
@@ -43,7 +44,7 @@ function wpnDeploy(base, held, result, keep) {
 
 ServerEvents.recipes(event => {
   var W = global.mcpackWeapons
-  for (var e = 1; e <= 4; e++) {
+  for (var e = 1; e <= 5; e++) {
     var m = WPN_MAT[e]
     var barrel = 'mcpack:gun_barrel_' + e
     var stock = 'mcpack:gun_stock_' + e
@@ -75,7 +76,7 @@ ServerEvents.recipes(event => {
   W.guns.forEach(g => {
     event.custom(wpnDeploy('mcpack:assembled_' + g[1] + '_' + g[0], 'mcpack:blueprint_' + g[2], {
       id: 'tacz:modern_kinetic_gun',
-      components: { 'minecraft:custom_data': { GunId: 'tacz:' + g[2], GunFireMode: g[4], GunCurrentAmmoCount: 0 } }
+      components: { 'minecraft:custom_data': { GunId: (g[5] || 'tacz') + ':' + g[2], GunFireMode: g[4], GunCurrentAmmoCount: 0 } }
     }, false)).id('mcpack:weapons/gun_' + g[2])
   })
 })

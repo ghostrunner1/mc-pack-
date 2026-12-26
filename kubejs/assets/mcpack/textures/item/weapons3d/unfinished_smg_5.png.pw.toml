@@ -1,0 +1,8 @@
+name = "unfinished_smg_5.png"
+filename = "unfinished_smg_5.png"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/textures/item/weapons3d/unfinished_smg_5.png"
+hash-format = "sha1"
+hash = "e0eb5848a094d4d9bda96bd03b8bccefc2aa58ac"

@@ -1,0 +1,8 @@
+name = "receiver_sniper_5.json"
+filename = "receiver_sniper_5.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/receiver_sniper_5.json"
+hash-format = "sha1"
+hash = "5cd53cac1fc87452f0aa9a1be28cc9d2f89ca3b9"

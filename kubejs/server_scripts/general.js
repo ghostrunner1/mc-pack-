@@ -171,7 +171,7 @@ ServerEvents.tick(event => {
   })
 })
 
-// Генерал убит: награда всем участникам, сейф и фуражка — убившему, один раз с собора
+// Генерал убит: награда всем участникам, легендарный чертёж — убившему, сейф и фуражка — ему же, один раз с собора
 function generalReward(level, b, killer, team, given) {
   var server = level.server
   var first = !given.getBoolean('general:' + b.key)
@@ -186,6 +186,7 @@ function generalReward(level, b, killer, team, given) {
     killer.give(Item.of('mcpack:general_case'))
     killer.give(Item.of('mcpack:general_cap'))
   }
+  killer.give(bpLegend())
   server.tell(Text.gold('★ Генерал разбойников убит! ').append(Text.white(team.map(p => String(p.username)).join(', '))).append(Text.gold(' — по ' + spurs + ' сп. каждому.')))
   reachEpoch(server, 5, killer)
 }

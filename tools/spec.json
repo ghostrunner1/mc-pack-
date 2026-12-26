@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test10",
+ "version": "2.0.0-alpha.90-test11",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -3804,6 +3804,316 @@
   {
    "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager9.png",
    "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager9.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/server_scripts/cyber_ammo.js",
+   "local": "repo:kubejs/server_scripts/cyber_ammo.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/assembled_pistol_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/assembled_pistol_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/assembled_rifle_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/assembled_rifle_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/assembled_shotgun_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/assembled_shotgun_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/assembled_smg_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/assembled_smg_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/assembled_sniper_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/assembled_sniper_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/blueprint_pistol_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/blueprint_pistol_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/blueprint_pistol_legend.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/blueprint_pistol_legend.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/blueprint_rifle_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/blueprint_rifle_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/blueprint_rifle_legend.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/blueprint_rifle_legend.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/blueprint_shotgun_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/blueprint_shotgun_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/blueprint_shotgun_legend.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/blueprint_shotgun_legend.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/blueprint_smg_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/blueprint_smg_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/blueprint_smg_legend.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/blueprint_smg_legend.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_legend.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/blueprint_sniper_legend.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/gun_barrel_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/gun_barrel_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/gun_stock_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/gun_stock_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/receiver_pistol_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/receiver_pistol_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/receiver_rifle_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/receiver_rifle_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/receiver_shotgun_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/receiver_shotgun_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/receiver_smg_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/receiver_smg_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/receiver_sniper_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/receiver_sniper_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/unfinished_pistol_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/unfinished_pistol_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/unfinished_rifle_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/unfinished_rifle_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/unfinished_shotgun_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/unfinished_shotgun_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/unfinished_smg_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/unfinished_smg_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons/unfinished_sniper_5.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/weapons/unfinished_sniper_5.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/assembled_pistol_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/assembled_pistol_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/assembled_rifle_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/assembled_rifle_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/assembled_shotgun_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/assembled_shotgun_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/assembled_smg_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/assembled_smg_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/assembled_sniper_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/assembled_sniper_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/gun_barrel_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/gun_barrel_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/gun_stock_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/gun_stock_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/receiver_pistol_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/receiver_pistol_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/receiver_rifle_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/receiver_rifle_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/receiver_shotgun_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/receiver_shotgun_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/receiver_smg_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/receiver_smg_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/receiver_sniper_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/receiver_sniper_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/unfinished_pistol_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/unfinished_pistol_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/unfinished_rifle_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/unfinished_rifle_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/unfinished_shotgun_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/unfinished_shotgun_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/unfinished_smg_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/unfinished_smg_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/models/item/unfinished_sniper_5.json",
+   "local": "repo:_files/kubejs/assets/mcpack/models/item/unfinished_sniper_5.json",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/assembled_pistol_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/assembled_pistol_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/assembled_rifle_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/assembled_rifle_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/assembled_shotgun_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/assembled_shotgun_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/assembled_smg_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/assembled_smg_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/assembled_sniper_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/assembled_sniper_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/gun_barrel_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/gun_barrel_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/gun_stock_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/gun_stock_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/receiver_pistol_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/receiver_pistol_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/receiver_rifle_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/receiver_rifle_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/receiver_shotgun_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/receiver_shotgun_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/receiver_smg_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/receiver_smg_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/receiver_sniper_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/receiver_sniper_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/unfinished_pistol_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/unfinished_pistol_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/unfinished_rifle_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/unfinished_rifle_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/unfinished_shotgun_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/unfinished_shotgun_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/unfinished_smg_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/unfinished_smg_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/weapons3d/unfinished_sniper_5.png",
+   "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/unfinished_sniper_5.png",
    "side": "client"
   }
  ]

@@ -1,13 +1,15 @@
 // Общие данные крафта оружия: классы, эпохи, модели. Читают startup (предметы) и server_scripts/weapons.js (рецепты).
-// Модель: [эпоха, класс, id TaCZ, название, режим огня]. Стволы TaCZ с типом dmr и sniper — один класс sniper.
+// Модель: [эпоха, класс, id TaCZ, название, режим огня, ганпак (по умолчанию tacz), легендарная ли].
+// Легендарные чертежи дают только Генерал, Килла и Тагилла в эпоху 5 (bpLegend в blueprints.js). Стволы TaCZ с типом dmr и sniper — один класс sniper.
 global.mcpackWeapons = {
   // uses — сколько пушек можно собрать по одному чертежу
-  epochs: { 1: { uses: 3 }, 2: { uses: 3 }, 3: { uses: 2 }, 4: { uses: 1 } },
+  epochs: { 1: { uses: 3 }, 2: { uses: 3 }, 3: { uses: 2 }, 4: { uses: 1 }, 5: { uses: 1 } },
   classes: {
     1: ['pistol', 'shotgun', 'sniper'],
     2: ['pistol', 'smg', 'shotgun', 'rifle', 'sniper'],
     3: ['pistol', 'smg', 'rifle', 'sniper', 'mg', 'launcher'],
-    4: ['pistol', 'shotgun', 'rifle', 'sniper', 'mg', 'launcher']
+    4: ['pistol', 'shotgun', 'rifle', 'sniper', 'mg', 'launcher'],
+    5: ['pistol', 'smg', 'shotgun', 'rifle', 'sniper']
   },
   names: {
     pistol: ['пистолета', 'пистолет'], smg: ['ПП', 'ПП'], shotgun: ['дробовика', 'дробовик'],
@@ -84,14 +86,47 @@ global.mcpackWeapons = {
     [4, 'mg', 'fn_evolys', 'FN EVOLYS Machine Gun', 'AUTO'],
     [4, 'mg', 'minigun', 'M134 Minigun', 'AUTO'],
     [4, 'mg', 'pkm', 'PKM GPMG', 'AUTO'],
-    [4, 'launcher', 'rpg7', 'RPG-7', 'SEMI']
+    [4, 'launcher', 'rpg7', 'RPG-7', 'SEMI'],
+    [5, 'pistol', 'overture', 'Overture', 'SEMI', 'cyber_armorer', false],
+    [5, 'pistol', 'unity', 'Unity', 'SEMI', 'cyber_armorer', false],
+    [5, 'pistol', 'yukimura', 'HJKE-11 Yukimura', 'AUTO', 'cyber_armorer', false],
+    [5, 'smg', 'saratoga', 'M221 Saratoga', 'AUTO', 'cyber_armorer', false],
+    [5, 'smg', 'g58_dian', 'G-58 Dian', 'AUTO', 'cyber_armorer', false],
+    [5, 'shotgun', 'carnage', 'Carnage', 'SEMI', 'cyber_armorer', false],
+    [5, 'shotgun', 'm2038', 'M2038 Tactician', 'SEMI', 'cyber_armorer', false],
+    [5, 'rifle', 'ajax', 'M251s Ajax', 'AUTO', 'cyber_armorer', false],
+    [5, 'rifle', 'copperhead', 'D5 Copperhead', 'AUTO', 'cyber_armorer', false],
+    [5, 'sniper', 'grad', 'SPT32 Grad', 'SEMI', 'cyber_armorer', false],
+    [5, 'pistol', '3516', 'Malorian 3516', 'SEMI', 'cyber_armorer', true],
+    [5, 'pistol', 'overture_amnesty', 'Amnesty', 'SEMI', 'cyber_armorer', true],
+    [5, 'pistol', 'overture_archangel', 'Archangel', 'SEMI', 'cyber_armorer', true],
+    [5, 'pistol', 'overture_crash', 'Crash', 'SEMI', 'cyber_armorer', true],
+    [5, 'pistol', 'overture_reliable', 'Ol’ Reliable', 'SEMI', 'cyber_armorer', true],
+    [5, 'pistol', 'overture_rosco', 'Rosco', 'SEMI', 'cyber_armorer', true],
+    [5, 'pistol', 'unity_cheetah', 'Cheetah', 'SEMI', 'cyber_armorer', true],
+    [5, 'pistol', 'unity_her_majesty', 'Her Majesty', 'SEMI', 'cyber_armorer', true],
+    [5, 'pistol', 'yukimura_genjiroh', 'Genjiroh', 'AUTO', 'cyber_armorer', true],
+    [5, 'pistol', 'yukimura_skippy', 'Skippy', 'AUTO', 'cyber_armorer', true],
+    [5, 'smg', 'saratoga_fenrir', 'Fenrir', 'AUTO', 'cyber_armorer', true],
+    [5, 'smg', 'saratoga_problem_solver', 'Problem Solver', 'AUTO', 'cyber_armorer', true],
+    [5, 'smg', 'g58_dian_yinglong', 'Ying Long', 'AUTO', 'cyber_armorer', true],
+    [5, 'shotgun', 'carnage_guts', 'Guts', 'SEMI', 'cyber_armorer', true],
+    [5, 'shotgun', 'm2038_bloody_maria', 'Bloody Maria', 'SEMI', 'cyber_armorer', true],
+    [5, 'shotgun', 'm2038_the_headsman', 'The Headsman', 'SEMI', 'cyber_armorer', true],
+    [5, 'rifle', 'ajax_moron_labe', 'Moron Labe', 'AUTO', 'cyber_armorer', true],
+    [5, 'rifle', 'ajax_pit_bull', 'Pit Bull', 'AUTO', 'cyber_armorer', true],
+    [5, 'rifle', 'copperhead_psalm', 'Psalm 11:6', 'AUTO', 'cyber_armorer', true],
+    [5, 'sniper', 'grad_05', 'O’Five', 'SEMI', 'cyber_armorer', true],
+    [5, 'sniper', 'grad_borzaya', 'Borzaya', 'SEMI', 'cyber_armorer', true],
+    [5, 'sniper', 'grad_overwatch', 'Overwatch', 'SEMI', 'cyber_armorer', true],
+    [5, 'sniper', 'grad_sparky', 'Sparky', 'SEMI', 'cyber_armorer', true]
   ]
 }
 
 StartupEvents.registry('item', event => {
   var W = global.mcpackWeapons
-  var metal = { 1: 'латунный', 2: 'железный', 3: 'стальной', 4: 'усиленный' }
-  for (var e = 1; e <= 4; e++) {
+  var metal = { 1: 'латунный', 2: 'железный', 3: 'стальной', 4: 'усиленный', 5: 'алюминиевый' }
+  for (var e = 1; e <= 5; e++) {
     event.create('mcpack:gun_barrel_' + e).displayName('Ствол: ' + metal[e] + ' (Э' + e + ')').texture('mcpack:item/weapons/gun_barrel_' + e)
     event.create('mcpack:gun_stock_' + e).displayName('Приклад (Э' + e + ')').texture('mcpack:item/weapons/gun_stock_' + e)
     W.classes[e].forEach(c => {
@@ -103,7 +138,8 @@ StartupEvents.registry('item', event => {
     })
   }
   W.guns.forEach(g => {
-    var b = event.create('mcpack:blueprint_' + g[2]).displayName('Чертёж: ' + g[3]).texture('mcpack:item/weapons/blueprint_' + g[1] + '_' + g[0])
+    var b = event.create('mcpack:blueprint_' + g[2]).displayName((g[6] ? 'Легендарный чертёж: ' : 'Чертёж: ') + g[3]).texture('mcpack:item/weapons/blueprint_' + g[1] + '_' + (g[6] ? 'legend' : g[0]))
+    if (g[6]) b.rarity('epic')
     // Прочность тратит сам деплоер Create; одноразовый (uses 1) он просто расходует.
     if (W.epochs[g[0]].uses > 1) b.maxDamage(W.epochs[g[0]].uses)
     else b.unstackable()

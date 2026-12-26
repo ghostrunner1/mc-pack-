@@ -1,0 +1,8 @@
+name = "assembled_shotgun_5.json"
+filename = "assembled_shotgun_5.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/assembled_shotgun_5.json"
+hash-format = "sha1"
+hash = "45825b7e73d860283c931f4ebb30d4fbc1acb7fd"
