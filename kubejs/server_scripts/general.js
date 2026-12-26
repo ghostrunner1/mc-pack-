@@ -8,7 +8,7 @@ const REPORT_EPOCH = 3
 const GENERAL_HEALTH = 200
 const GENERAL_SPURS = 12       // во сколько раз больше награды за капитана
 const GENERAL_GUNS = { 1: 'ai_awp', 2: 'fn_evolys', 3: 'pkm' }  // AA-12 в упор убивает в полной броне за полсекунды
-const GENERAL_ARMOR = ['helmet', 'chestplate', 'leggings', 'boots']
+const GENERAL_ARMOR = ['mcpack:general_cap', 'fracturepoint:insurgency_commander_chestplate', 'fracturepoint:beta7_leggings', 'fracturepoint:beta7_boots']
 const GENERAL_HELPERS = 6
 const GENERAL_LINES = {
   1: 'Кто пустил сюда этих? Снять их!',
@@ -97,7 +97,7 @@ function generalSpawn(level, b, st, anchors) {
   mob.setHealth(GENERAL_HEALTH)
   var slots = [EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET]
   for (var s = 0; s < 4; s++) {
-    mob.setItemSlot(slots[s], Item.of('zrikons_military_armor:military_armor_spec_ops_black_' + GENERAL_ARMOR[s]))
+    mob.setItemSlot(slots[s], Item.of(GENERAL_ARMOR[s]))
     mob.setDropChance(slots[s], 0)
   }
   generalEquip(mob, 1)

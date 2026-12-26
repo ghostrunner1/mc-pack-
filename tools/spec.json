@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test6",
+ "version": "2.0.0-alpha.90-test7",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1363,12 +1363,6 @@
    "side": "both"
   },
   {
-   "path": "mods/zrikons_military_armor-1.0.2-neoforge-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/TbpolJwJ/versions/pGTyY70z/zrikons_military_armor-1.0.2-neoforge-1.21.1.jar",
-   "hash": "e05fdb408c9ed618a3efc454c5cb01c42be3606c",
-   "side": "both"
-  },
-  {
    "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
    "hash": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
@@ -1454,11 +1448,6 @@
    "path": "config/flywheel-client.toml",
    "local": "repo:_files/config/flywheel-client.toml",
    "side": "client"
-  },
-  {
-   "path": "kubejs/startup_scripts/zrikons_armor_fix.js",
-   "local": "repo:kubejs/startup_scripts/zrikons_armor_fix.js",
-   "side": "both"
   },
   {
    "path": "kubejs/server_scripts/phantom_footsteps.js",
@@ -2471,51 +2460,6 @@
    "path": "config/skinrestorer/config.json",
    "local": "repo:_files/config/skinrestorer/config.json",
    "side": "server"
-  },
-  {
-   "path": "config/ftbquests/quests/chapter_groups.snbt",
-   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/data.snbt",
-   "local": "repo:config/ftbquests/quests/data.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch2.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch2.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch3.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch3.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch4.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch4.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/raiders.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/start.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
-   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
-   "side": "both"
   },
   {
    "path": "kubejs/assets/mcpack/models/item/assembled_launcher_3.json",
@@ -3695,6 +3639,56 @@
    "path": "mods/packengine-neoforge-1.21.1-1.4.0.jar",
    "url": "https://mediafilez.forgecdn.net/files/10479/1/packengine-neoforge-1.21.1-1.4.0.jar",
    "hash": "53479d242a01f062ac8e3f6104784c340b53ab8e",
+   "side": "both"
+  },
+  {
+   "path": "config/fracturepoint-server.toml",
+   "local": "repo:config/fracturepoint-server.toml",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapter_groups.snbt",
+   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/data.snbt",
+   "local": "repo:config/ftbquests/quests/data.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch2.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch2.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch3.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch3.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch4.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch4.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/raiders.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/start.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
+   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
    "side": "both"
   }
  ]

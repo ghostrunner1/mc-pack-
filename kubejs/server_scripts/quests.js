@@ -21,9 +21,9 @@ ServerEvents.generateData('after_mods', event => {
   any('ammo', ['tacz:ammo'])
   any('rune', Object.keys(MAGIC_RUNES).map(r => 'irons_spellbooks:' + r + '_rune'))
   any('robe_school', MAGIC_ROBES.filter(a => a.rune).map(a => 'irons_spellbooks:' + a.set + '_chestplate'))
-  any('armor_light', ZA_COLORS.map(c => ZA + c.light[1]))
-  any('armor_middle', ZA_COLORS.map(c => ZA + c.middle[1]))
-  any('armor_full', ZA_COLORS.map(c => ZA + c.full + 'chestplate'))
+  any('armor_light', ['fracturepoint:ratnik_chestplate'])
+  any('armor_middle', ['fracturepoint:fsb_soldier_chestplate'])
+  any('armor_full', ['fracturepoint:sso_soldier_chestplate'])
   // Свиток эпохи — по уровню заклинания; если уровень с эпохой не вырос, он засчитан за более раннюю.
   var scrolls = [{}, {}, {}, {}, {}]
   for (var sp in MAGIC_SPELLS) {

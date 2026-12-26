@@ -279,45 +279,50 @@ function chooseGearEpoch(server, captain, defender) {
 
 function chooseGun(epoch, captain) {
   var pools = POOLS[epoch]
-  if (captain) return pickFrom(pools.captain)
+  if (captain) return { id: pickFrom(pools.captain), role: 'captain' }
   var role = pickWeighted(ROLE_WEIGHTS[epoch])
   if (!pools[role] || pools[role].length === 0) role = 'rifleman'
-  return pickFrom(pools[role])
+  return { id: pickFrom(pools[role]), role: role }
 }
 
 // Броня: набор — [шлем, нагрудник, поножи, ботинки], null — пусто; parts — шанс каждой части.
-// У капитана на голове знамя (по нему его узнают игра, награда и чертежи), поэтому шлема у него нет.
+// rank — рядовые, heavy и marksman — по роли оружия (нет своего набора — как рядовые), captain — капитан.
 const ARMOR_IMM = k => ['helmet', 'chestplate', 'leggings', 'boots'].map(s => 'immersive_armors:' + k + '_' + s)
 const ARMOR_VAN = k => ['helmet', 'chestplate', 'leggings', 'boots'].map(s => 'minecraft:' + k + '_' + s)
-const ARMOR_ZRK = (head, chest, legs, boots) => [head, chest, legs, boots].map(s => 'zrikons_military_armor:' + s)
+const ARMOR_FP = (head, chest, legs, boots) => [head, chest, legs, boots].map(s => 'fracturepoint:' + s)
 const ARMOR_IRON = ARMOR_VAN('iron')
-const ARMOR_HEAVY = ARMOR_IMM('heavy')
 const ARMOR_STEAM = ARMOR_IMM('steampunk')
 const ARMOR_CHAIN = ARMOR_VAN('chainmail')
 const RAIDER_ARMOR = {
-  1: { rank: [{ set: ARMOR_CHAIN, parts: 0.35 }], captain: { set: [null, ARMOR_STEAM[1], null, ARMOR_STEAM[3]], parts: 1 } },
+  0: { rank: [], captain: { set: ['minecraft:leather_helmet', null, null, null], parts: 1 } },
+  1: { rank: [{ set: ARMOR_CHAIN, parts: 0.35 }], captain: { set: [ARMOR_STEAM[0], ARMOR_STEAM[1], null, ARMOR_STEAM[3]], parts: 1 } },
   2: { rank: [{ set: ARMOR_CHAIN, parts: 0.7 }, { set: ARMOR_IRON, parts: 0.7 }], captain: { set: ARMOR_STEAM, parts: 1 } },
   3: {
-    rank: [{ set: ARMOR_IRON, parts: 0.9 }, { set: [ARMOR_HEAVY[0], ARMOR_IRON[1], ARMOR_IRON[2], ARMOR_HEAVY[3]], parts: 0.9 }],
-    captain: { set: ARMOR_HEAVY, parts: 1 }
+    rank: [{ set: ARMOR_FP('ratnik_helmet', 'ratnik_chestplate', 'ratnik_leggings', 'ratnik_boots'), parts: 0.9 }],
+    heavy: [{ set: ARMOR_FP('ru_helmet', 'mashinegunner_ru_chestplate', 'ratnik_leggings', 'ratnik_boots'), parts: 1 }],
+    captain: { set: ARMOR_FP('ru_helmet', 'squad_lider_ru_chestplate', 'ratnik_leggings', 'ratnik_boots'), parts: 1 }
   },
   4: {
-    rank: [
-      { set: ARMOR_ZRK('spec_ops_light_helmet', 'spec_ops_light_chestplate', 'spec_ops_full_leggings', 'spec_ops_full_boots'), parts: 1 },
-      { set: ARMOR_ZRK('spec_ops_middle_helmet_helmet', 'spec_ops_middle_helmet_chestplate', 'spec_ops_full_leggings', 'spec_ops_full_boots'), parts: 1 }
-    ],
-    captain: { set: ARMOR_ZRK('military_armor_spec_ops_black_helmet', 'military_armor_spec_ops_black_chestplate', 'military_armor_spec_ops_black_leggings', 'military_armor_spec_ops_black_boots'), parts: 1 }
+    rank: [{ set: ARMOR_FP('fsb_soldier_helmet', 'fsb_soldier_chestplate', 'fsb_leggings', 'fsb_boots'), parts: 1 }],
+    heavy: [{ set: ARMOR_FP('fsb_machine_gunner_helmet', 'fsb_machine_gunner_chestplate', 'fsb_leggings', 'fsb_boots'), parts: 1 }],
+    marksman: [{ set: ARMOR_FP('sso_soldier_helmet', 'sso_soldier_chestplate', 'sso_soldier_leggings', 'sso_boots'), parts: 1 }],
+    captain: { set: ARMOR_FP('sso_squad_leader_helmet', 'sso_squad_leader_chestplate', 'sso_squad_leader_leggings', 'sso_boots'), parts: 1 }
+  },
+  5: {
+    rank: [{ set: ARMOR_FP('rys_t_black_helmet', 'beta7_chestplate', 'beta7_leggings', 'beta7_boots'), parts: 1 }],
+    heavy: [{ set: ARMOR_FP('insurgency_commander_helmet', 'insurgency_commander_chestplate', 'beta7_leggings', 'beta7_boots'), parts: 1 }],
+    captain: { set: ARMOR_FP('beta7_nvg_helmet', 'beta7_chestplate', 'beta7_leggings', 'beta7_boots'), parts: 1 }
   }
 }
-RAIDER_ARMOR['5'] = RAIDER_ARMOR['4']
 
-function giveArmor(entity, epoch, captain) {
+function giveArmor(entity, epoch, captain, role) {
   var gear = RAIDER_ARMOR[epoch]
   if (!gear) return
-  var pick = captain ? gear.captain : pickFrom(gear.rank)
+  var pick = captain ? gear.captain : pickFrom(gear[role] || gear.rank)
+  if (!pick) return
   var slots = [EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET]
   for (var i = 0; i < 4; i++) {
-    if (!pick.set[i] || (captain && i === 0) || Math.random() > pick.parts) continue
+    if (!pick.set[i] || Math.random() > pick.parts) continue
     if (!entity.getItemBySlot(slots[i]).isEmpty()) continue
     entity.setItemSlot(slots[i], Item.of(pick.set[i]))
     entity.setDropChance(slots[i], 0)
@@ -349,10 +354,12 @@ EntityEvents.spawned('minecraft:pillager', event => {
   try { armPillager(event) } catch (e) { console.error('[epochs] ошибка вооружения: ' + e) }
 })
 
-function giveLeaderBanner(server, entity) {
-  var patterns = server.registryAccess().lookupOrThrow(Registries.BANNER_PATTERN)
-  entity.setItemSlot(EquipmentSlot.HEAD, Raid.getLeaderBannerInstance(patterns))
-  entity.setDropChance(EquipmentSlot.HEAD, 2.0)
+// Капитана скрипты узнают по isPatrolLeader(). Игра вешает ему знамя на голову: сначала ставим флаг
+// (на случай, если было только знамя), потом снимаем знамя, чтобы освободить место шлему.
+function markCaptain(entity) {
+  entity.setPatrolLeader(true)
+  if (String(entity.getItemBySlot(EquipmentSlot.HEAD).id) === 'minecraft:white_banner') entity.setItemSlot(EquipmentSlot.HEAD, Item.of('minecraft:air'))
+  if (!entity.hasCustomName()) entity.setCustomName(Text.gold('Капитан разбойников'))
 }
 
 function armPillager(event) {
@@ -364,12 +371,16 @@ function armPillager(event) {
   var head = entity.getItemBySlot(EquipmentSlot.HEAD)
   var captain = entity.isPatrolLeader() || (!head.isEmpty() && String(head.id) === 'minecraft:white_banner')
   var defender = entity.isPersistenceRequired()
-  if (captain && head.isEmpty()) giveLeaderBanner(event.server, entity)
+  if (captain) markCaptain(entity)
   var gearEpoch = chooseGearEpoch(event.server, captain, defender)
-  if (gearEpoch <= 0) return
-  giveArmor(entity, gearEpoch, captain)
+  if (gearEpoch <= 0) {
+    if (captain) giveArmor(entity, 0, true)
+    return
+  }
+  var gun = chooseGun(gearEpoch, captain)
+  giveArmor(entity, gearEpoch, captain, gun.role)
   if (captain) giveCaptainHealth(entity, gearEpoch)
-  entity.setItemSlot(EquipmentSlot.MAINHAND, makeGun(chooseGun(gearEpoch, captain)))
+  entity.setItemSlot(EquipmentSlot.MAINHAND, makeGun(gun.id))
   entity.setDropChance(EquipmentSlot.MAINHAND, 0)
 }
 
@@ -418,7 +429,6 @@ function epochCaptainCommand(ctx) {
     mob.setPos(pos.x(), pos.y(), pos.z())
     mob.finalizeSpawn(level, level.getCurrentDifficultyAt(mob.blockPosition()), MobSpawnType.COMMAND, null)
     mob.setPatrolLeader(true)
-    giveLeaderBanner(src.server, mob)
     level.addFreshEntity(mob)
     src.sendSystemMessage(Text.of('Капитан призван'))
   } catch (err) {
@@ -435,4 +445,12 @@ ServerEvents.commandRegistry(event => {
     .then(Commands.literal('captain').executes(ctx => epochCaptainCommand(ctx)))
     .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, 5)).executes(ctx => epochSetCommand(ctx))))
   )
+})
+
+// Зловещая бутылочка (запуск рейда): ваниль даёт её только за капитана со знаменем, поэтому отдаём сами.
+EntityEvents.death('minecraft:pillager', event => {
+  var mob = event.entity
+  var killer = event.source.player
+  if (!killer || killer.isFake() || !mob.isPatrolLeader() || mob.hasActiveRaid()) return
+  mob.block.popItem(Item.of('minecraft:ominous_bottle[minecraft:ominous_bottle_amplifier=' + Math.floor(Math.random() * 5) + ']'))
 })

@@ -5,4 +5,4 @@ side = "client"
 [download]
 url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/client_scripts/hide_items.js"
 hash-format = "sha1"
-hash = "9f7e569a230775d3e81fa4745596fe4dc292574e"
+hash = "7d074497e3b63ecc6fbe55647a616082735d9fd4"

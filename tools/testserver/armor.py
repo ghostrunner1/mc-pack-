@@ -2,16 +2,16 @@ import time,subprocess,os
 def s(c):
     with open('/tmp/in','w') as f: f.write(c+'\n')
 def shot(n): subprocess.run(['import','-window','root',f'/tmp/cl/{n}.png'],env=dict(os.environ,DISPLAY=':7'))
-I='immersive_armors:';Z='zrikons_military_armor:';M='minecraft:'
+I='immersive_armors:';Z='fracturepoint:';M='minecraft:'
 im=lambda k:[I+k+'_'+p for p in('boots','leggings','chestplate','helmet')]
 va=lambda k:[M+k+'_'+p for p in('boots','leggings','chestplate','helmet')]
-F=[Z+'spec_ops_full_boots',Z+'spec_ops_full_leggings']
-B=[Z+'military_armor_spec_ops_black_boots',Z+'military_armor_spec_ops_black_leggings']
-W=[Z+'spec_ops_full_winter_boots',Z+'spec_ops_full_winter_leggings']
+F=[Z+'sso_boots',Z+'sso_soldier_leggings']
+B=[Z+'beta7_boots',Z+'beta7_leggings']
+W=[Z+'sso_boots',Z+'sso_soldier_leggings']
 sp=im('steampunk');hv=im('heavy')
 G={'a1':[('Э1 рядовой: кольчуга частично',[None,None,'minecraft:chainmail_chestplate',None]),('Э1 капитан: часть Steampunk',[None,None,sp[2],sp[3]]),('Э2 рядовой: железо',va('iron')),('Э2 капитан: Steampunk',sp),('Э3: Heavy',hv)],
-'a2':[('Спецназ лёгкий',F+[Z+'spec_ops_light_chestplate',Z+'spec_ops_light_helmet']),('Спецназ средний',F+[Z+'spec_ops_middle_helmet_chestplate',Z+'spec_ops_middle_helmet_helmet']),('Спецназ полный',F+[Z+'spec_ops_full_chestplate',Z+'spec_ops_full_helmet']),('Чёрный лёгкий',B+[Z+'spec_ops_light_black_chestplate',Z+'spec_ops_light_black_helmet']),('Чёрный средний',B+[Z+'spec_ops_middle_helmet_black_chestplate',Z+'spec_ops_middle_helmet_black_helmet'])],
-'a3':[('Чёрный полный',B+[Z+'military_armor_spec_ops_black_chestplate',Z+'military_armor_spec_ops_black_helmet']),('Зимний лёгкий',W+[Z+'spec_ops_light_winter_chestplate',Z+'spec_ops_light_winter_helmet']),('Зимний полный',W+[Z+'spec_ops_full_winter_chestplate',Z+'spec_ops_full_winter_helmet']),('Костюм пилота',[Z+'pilot_suite_'+p for p in('boots','leggings','chestplate','helmet')]),('Незерит (для сравнения)',va('netherite'))]}
+'a2':[('Ратник',F+[Z+'ratnik_chestplate',Z+'ratnik_helmet']),('ФСБ',F+[Z+'fsb_soldier_chestplate',Z+'fsb_soldier_helmet']),('ССО',F+[Z+'sso_soldier_chestplate',Z+'sso_soldier_helmet']),('Чёрный лёгкий',B+[Z+'beta7_chestplate',Z+'rys_t_black_helmet']),('Чёрный средний',B+[Z+'beta7_chestplate',Z+'rys_t_black_helmet'])],
+'a3':[('Beta 7',B+[Z+'beta7_chestplate',Z+'rys_t_black_helmet']),('Зимний лёгкий',W+[Z+'ratnik_chestplate',Z+'ratnik_helmet']),('Зимний полный',W+[Z+'sso_soldier_chestplate',Z+'sso_soldier_helmet']),('Костюм пилота',[Z+'pilot_suite_'+p for p in('boots','leggings','chestplate','helmet')]),('Незерит (для сравнения)',va('netherite'))]}
 nbt=lambda a:'ArmorItems:['+','.join('{id:"%s",count:1}'%x if x else '{}' for x in a)+']'
 s('gamemode spectator Tester');s('time set 5000');s('gamerule doDaylightCycle false');s('gamerule doMobSpawning false');s('weather clear');s('gamerule sendCommandFeedback false');s('forceload add -16 -16 32 16');time.sleep(2)
 s('fill -4 248 -6 18 248 6 minecraft:smooth_stone');s('fill -4 249 4 18 254 4 minecraft:gray_concrete');s('epoch set 3');s('tp Tester 6.5 249.9 -4.6 0 6');time.sleep(8)

@@ -403,7 +403,7 @@
 			x: 12.0d
 			y: -3.0d
 			icon: {
-				id: "zrikons_military_armor:spec_ops_light_chestplate"
+				id: "fracturepoint:ratnik_chestplate"
 				count: 1
 			}
 			dependencies: [
@@ -417,7 +417,7 @@
 					advancement: "mcpack:quest/armor_light"
 					criterion: ""
 					icon: {
-						id: "zrikons_military_armor:spec_ops_light_chestplate"
+						id: "fracturepoint:ratnik_chestplate"
 						count: 1
 					}
 				}

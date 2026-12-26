@@ -330,7 +330,7 @@
 			x: 3.0d
 			y: 1.5d
 			icon: {
-				id: "zrikons_military_armor:spec_ops_middle_helmet_chestplate"
+				id: "fracturepoint:fsb_soldier_chestplate"
 				count: 1
 			}
 			dependencies: [
@@ -343,7 +343,7 @@
 					advancement: "mcpack:quest/armor_middle"
 					criterion: ""
 					icon: {
-						id: "zrikons_military_armor:spec_ops_middle_helmet_chestplate"
+						id: "fracturepoint:fsb_soldier_chestplate"
 						count: 1
 					}
 				}
@@ -364,7 +364,7 @@
 			x: 6.0d
 			y: 1.5d
 			icon: {
-				id: "zrikons_military_armor:military_armor_spec_ops_black_chestplate"
+				id: "fracturepoint:sso_soldier_chestplate"
 				count: 1
 			}
 			shape: "hexagon"
@@ -379,7 +379,7 @@
 					advancement: "mcpack:quest/armor_full"
 					criterion: ""
 					icon: {
-						id: "zrikons_military_armor:military_armor_spec_ops_black_chestplate"
+						id: "fracturepoint:sso_soldier_chestplate"
 						count: 1
 					}
 				}
@@ -409,7 +409,7 @@
 			x: 6.0d
 			y: 3.25d
 			icon: {
-				id: "zrikons_military_armor:pilot_suite_chestplate"
+				id: "fracturepoint:nvg_goggles"
 				count: 1
 			}
 			dependencies: [
@@ -421,7 +421,15 @@
 					id: "7123E02B521E6B15"
 					type: "item"
 					item: {
-						id: "zrikons_military_armor:pilot_suite_chestplate"
+						id: "fracturepoint:nvg_goggles"
+						count: 1
+					}
+				}
+				{
+					id: "126939A4242385B4"
+					type: "item"
+					item: {
+						id: "fracturepoint:nvg_battery"
 						count: 1
 					}
 				}

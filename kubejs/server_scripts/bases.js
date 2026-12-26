@@ -224,7 +224,9 @@ function baseSpawnGuard(level, pos, key, captain) {
 function baseSweepStrays(level, b, late) {
   level.getEntitiesWithin(AABB.of(b.x0 - 8, b.y0 - 8, b.z0 - 8, b.x1 + 8, b.y1 + 8, b.z1 + 8)).forEach(e => {
     if (!/^minecraft:(pillager|evoker|vindicator|vex)$/.test(String(e.type))) return
-    if (e.persistentData.getString('mcpackBase') || e.hasCustomName()) return
+    if (e.persistentData.getString('mcpackBase')) return
+    // Имя «Капитан разбойников» выдаёт epochs.js, это не чужой именной моб
+    if (e.hasCustomName() && !(String(e.type) === 'minecraft:pillager' && e.isPatrolLeader())) return
     if (late && !e.isPersistenceRequired()) return
     e.discard()
   })

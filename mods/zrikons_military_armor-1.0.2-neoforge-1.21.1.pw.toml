@@ -1,8 +1,0 @@
-name = "zrikons_military_armor-1.0.2-neoforge-1.21.1"
-filename = "zrikons_military_armor-1.0.2-neoforge-1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/TbpolJwJ/versions/pGTyY70z/zrikons_military_armor-1.0.2-neoforge-1.21.1.jar"
-hash-format = "sha1"
-hash = "e05fdb408c9ed618a3efc454c5cb01c42be3606c"

@@ -14,6 +14,10 @@ hash = "9e5b7aafa53ae3bfb4574e7d07d65fffc86592e5e21dde4d75f9edbd11afb6b9"
 metafile = true
 
 [[files]]
+file = "config/fracturepoint-server.toml"
+hash = "9d95aad467b297b829eb4ef9040af0282f79cc3915f130cb26c76a56cd154d98"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "b347f1367484be84e150d2f9949eac501e36671bbce80f278cb42097690d78f9"
 
@@ -27,11 +31,11 @@ hash = "cf1317454322e1a15f69c2de25044f33628239e0a37d9acc868b232ba4a9e57c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch3.snbt"
-hash = "9a7a0dbbf980ab8f8459dcfb5c6f631e9221a2fd1c706ce70eb8bfad67ad0837"
+hash = "085bd686a167555240a9c3ee14c0b9327bed1c3cb49efee2a46da0749c5d5fef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch4.snbt"
-hash = "9732f25aa22cdb70de3f3804b1ede9c37c9739b9f735ad139641f445663d5012"
+hash = "487b110c7f4a980f479f83f8921881d008671ccbca86652f01f1e250f679d8d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/raiders.snbt"
@@ -47,7 +51,7 @@ hash = "4caceece5c0613afb9417209d643579ceb7130d5b07c9aff21b6f2250dc3a19d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "2ef00ca6add74a9833ae1f5d8d9192e51490a77669b4ebc577a595c6d1e3cde6"
+hash = "a415ebaaa9b7c378deee3b64bf59b87a454f90913a49b6e8e4ead4df7fcba19f"
 
 [[files]]
 file = "config/graveyard.json5"
@@ -1587,7 +1591,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/client_scripts/hide_items.js.pw.toml"
-hash = "7aa751b4e6426aaa3da085c755d3d7dc4d8a2ceab8b6d637d2c3477819c273ba"
+hash = "cedb91d850b5c754bd9e3020c9a5f11f9a4d16503ab12c60aff44bb71e6bff92"
 metafile = true
 
 [[files]]
@@ -1800,11 +1804,11 @@ hash = "4174f9c447ce000fbe8d7046a75c7b11e73b2bfbb6f13b52833c8de19fc20517"
 
 [[files]]
 file = "kubejs/server_scripts/armor.js"
-hash = "720b68e071fc82910589339f505654773a1803a9ec5556063d1069211496a438"
+hash = "fd37b788d808250ff9ce4769d9dcc05474adb5ea0ba6d6ee887a0cb47ac7f413"
 
 [[files]]
 file = "kubejs/server_scripts/bases.js"
-hash = "ad0f23e234878613e960965420836c1f4922c44b9abc3b54f1f8ba36624daec5"
+hash = "7c15bf814336c48c4bb767d941df6959f77bca4afc7cb7dcda353eead7624bba"
 
 [[files]]
 file = "kubejs/server_scripts/blueprints.js"
@@ -1836,7 +1840,7 @@ hash = "ca3ad577f3bae6567fa0058ddd60cb0c9e115f410048f29bbce2cab8905efc41"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "dff63b7c7f374f8453496d13f769912a6f51576de937a67677827d9fa609e516"
+hash = "2f32be6ed054d70c41cf52b9573fbc4f586dfaa4a8124cba232a20e2c2f69068"
 
 [[files]]
 file = "kubejs/server_scripts/friend_mods.js"
@@ -1844,7 +1848,7 @@ hash = "e7e489c986551adae17cf8a899f864e2ca8ecb9587367d5a006866b29e016404"
 
 [[files]]
 file = "kubejs/server_scripts/general.js"
-hash = "fc80cbcacd2be0c51cec57e7b632df3dec7be70a85fbf530ac8af61eb03e3855"
+hash = "def7d05fe45970c888e423b47b2fb0b9b78665b9ff01e052ad73dab3bcd152a7"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
@@ -1860,7 +1864,7 @@ hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 
 [[files]]
 file = "kubejs/server_scripts/quests.js"
-hash = "716d4f935680d605438c495a39e164573afc116b9b316ef4e31fe6fcc4a46c4d"
+hash = "9954962a63d3569fd17ed573b63499db18b0d92ce76b4852ce1770fd25e9c2d8"
 
 [[files]]
 file = "kubejs/server_scripts/raider_damage.js"
@@ -1909,10 +1913,6 @@ hash = "ae6b492753f3b170b2b9a1e3af1274401d691f20035f816c5f1045b15541b9c1"
 [[files]]
 file = "kubejs/startup_scripts/weapons_items.js"
 hash = "c899dab5ba8b2b393cb206d29b1ff574e4c1b45da9b5a65ef1b8092c193dfc19"
-
-[[files]]
-file = "kubejs/startup_scripts/zrikons_armor_fix.js"
-hash = "394ed5116bfc51cd9b2d63d93ce2392c1b04e3f796072dceec0ffce7ef701ffe"
 
 [[files]]
 file = "mods/ApothicAttributes-1.21.1-2.11.0.pw.toml"
@@ -3138,11 +3138,6 @@ metafile = true
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.pw.toml"
 hash = "a11ef78c8c671a36abf9459b345bdb763b59b612db654be41de719dd8bcec3f4"
-metafile = true
-
-[[files]]
-file = "mods/zrikons_military_armor-1.0.2-neoforge-1.21.1.pw.toml"
-hash = "cf22d3fab1edd977936893b3584c4786986cc3edb32a2c3d09a26b1e9c5b92d2"
 metafile = true
 
 [[files]]

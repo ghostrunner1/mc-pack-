@@ -1,9 +1,9 @@
 cd /tmp/srv; rm -f logs/latest.log logs/kubejs/*.log
 H='NoAI:1b,Silent:1b,PersistenceRequired:1b'
 tgt(){ echo "summon husk 0.5 -60 $1 {$H,Tags:[$2],Rotation:[180f,0f],Health:500f,ArmorItems:$3,attributes:[{id:\"minecraft:generic.max_health\",base:500},{id:\"minecraft:generic.armor\",base:0},{id:\"minecraft:generic.knockback_resistance\",base:1}]}"; }
-N='[{},{},{},{}]'; Z=zrikons_military_armor:
+N='[{},{},{},{}]'; Z=fracturepoint:
 I='[{id:"iron_boots",count:1},{id:"iron_leggings",count:1},{id:"iron_chestplate",count:1},{id:"iron_helmet",count:1}]'
-S="[{id:\"${Z}spec_ops_full_boots\",count:1},{id:\"${Z}spec_ops_full_leggings\",count:1},{id:\"${Z}spec_ops_full_chestplate\",count:1},{id:\"${Z}spec_ops_full_helmet\",count:1}]"
+S="[{id:\"${Z}sso_boots\",count:1},{id:\"${Z}sso_soldier_leggings\",count:1},{id:\"${Z}sso_soldier_chestplate\",count:1},{id:\"${Z}sso_soldier_helmet\",count:1}]"
 gun(){ echo "summon husk 0.5 -60 0.5 {$H,Tags:[S],Rotation:[0f,0f],ArmorItems:$N}"; }
 (for i in $(seq 1 200); do sleep 1; grep -aq 'Done (' logs/latest.log 2>/dev/null && break; done; sleep 2
 echo 'forceload add -16 -16 16 48'; echo 'gamerule doMobSpawning false'; echo 'gamerule mobGriefing false'; echo reload; sleep 9
