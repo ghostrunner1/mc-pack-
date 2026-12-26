@@ -3,6 +3,6 @@ filename = "gun_barrel_pistol_5.obj"
 side = "client"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/weapons3d/gun_barrel_pistol_5.obj"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/weapons3d/gun_barrel_pistol_5.obj"
 hash-format = "sha1"
 hash = "63887a3d783581dc253f83f1b6e8482758acf7f1"

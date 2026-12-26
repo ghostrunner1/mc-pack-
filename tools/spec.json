@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test17",
+ "version": "2.0.0-alpha.90",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -9,7 +9,7 @@
   ".github",
   "tools"
  ],
- "raw_base": "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/",
+ "raw_base": "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/",
  "raw": {
   "README.md": "# Create Aeronautics — NeoForge 1.21.1\n\nCreate + физика (Sable / Create Aeronautics). На сервер пока не залита. Старая сборка JJK Create (Forge 1.20.1) — в ветке jjk.\n\npack.toml: https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack.toml\nmacOS (Apple Silicon, macOS 15.4+): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac.toml\nmacOS (Intel): https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/pack-mac-intel.toml\n\nГенератор: tools/packgen.py + tools/spec.json.\n"
  },
@@ -2149,11 +2149,6 @@
   {
    "path": "kubejs/startup_scripts/magic_armor.js",
    "local": "repo:kubejs/startup_scripts/magic_armor.js",
-   "side": "both"
-  },
-  {
-   "path": "config/create-server.toml",
-   "local": "repo:config/create-server.toml",
    "side": "both"
   },
   {

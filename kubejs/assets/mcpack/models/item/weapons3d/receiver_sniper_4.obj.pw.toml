@@ -3,6 +3,6 @@ filename = "receiver_sniper_4.obj"
 side = "client"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/weapons3d/receiver_sniper_4.obj"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/weapons3d/receiver_sniper_4.obj"
 hash-format = "sha1"
 hash = "c81c2f80fc8aa7b7f421c9e7f5fcb8d108a709b4"

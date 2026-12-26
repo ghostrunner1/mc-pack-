@@ -3,6 +3,6 @@ filename = "unfinished_shotgun_2.png"
 side = "client"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/textures/item/weapons3d/unfinished_shotgun_2.png"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/textures/item/weapons3d/unfinished_shotgun_2.png"
 hash-format = "sha1"
 hash = "447d7ce891738c570cedea5b4ec74b3c236da552"

@@ -3,6 +3,6 @@ filename = "unfinished_sniper_1.json"
 side = "client"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/unfinished_sniper_1.json"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/unfinished_sniper_1.json"
 hash-format = "sha1"
 hash = "6bccc044637a8eafda4ec74cc085c6d734e9aa4e"

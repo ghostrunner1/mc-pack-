@@ -3,6 +3,6 @@ filename = "gun_stock_smg_5.obj"
 side = "client"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/weapons3d/gun_stock_smg_5.obj"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/weapons3d/gun_stock_smg_5.obj"
 hash-format = "sha1"
 hash = "3c12f3e49553f82667230c323c7a471c2c4f6013"
