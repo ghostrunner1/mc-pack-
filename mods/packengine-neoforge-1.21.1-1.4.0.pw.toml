@@ -1,0 +1,8 @@
+name = "packengine-neoforge-1.21.1-1.4.0"
+filename = "packengine-neoforge-1.21.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10479/1/packengine-neoforge-1.21.1-1.4.0.jar"
+hash-format = "sha1"
+hash = "53479d242a01f062ac8e3f6104784c340b53ab8e"

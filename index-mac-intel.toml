@@ -2574,6 +2574,11 @@ hash = "d95fc2cfe19d5d9617c18a42aeedcc978b4b53393947cb039430bd2af23e9328"
 metafile = true
 
 [[files]]
+file = "mods/fracturepoint-neoforge-1.21.1-4.2.0.pw.toml"
+hash = "163fefb6d86d0ea09f61eac69fdd622c831c267595669d583133a3d9a264702f"
+metafile = true
+
+[[files]]
 file = "mods/fruitsdelight-1.2.14+2.pw.toml"
 hash = "2f7c70a5ee2493f3edb378edbf84692075f0abdcc96a3a474c0d2dbfbeda4016"
 metafile = true
@@ -2854,6 +2859,11 @@ metafile = true
 [[files]]
 file = "mods/overpressure-0.1.7.4.pw.toml"
 hash = "adaa8cb978bdffda62c8a5c2026e139605ca887d7864370de0dfbbfcf8c5acea"
+metafile = true
+
+[[files]]
+file = "mods/packengine-neoforge-1.21.1-1.4.0.pw.toml"
+hash = "25a5cc4894b2415ed79cd8546539fee22f74f9ce8b204e42c541e249955c62c2"
 metafile = true
 
 [[files]]

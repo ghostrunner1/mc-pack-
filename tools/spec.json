@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test5",
+ "version": "2.0.0-alpha.90-test6",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -3683,6 +3683,18 @@
   {
    "path": "kubejs/server_scripts/crop_seasons.js",
    "local": "repo:kubejs/server_scripts/crop_seasons.js",
+   "side": "both"
+  },
+  {
+   "path": "mods/fracturepoint-neoforge-1.21.1-4.2.0.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10319/489/fracturepoint-neoforge-1.21.1-4.2.0.jar",
+   "hash": "5f1a7a50b567661a545d0641f18a70c24b7711ed",
+   "side": "both"
+  },
+  {
+   "path": "mods/packengine-neoforge-1.21.1-1.4.0.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10479/1/packengine-neoforge-1.21.1-1.4.0.jar",
+   "hash": "53479d242a01f062ac8e3f6104784c340b53ab8e",
    "side": "both"
   }
  ]
