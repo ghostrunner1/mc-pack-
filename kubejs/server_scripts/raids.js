@@ -2,14 +2,16 @@
 // База — место, где стоит кровать игрока в обычном мире. Налёт начинается днём и только если рядом с кроватью кто-то есть,
 // иначе ждёт. За минуту приходит предупреждение. Каждый третий налёт вместо капитана ведёт Килла (bosses.js).
 // Отряд ничего не ломает: гранатомётов у него нет (epochs.js), стекло от его пуль не бьётся (startup_scripts/raid_glass.js).
-// Состояние: persistentData.mcpackRaids (day — день последнего налёта, count — сколько их было).
-// Админу: /epoch raid — налёт прямо сейчас, /epoch raid killa — с Киллой.
+// Состояние: persistentData.mcpackRaids (passed — сколько дней прошло с последнего налёта, day — день прошлой проверки, count — сколько налётов было).
+// Админу: /epoch raid — налёт прямо сейчас, /epoch raid killa — с Киллой, /epoch raid when — когда следующий и чего не хватает.
 const RAID_EPOCH = 3
 const RAID_DAYS = 5
 const RAID_SQUAD = [6, 8]
 const RAID_KILLA_EACH = 3
 const RAID_HOME = 32           // так близко к кровати кто-то должен быть
-const RAID_FROM = [60, 80]     // расстояние от кровати, на котором появляется отряд
+// Расстояние от кровати, на котором появляется отряд, и сколько блоков должно быть до игроков.
+// Второй и третий вариант — для малой дальности прорисовки, когда дальние чанки не загружены.
+const RAID_FROM = [[60, 80, 40], [44, 60, 32], [28, 44, 20]]
 const RAID_WARN_TICKS = 1200
 const RAID_LIMIT_TICKS = 18000 // через 15 минут недобитые уходят
 const RaidBed = Java.loadClass('net.minecraft.world.level.block.BedBlock')
@@ -17,7 +19,7 @@ const RAID_LIVE = { raid: null }
 
 function raidData(server) {
   var d = server.persistentData
-  if (!d.contains('mcpackRaids')) d.put('mcpackRaids', { day: baseDay(server), count: 0 })
+  if (!d.contains('mcpackRaids')) d.put('mcpackRaids', { day: baseDay(server), passed: 0, count: 0 })
   return d.getCompound('mcpackRaids')
 }
 
@@ -47,16 +49,17 @@ function raidSurface(level, x, z) {
 }
 
 function raidPlace(level, home) {
-  for (var i = 0; i < 60; i++) {
+  for (var i = 0; i < RAID_FROM.length * 60; i++) {
+    var from = RAID_FROM[Math.floor(i / 60)]
     var a = Math.random() * Math.PI * 2
-    var r = RAID_FROM[0] + Math.random() * (RAID_FROM[1] - RAID_FROM[0])
+    var r = from[0] + Math.random() * (from[1] - from[0])
     var x = Math.floor(home.getX() + Math.cos(a) * r)
     var z = Math.floor(home.getZ() + Math.sin(a) * r)
     var pos = raidSurface(level, x, z)
     if (!pos || Math.abs(pos.getY() - home.getY()) > 40) continue
     // Не на глазах у игрока, но и не там, где мобы стоят на месте
     if (!level.isPositionEntityTicking(pos)) continue
-    if (level.server.players.some(p => p.level === level && p.distanceToSqr(x, pos.getY(), z) < 40 * 40)) continue
+    if (level.server.players.some(p => p.level === level && p.distanceToSqr(x, pos.getY(), z) < from[2] * from[2])) continue
     return pos
   }
   return null
@@ -157,18 +160,44 @@ function raidWarn(level, home, killa) {
   raidTell(level, home, Text.red('⚔ Дозорные заметили отряд разбойников: через минуту будут у базы.').append(killa ? Text.darkRed(' Их ведёт Килла!') : Text.of('')))
 }
 
+// Дни копим сами: /time set возвращает мир в день 0, и простая разница дней обнулилась бы
+function raidDays(server) {
+  var d = raidData(server)
+  var day = baseDay(server)
+  if (day > d.getInt('day')) d.putInt('passed', d.getInt('passed') + day - d.getInt('day'))
+  if (day !== d.getInt('day')) d.putInt('day', day)
+  return d.getInt('passed')
+}
+
+function raidDaytime(level) {
+  var hour = Number(level.getDayTime()) % 24000
+  return hour >= 1000 && hour <= 9000
+}
+
 function raidPlan(level) {
   var server = level.server
   if (server.persistentData.getInt('epoch') < RAID_EPOCH) return
-  var d = raidData(server)
-  var day = baseDay(server)
-  if (day < d.getInt('day')) d.putInt('day', day)
-  if (day - d.getInt('day') < RAID_DAYS) return
-  var hour = Number(level.getDayTime()) % 24000
-  if (hour < 1000 || hour > 9000) return
+  if (raidDays(server) < RAID_DAYS || !raidDaytime(level) || String(server.getWorldData().getDifficulty()) === 'PEACEFUL') return
   var homes = raidHomes(level)
   if (homes.length === 0) return
-  raidWarn(level, homes[Math.floor(Math.random() * homes.length)], (d.getInt('count') + 1) % RAID_KILLA_EACH === 0)
+  raidWarn(level, homes[Math.floor(Math.random() * homes.length)], (raidData(server).getInt('count') + 1) % RAID_KILLA_EACH === 0)
+}
+
+function raidWhen(ctx) {
+  var server = ctx.source.server
+  var level = server.overworld()
+  var say = (ok, text) => ctx.source.sendSystemMessage(ok ? Text.green('✔ ' + text) : Text.red('✘ ' + text))
+  try {
+    var epoch = server.persistentData.getInt('epoch')
+    var passed = epoch < RAID_EPOCH ? 0 : raidDays(server)
+    if (RAID_LIVE.raid) ctx.source.sendSystemMessage(Text.gold(RAID_LIVE.raid.phase === 'warn' ? 'Налёт начнётся меньше чем через минуту' : 'Налёт уже идёт'))
+    say(epoch >= RAID_EPOCH, 'Эпоха ' + epoch + ' (нужна ' + RAID_EPOCH + ' или выше)')
+    say(passed >= RAID_DAYS, 'Прошло дней: ' + passed + ' из ' + RAID_DAYS)
+    say(raidDaytime(level), 'Сейчас день')
+    say(String(server.getWorldData().getDifficulty()) !== 'PEACEFUL', 'Сложность не мирная')
+    say(raidHomes(level).length > 0, 'Игрок в выживании не дальше ' + RAID_HOME + ' блоков от своей кровати (в ней надо было лечь)')
+  } catch (err) { ctx.source.sendSystemMessage(Text.red('/epoch raid when: ' + err)) }
+  return 1
 }
 
 ServerEvents.tick(event => {
@@ -182,6 +211,7 @@ ServerEvents.tick(event => {
       if (raidSpawn(level, raid.home, raid.killa)) {
         var d = raidData(event.server)
         d.putInt('day', baseDay(event.server))
+        d.putInt('passed', 0)
         d.putInt('count', d.getInt('count') + 1)
         raidTell(level, raid.home, Text.red('⚔ Налёт! Отряд идёт с ' + raidSide(raid.home, RAID_LIVE.raid.mobs[0]) + '.'))
       } else console.warn('[raids] негде поставить отряд у ' + raid.home)
@@ -201,6 +231,10 @@ function raidCommand(ctx, killa) {
     var level = ctx.source.server.overworld()
     if (RAID_LIVE.raid) {
       ctx.source.sendSystemMessage(Text.gray('Налёт уже идёт'))
+      return 1
+    }
+    if (String(level.server.getWorldData().getDifficulty()) === 'PEACEFUL') {
+      ctx.source.sendSystemMessage(Text.red('Мирная сложность: разбойники сразу исчезнут'))
       return 1
     }
     var ok = raidSpawn(level, BaseBlockPos.containing(ctx.source.position), killa)

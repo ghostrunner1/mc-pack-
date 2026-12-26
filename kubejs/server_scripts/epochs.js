@@ -448,7 +448,7 @@ ServerEvents.commandRegistry(event => {
     .executes(ctx => epochStatusCommand(ctx))
     .then(Commands.literal('killa').executes(ctx => bossCommand(ctx, 'killa')))
     .then(Commands.literal('tagilla').executes(ctx => bossCommand(ctx, 'tagilla')))
-    .then(Commands.literal('raid').executes(ctx => raidCommand(ctx, false)).then(Commands.literal('killa').executes(ctx => raidCommand(ctx, true))))
+    .then(Commands.literal('raid').executes(ctx => raidCommand(ctx, false)).then(Commands.literal('killa').executes(ctx => raidCommand(ctx, true))).then(Commands.literal('when').executes(ctx => raidWhen(ctx))))
     .then(Commands.literal('captain').executes(ctx => epochCaptainCommand(ctx)))
     .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, 5)).executes(ctx => epochSetCommand(ctx))))
   )

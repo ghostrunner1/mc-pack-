@@ -1844,7 +1844,7 @@ hash = "ca3ad577f3bae6567fa0058ddd60cb0c9e115f410048f29bbce2cab8905efc41"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "56379fa1c48ee11a091f55068afa5756c703068c237d4c8c12eaad29209e6193"
+hash = "115bc56ef70188dbc43d89865dcaa10c399c6ed311ae4a8d33c952fee20521ee"
 
 [[files]]
 file = "kubejs/server_scripts/friend_mods.js"
@@ -1876,7 +1876,7 @@ hash = "b10e643aa4f124bfe09a95bc9db65793c5102e984ee35a5667f8821fb619d558"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"
-hash = "6a2317fc45bd9d206ef468f40ba8429a9a5645099efd120e03bf341b4c898775"
+hash = "dac137e90e2791ff8660604ab0eee8fe9bb6ee75bb70c06fb3a153408d621815"
 
 [[files]]
 file = "kubejs/server_scripts/silt_dirt.js"
