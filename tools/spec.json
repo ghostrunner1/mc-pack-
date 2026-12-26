@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test16",
+ "version": "2.0.0-alpha.90-test17",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4389,6 +4389,21 @@
   {
    "path": "kubejs/data/null_presence/function/features/light_interference.mcfunction",
    "local": "repo:kubejs/data/null_presence/function/features/light_interference.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/window_sign_event_place.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/window_sign_event_place.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/redstone_trail_sign.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/redstone_trail_sign.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/null_presence/function/features/place_sign_at.mcfunction",
+   "local": "repo:kubejs/data/null_presence/function/features/place_sign_at.mcfunction",
    "side": "both"
   },
   {

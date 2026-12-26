@@ -2424,8 +2424,16 @@ file = "kubejs/data/null_presence/function/features/mark_passage.mcfunction"
 hash = "cdb9cede227e938a9072d06c8a0bb7f45cbc3bde12797825816f7013b8660a08"
 
 [[files]]
+file = "kubejs/data/null_presence/function/features/place_sign_at.mcfunction"
+hash = "aabed0ff7d1435f64b0de09bf2a9cc8620edcbc01f811904c6bdae52fe15093e"
+
+[[files]]
 file = "kubejs/data/null_presence/function/features/redstone_trace_place.mcfunction"
 hash = "7ed4db718c72f063c618d174b698e29ffa905e089d26f48c6590430fbba83888"
+
+[[files]]
+file = "kubejs/data/null_presence/function/features/redstone_trail_sign.mcfunction"
+hash = "aabed0ff7d1435f64b0de09bf2a9cc8620edcbc01f811904c6bdae52fe15093e"
 
 [[files]]
 file = "kubejs/data/null_presence/function/features/redstone_trail_torch.mcfunction"
@@ -2446,6 +2454,10 @@ hash = "7ed4db718c72f063c618d174b698e29ffa905e089d26f48c6590430fbba83888"
 [[files]]
 file = "kubejs/data/null_presence/function/features/remnants/watcher_frame.mcfunction"
 hash = "7ed4db718c72f063c618d174b698e29ffa905e089d26f48c6590430fbba83888"
+
+[[files]]
+file = "kubejs/data/null_presence/function/features/window_sign_event_place.mcfunction"
+hash = "aabed0ff7d1435f64b0de09bf2a9cc8620edcbc01f811904c6bdae52fe15093e"
 
 [[files]]
 file = "kubejs/data/smelting_enchantment/function/player/use_pickaxe.mcfunction"
