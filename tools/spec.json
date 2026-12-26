@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test9",
+ "version": "2.0.0-alpha.90-test9.1",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2149,6 +2149,11 @@
   {
    "path": "kubejs/startup_scripts/magic_armor.js",
    "local": "repo:kubejs/startup_scripts/magic_armor.js",
+   "side": "both"
+  },
+  {
+   "path": "config/create-server.toml",
+   "local": "repo:config/create-server.toml",
    "side": "both"
   },
   {

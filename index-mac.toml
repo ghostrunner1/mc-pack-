@@ -15,6 +15,10 @@ hash = "dee82c8deabdc595590941dcb2ecb4c85f85b8b7240de73812c89bc374aea2ae"
 metafile = true
 
 [[files]]
+file = "config/create-server.toml"
+hash = "f52e95acc0b5117d05ea774f2edae3238af0471a774cb36e18c45c56ba611293"
+
+[[files]]
 file = "config/create_cultivation-common.toml"
 hash = "c9805138b79d9fd5179c858ca9c14d34590421549c5413c0757f6ce4c35dd7f7"
 
