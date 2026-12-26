@@ -23,11 +23,12 @@ def snbt(v, d=0):
     return '{ }' if not v else '{\n' + ''.join('%s%s: %s\n' % (n, k if k.isidentifier() else json.dumps(k), snbt(x, d + 1)) for k, x in v.items()) + t + '}'
 
 def stack(item):
-    """'мод:предмет' или 'ammo:калибр'"""
+    """'мод:предмет', 'ammo:калибр' или 'gun:модель'; чужой ганпак — 'gun:cyber_armorer/ajax'"""
+    ns = lambda s: s.replace('/', ':') if '/' in s else 'tacz:' + s
     if item.startswith('ammo:'):
-        return {'id': 'tacz:ammo', 'count': 1, 'components': {'minecraft:custom_data': {'AmmoId': 'tacz:' + item[5:]}}}
+        return {'id': 'tacz:ammo', 'count': 1, 'components': {'minecraft:custom_data': {'AmmoId': ns(item[5:])}}}
     if item.startswith('gun:'):
-        return {'id': 'tacz:modern_kinetic_gun', 'count': 1, 'components': {'minecraft:custom_data': {'GunId': 'tacz:' + item[4:], 'GunFireMode': 'SEMI', 'GunCurrentAmmoCount': 0}}}
+        return {'id': 'tacz:modern_kinetic_gun', 'count': 1, 'components': {'minecraft:custom_data': {'GunId': ns(item[4:]), 'GunFireMode': 'SEMI', 'GunCurrentAmmoCount': 0}}}
     return {'id': item, 'count': 1}
 
 # --- задачи и награды ---

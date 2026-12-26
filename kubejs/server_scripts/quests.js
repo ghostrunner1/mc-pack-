@@ -3,7 +3,7 @@
 //    Кто вышел из команды сам, обратно не попадёт.
 // 2) Скрытые достижения mcpack:quest/*: «любой предмет из списка» выдаёт сама игра, события — questGrant.
 const QUEST_PARTY = 'Экипаж'
-const QUEST_EVENTS = ['captain', 'base_small', 'base_large', 'general', 'sold']
+const QUEST_EVENTS = ['captain', 'base_small', 'base_large', 'general', 'sold', 'raid', 'killa', 'tagilla']
 const QuestTeams = Java.loadClass('dev.ftb.mods.ftbteams.data.TeamManagerImpl')
 
 function questGrant(player, name) {
@@ -19,6 +19,16 @@ ServerEvents.generateData('after_mods', event => {
   QUEST_EVENTS.forEach(name => event.json('mcpack:advancement/quest/' + name, { criteria: { done: { trigger: 'minecraft:impossible' } } }))
   any('blueprint', W.guns.map(g => 'mcpack:blueprint_' + g[2]))
   any('ammo', ['tacz:ammo'])
+  any('legend', W.guns.filter(g => g[6]).map(g => 'mcpack:blueprint_' + g[2]))
+  any('armor_beta7', ['fracturepoint:beta7_chestplate'])
+  any('armor_commander', ['fracturepoint:insurgency_commander_chestplate'])
+  any('barrel_5', W.classes[5].map(c => 'mcpack:gun_barrel_' + c + '_5'))
+  any('stock_5', W.classes[5].filter(c => c !== 'pistol').map(c => 'mcpack:gun_stock_' + c + '_5'))
+  var rounds = {}
+  Object.keys(CYBER_AMMO).forEach(id => {
+    rounds[id] = { trigger: 'minecraft:inventory_changed', conditions: { items: [{ items: 'tacz:ammo', predicates: { 'minecraft:custom_data': '{AmmoId:"cyber_armorer:' + id + '"}' } }] } }
+  })
+  event.json('mcpack:advancement/quest/cyber_ammo', { criteria: rounds, requirements: [Object.keys(rounds)] })
   any('rune', Object.keys(MAGIC_RUNES).map(r => 'irons_spellbooks:' + r + '_rune'))
   any('robe_school', MAGIC_ROBES.filter(a => a.rune).map(a => 'irons_spellbooks:' + a.set + '_chestplate'))
   any('armor_light', ['fracturepoint:ratnik_chestplate'])

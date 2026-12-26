@@ -1,7 +1,7 @@
 {
 	id: "1B04BAD57D3B2C6F"
 	group: "1FFFA1A111DDEF09"
-	order_index: 5
+	order_index: 6
 	filename: "raiders"
 	icon: {
 		id: "minecraft:crossbow"
@@ -106,7 +106,7 @@
 					advancement: "mcpack:quest/captain"
 					criterion: ""
 					icon: {
-						id: "minecraft:white_banner"
+						id: "minecraft:iron_helmet"
 						count: 1
 					}
 				}
@@ -401,6 +401,185 @@
 					id: "1CAF1305E1011F06"
 					type: "xp"
 					xp: 50
+				}
+			]
+		}
+		{
+			id: "35B52B609567DFB2"
+			x: 16.0d
+			y: 0.0d
+			icon: {
+				id: "mcpack:blueprint_3516"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"31B76B42CD4193D1"
+			]
+			tasks: [
+				{
+					id: "31D2C96A35B648C7"
+					type: "advancement"
+					advancement: "mcpack:quest/legend"
+					criterion: ""
+					icon: {
+						id: "mcpack:blueprint_3516"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A4D374F7656A79B"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "3F173D3611414FE8"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "7119F19794299C98"
+			x: 8.0d
+			y: 2.5d
+			icon: {
+				id: "minecraft:red_bed"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"7459AA2D8C6F2A6A"
+				"105EA23FEFBF52C2"
+			]
+			tasks: [
+				{
+					id: "3BB15EB0B96544F2"
+					type: "advancement"
+					advancement: "mcpack:quest/raid"
+					criterion: ""
+					icon: {
+						id: "minecraft:red_bed"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "15763806A4D7AB3C"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "1269AC919E21E109"
+					type: "item"
+					item: {
+						id: "minecraft:golden_carrot"
+						count: 1
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "10128AF0A40A522C"
+			x: 10.0d
+			y: 2.5d
+			icon: {
+				id: "fracturepoint:killa_helmet"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7119F19794299C98"
+			]
+			tasks: [
+				{
+					id: "7DF0608E5DE5F464"
+					type: "advancement"
+					advancement: "mcpack:quest/killa"
+					criterion: ""
+					icon: {
+						id: "fracturepoint:killa_helmet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7C3780F73C71317D"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 2
+				}
+				{
+					id: "1FC36D0347C84D36"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3B56A28B1A0F9009"
+			x: 10.0d
+			y: -2.5d
+			icon: {
+				id: "fracturepoint:tagilla_molot"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"55EA2D06DD2A54AE"
+			]
+			tasks: [
+				{
+					id: "71788640E812466B"
+					type: "advancement"
+					advancement: "mcpack:quest/tagilla"
+					criterion: ""
+					icon: {
+						id: "fracturepoint:tagilla_molot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "302FDBEEC819EFB9"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 2
+				}
+				{
+					id: "73D24097CE98F6BE"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 2
 				}
 			]
 		}

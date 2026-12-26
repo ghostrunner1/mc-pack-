@@ -142,7 +142,12 @@ function raidGo(level, raid) {
     if (m.isRemoved() && !m.isDeadOrDying()) raid.lost = true
   })
   if (left.length === 0) {
-    if (!raid.lost) raidTell(level, raid.home, Text.green('Налёт отбит!'))
+    if (!raid.lost) {
+      raidTell(level, raid.home, Text.green('Налёт отбит!'))
+      level.server.players.forEach(p => {
+        if (p.level === level && !p.isSpectator() && Math.hypot(p.getX() - raid.home.getX(), p.getZ() - raid.home.getZ()) < 160) questGrant(p, 'raid')
+      })
+    }
     RAID_LIVE.raid = null
     return
   }

@@ -42,8 +42,12 @@ file = "config/ftbquests/quests/chapters/epoch4.snbt"
 hash = "487b110c7f4a980f479f83f8921881d008671ccbca86652f01f1e250f679d8d5"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/epoch5.snbt"
+hash = "541c3c2a60f0cd2c881d2382908ccf01853eda7bc3563999aeda2933905afcec"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/raiders.snbt"
-hash = "d4c7c96a6b012ed1514e6910cf0837b372590c0cf4fbaf7c41fe4e23b42308ae"
+hash = "cecea45a7044663fdcd4534a764d1fff0acb7af5d34c18a59a32966e7344a4db"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
@@ -55,7 +59,7 @@ hash = "4caceece5c0613afb9417209d643579ceb7130d5b07c9aff21b6f2250dc3a19d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "a415ebaaa9b7c378deee3b64bf59b87a454f90913a49b6e8e4ead4df7fcba19f"
+hash = "188606a0cb032fec3e57549b57f1e1fa59be7b9aeaf807c26c7bd3ee46b213bd"
 
 [[files]]
 file = "config/graveyard.json5"
@@ -2441,7 +2445,7 @@ hash = "d101e4f9a15b8831a4d4cd2c42b87089929d351fd25ce08d5873076b8f2c7157"
 
 [[files]]
 file = "kubejs/server_scripts/bosses.js"
-hash = "6265a4da67e6062c8c5f41fe2bd3e87aa66763558debf8285a531cc2d7f7a7f3"
+hash = "1f178aa3a7e936ed3f0449985525504b5412d8df5e9bbcd8f7a810ca51747fe8"
 
 [[files]]
 file = "kubejs/server_scripts/chromeware_mobs.js"
@@ -2497,7 +2501,7 @@ hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 
 [[files]]
 file = "kubejs/server_scripts/quests.js"
-hash = "b4b5c182b1837b3bc227c5801783736bd94d19e84168b6c4af77ad134abf7171"
+hash = "569b954325743210e1392bc0df8bbc74340036faec447b21b0e48825d129f43d"
 
 [[files]]
 file = "kubejs/server_scripts/raider_damage.js"
@@ -2505,7 +2509,7 @@ hash = "7417932cbb435371595f7961746966319a81e87c383fb50f20840b89015f4a75"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"
-hash = "dac137e90e2791ff8660604ab0eee8fe9bb6ee75bb70c06fb3a153408d621815"
+hash = "cc534ad9764c59b2f046ee2f7225f9924844412219c808f26b4833ab43b6d730"
 
 [[files]]
 file = "kubejs/server_scripts/silt_dirt.js"

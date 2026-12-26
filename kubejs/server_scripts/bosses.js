@@ -110,7 +110,10 @@ function bossKilled(event) {
   if (team.length === 0) return
   var owner = killer || team[0]
   var spurs = ECO_BOUNTY[Math.max(0, Math.min(5, server.persistentData.getInt('epoch')))] * BOSS_SPURS
-  team.forEach(p => ecoPay(p, spurs))
+  team.forEach(p => {
+    ecoPay(p, spurs)
+    questGrant(p, String(mob.persistentData.getString('mcpackBoss')))
+  })
   var plan = server.persistentData.getInt('epoch') >= 5 ? bpLegend() : bpRandom(server)
   if (plan) owner.give(plan)
   var trophy = Math.random() < BOSS_TROPHY
