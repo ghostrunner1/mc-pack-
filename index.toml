@@ -2601,7 +2601,7 @@ hash = "cc5a7d1e71091c25f46e5f4b42e7ebb515a9cf37be54dc87132d74c1cda5148b"
 
 [[files]]
 file = "kubejs/startup_scripts/raid_glass.js"
-hash = "832a100030ef12bc15c29cde0d107e72b4723f80682781ca9ab036a276b49266"
+hash = "d7452795bde972a6757b9fc0741f7cce8ed0a180376545c5de0f0b04d321d947"
 
 [[files]]
 file = "kubejs/startup_scripts/raider_aim.js"
