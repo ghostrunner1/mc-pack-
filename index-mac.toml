@@ -2990,6 +2990,11 @@ hash = "a367f206ddb0cb8fb9711939a81f019e30642fb258efb7deb5d7b5f93f6803c5"
 metafile = true
 
 [[files]]
+file = "mods/create-alconautics-2.1.3-beta.pw.toml"
+hash = "947c12702103475439535f44e6864eedcaff06b664ba646b2e2f5205bd7c04fb"
+metafile = true
+
+[[files]]
 file = "mods/create-central-kitchen-2.6.2b.pw.toml"
 hash = "da003eacd7df51753c81c83940441cc5e2a14528f73cfb74da7bed68905eae75"
 metafile = true

@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test21",
+ "version": "2.0.0-alpha.90-test22",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1458,6 +1458,12 @@
    "path": "mods/chromeware-1.4.3.jar",
    "url": "https://mediafilez.forgecdn.net/files/10221/121/chromeware-1.4.3.jar",
    "hash": "01f6c1caf7593c37f934d6e97cbdd83b878759cc",
+   "side": "both"
+  },
+  {
+   "path": "mods/create-alconautics-2.1.3-beta.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10631/467/create-alconautics-2.1.3-beta.jar",
+   "hash": "e18edbfece29e4d352497faaa04bfbad715f945f",
    "side": "both"
   },
   {
