@@ -27,6 +27,9 @@ def stack(item):
     ns = lambda s: s.replace('/', ':') if '/' in s else 'tacz:' + s
     if item.startswith('ammo:'):
         return {'id': 'tacz:ammo', 'count': 1, 'components': {'minecraft:custom_data': {'AmmoId': ns(item[5:])}}}
+    if item.startswith('bench:'):
+        a, b = item[6:].split('/')
+        return {'id': 'tacz:workbench_' + a, 'count': 1, 'components': {'minecraft:custom_data': {'BlockId': 'tacz:' + b}}}
     if item.startswith('gun:'):
         return {'id': 'tacz:modern_kinetic_gun', 'count': 1, 'components': {'minecraft:custom_data': {'GunId': ns(item[4:]), 'GunFireMode': 'SEMI', 'GunCurrentAmmoCount': 0}}}
     return {'id': item, 'count': 1}

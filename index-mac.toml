@@ -37,7 +37,7 @@ hash = "b347f1367484be84e150d2f9949eac501e36671bbce80f278cb42097690d78f9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch1.snbt"
-hash = "ad0fb72c73edac44753fbfe4c5b422d51e4525005c1487aee36af7116b598cc0"
+hash = "90093e15352f1897b5e364b99bfd4a7bb73577588a3f0d1173be959fec4ab0ec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch2.snbt"
@@ -53,7 +53,7 @@ hash = "487b110c7f4a980f479f83f8921881d008671ccbca86652f01f1e250f679d8d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epoch5.snbt"
-hash = "541c3c2a60f0cd2c881d2382908ccf01853eda7bc3563999aeda2933905afcec"
+hash = "65b52647375451950013327f2b59478911a0b92db42310419c6a05bf734ffaa5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/raiders.snbt"
@@ -69,7 +69,7 @@ hash = "4caceece5c0613afb9417209d643579ceb7130d5b07c9aff21b6f2250dc3a19d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "188606a0cb032fec3e57549b57f1e1fa59be7b9aeaf807c26c7bd3ee46b213bd"
+hash = "688d770814e8b8d76be12b748d2c062a52acc089ec84989cf733b413ed929cd8"
 
 [[files]]
 file = "config/graveyard.json5"
@@ -2470,6 +2470,10 @@ file = "kubejs/server_scripts/cyber_ammo.js"
 hash = "7944d88ebd77f1e5302ffb2bbb0ee3d3045add5d15d9e5fbd8584b0548b02193"
 
 [[files]]
+file = "kubejs/server_scripts/cyber_attachments.js"
+hash = "e75d11e4f736accdc227003286fee5692508d1786a40e02ad0cce1f72fcba974"
+
+[[files]]
 file = "kubejs/server_scripts/economy.js"
 hash = "f708ae40621381f1a8429c3ff264bd572273a98e91f4105057fdffaa411364c8"
 
@@ -2511,7 +2515,7 @@ hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 
 [[files]]
 file = "kubejs/server_scripts/quests.js"
-hash = "569b954325743210e1392bc0df8bbc74340036faec447b21b0e48825d129f43d"
+hash = "8b39c8cba23ba95a8447e41ad984728b7ecff1a9750c046485c7c2732ef2d9f2"
 
 [[files]]
 file = "kubejs/server_scripts/raider_damage.js"

@@ -19,6 +19,7 @@ ServerEvents.generateData('after_mods', event => {
   QUEST_EVENTS.forEach(name => event.json('mcpack:advancement/quest/' + name, { criteria: { done: { trigger: 'minecraft:impossible' } } }))
   any('blueprint', W.guns.map(g => 'mcpack:blueprint_' + g[2]))
   any('ammo', ['tacz:ammo'])
+  event.json('mcpack:advancement/quest/bench_ammo', { criteria: { has: { trigger: 'minecraft:inventory_changed', conditions: { items: [{ items: 'tacz:workbench_a', predicates: { 'minecraft:custom_data': '{BlockId:"tacz:ammo_workbench"}' } }] } } } })
   any('legend', W.guns.filter(g => g[6]).map(g => 'mcpack:blueprint_' + g[2]))
   any('armor_beta7', ['fracturepoint:beta7_chestplate'])
   any('armor_commander', ['fracturepoint:insurgency_commander_chestplate'])
@@ -28,6 +29,11 @@ ServerEvents.generateData('after_mods', event => {
   Object.keys(CYBER_AMMO).forEach(id => {
     rounds[id] = { trigger: 'minecraft:inventory_changed', conditions: { items: [{ items: 'tacz:ammo', predicates: { 'minecraft:custom_data': '{AmmoId:"cyber_armorer:' + id + '"}' } }] } }
   })
+  var mods = {}
+  Object.keys(CYBER_ATTACHMENTS).forEach(id => {
+    mods[id] = { trigger: 'minecraft:inventory_changed', conditions: { items: [{ items: 'tacz:attachment', predicates: { 'minecraft:custom_data': '{AttachmentId:"cyber_armorer:' + id + '"}' } }] } }
+  })
+  event.json('mcpack:advancement/quest/cyber_mod', { criteria: mods, requirements: [Object.keys(mods)] })
   event.json('mcpack:advancement/quest/cyber_ammo', { criteria: rounds, requirements: [Object.keys(rounds)] })
   any('rune', Object.keys(MAGIC_RUNES).map(r => 'irons_spellbooks:' + r + '_rune'))
   any('robe_school', MAGIC_ROBES.filter(a => a.rune).map(a => 'irons_spellbooks:' + a.set + '_chestplate'))

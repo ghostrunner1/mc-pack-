@@ -590,6 +590,48 @@
 			]
 		}
 		{
+			id: "31505FE00FADE800"
+			x: 15.0d
+			y: -0.75d
+			icon: {
+				id: "tacz:workbench_c"
+				count: 1
+				components: {
+					"minecraft:custom_data": {
+						BlockId: "tacz:attachment_workbench"
+					}
+				}
+			}
+			dependencies: [
+				"393351F6EFF2B25B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3E40E5F4CDDE1EAF"
+					type: "advancement"
+					advancement: "mcpack:quest/cyber_mod"
+					criterion: ""
+					icon: {
+						id: "tacz:workbench_c"
+						count: 1
+						components: {
+							"minecraft:custom_data": {
+								BlockId: "tacz:attachment_workbench"
+							}
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "70A1666DE1EBF2BB"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
 			id: "7D7444800EE1D524"
 			x: 12.0d
 			y: 1.5d

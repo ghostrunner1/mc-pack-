@@ -476,10 +476,17 @@
 			tasks: [
 				{
 					id: "59E09368CA13D527"
-					type: "item"
-					item: {
-						id: "tacz:gun_smith_table"
+					type: "advancement"
+					advancement: "mcpack:quest/bench_ammo"
+					criterion: ""
+					icon: {
+						id: "tacz:workbench_a"
 						count: 1
+						components: {
+							"minecraft:custom_data": {
+								BlockId: "tacz:ammo_workbench"
+							}
+						}
 					}
 				}
 				{

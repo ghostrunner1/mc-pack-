@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test14",
+ "version": "2.0.0-alpha.90-test15",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4325,6 +4325,11 @@
    "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager25.png",
    "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager25.png",
    "side": "client"
+  },
+  {
+   "path": "kubejs/server_scripts/cyber_attachments.js",
+   "local": "repo:kubejs/server_scripts/cyber_attachments.js",
+   "side": "both"
   },
   {
    "path": "config/ftbquests/quests/chapter_groups.snbt",
