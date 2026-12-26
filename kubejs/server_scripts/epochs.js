@@ -362,6 +362,8 @@ function markCaptain(entity) {
   if (!entity.hasCustomName()) entity.setCustomName(Text.gold('Капитан разбойников'))
 }
 
+const RAID_NO_GUNS = ['m320', 'rpg7']
+
 function armPillager(event) {
   var entity = event.entity
   if (event.level.isClientSide()) return
@@ -378,6 +380,8 @@ function armPillager(event) {
     return
   }
   var gun = chooseGun(gearEpoch, captain)
+  // Налёт на базу игроков (raids.js): взрывчатка ломает блоки, её в отряд не даём
+  while (pd.contains('mcpackRaid') && RAID_NO_GUNS.indexOf(gun.id) >= 0) gun = chooseGun(gearEpoch, captain)
   giveArmor(entity, gearEpoch, captain, gun.role)
   if (captain) giveCaptainHealth(entity, gearEpoch)
   entity.setItemSlot(EquipmentSlot.MAINHAND, makeGun(gun.id))
@@ -442,6 +446,9 @@ ServerEvents.commandRegistry(event => {
   event.register(Commands.literal('epoch')
     .requires(src => src.hasPermission(2))
     .executes(ctx => epochStatusCommand(ctx))
+    .then(Commands.literal('killa').executes(ctx => bossCommand(ctx, 'killa')))
+    .then(Commands.literal('tagilla').executes(ctx => bossCommand(ctx, 'tagilla')))
+    .then(Commands.literal('raid').executes(ctx => raidCommand(ctx, false)).then(Commands.literal('killa').executes(ctx => raidCommand(ctx, true))))
     .then(Commands.literal('captain').executes(ctx => epochCaptainCommand(ctx)))
     .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, 5)).executes(ctx => epochSetCommand(ctx))))
   )

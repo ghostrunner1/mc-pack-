@@ -262,6 +262,7 @@ function baseSettle(level, b, st, spawners) {
   st.putBoolean('general', false)
   st.putBoolean('generalCame', false)
   generalArrive(level, b, st, anchors)
+  st.putBoolean('tagilla', bossTagillaArrive(level, b, anchors))
   console.info('[bases] ' + b.key + ': гарнизон ' + made + ', капитанов ' + captains)
   return true
 }
@@ -299,7 +300,7 @@ function baseVisit(level, player, b) {
     if (!baseSettle(level, b, st, spawners)) return
     var left = baseLeft(st)
     server.players.forEach(p => {
-      if (p.level === level && baseDistance(b, p) <= BASE_CREDIT) p.tell(Text.red(name + ': ').append(Text.gray('охраны ' + st.getInt('total') + ', из них капитанов ' + left.captains + '. Перебейте гарнизон, чтобы забрать награду.')))
+      if (p.level === level && baseDistance(b, p) <= BASE_CREDIT) p.tell(Text.red(name + ': ').append(Text.gray('охраны ' + st.getInt('total') + ', из них капитанов ' + left.captains + '. Перебейте гарнизон, чтобы забрать награду.')).append(Text.darkRed(st.getBoolean('tagilla') ? ' Где-то внутри Тагилла.' : '')))
     })
     return
   }

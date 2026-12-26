@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test7",
+ "version": "2.0.0-alpha.90-test8",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -3689,6 +3689,21 @@
   {
    "path": "config/ftbquests/quests/lang/ru_ru.snbt",
    "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/bosses.js",
+   "local": "repo:kubejs/server_scripts/bosses.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/raids.js",
+   "local": "repo:kubejs/server_scripts/raids.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/startup_scripts/raid_glass.js",
+   "local": "repo:kubejs/startup_scripts/raid_glass.js",
    "side": "both"
   }
  ]

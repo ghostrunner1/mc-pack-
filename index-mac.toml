@@ -1818,11 +1818,15 @@ hash = "fd37b788d808250ff9ce4769d9dcc05474adb5ea0ba6d6ee887a0cb47ac7f413"
 
 [[files]]
 file = "kubejs/server_scripts/bases.js"
-hash = "7c15bf814336c48c4bb767d941df6959f77bca4afc7cb7dcda353eead7624bba"
+hash = "154dbc502ae3ed9f11fdba84172dc2e52f0db7fbcafd634187edd1077ec695ab"
 
 [[files]]
 file = "kubejs/server_scripts/blueprints.js"
 hash = "d1c713b16e2c599e962211ed1d4646cf8e67f8f3a25a9a05cf7ae7855d7eb0ee"
+
+[[files]]
+file = "kubejs/server_scripts/bosses.js"
+hash = "88ed8835305ce46cdba08158f1afbabd0953ed6bc7abd3dc5cb2de98c3631ee9"
 
 [[files]]
 file = "kubejs/server_scripts/chromeware_mobs.js"
@@ -1850,7 +1854,7 @@ hash = "ca3ad577f3bae6567fa0058ddd60cb0c9e115f410048f29bbce2cab8905efc41"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "2f32be6ed054d70c41cf52b9573fbc4f586dfaa4a8124cba232a20e2c2f69068"
+hash = "56379fa1c48ee11a091f55068afa5756c703068c237d4c8c12eaad29209e6193"
 
 [[files]]
 file = "kubejs/server_scripts/friend_mods.js"
@@ -1879,6 +1883,10 @@ hash = "9954962a63d3569fd17ed573b63499db18b0d92ce76b4852ce1770fd25e9c2d8"
 [[files]]
 file = "kubejs/server_scripts/raider_damage.js"
 hash = "b10e643aa4f124bfe09a95bc9db65793c5102e984ee35a5667f8821fb619d558"
+
+[[files]]
+file = "kubejs/server_scripts/raids.js"
+hash = "6a2317fc45bd9d206ef468f40ba8429a9a5645099efd120e03bf341b4c898775"
 
 [[files]]
 file = "kubejs/server_scripts/silt_dirt.js"
@@ -1915,6 +1923,10 @@ hash = "3102f86fd5551a6a68311e3d7e2646dd5dd1c0239d7c2c8facd040c409359054"
 [[files]]
 file = "kubejs/startup_scripts/magic_armor.js"
 hash = "cc5a7d1e71091c25f46e5f4b42e7ebb515a9cf37be54dc87132d74c1cda5148b"
+
+[[files]]
+file = "kubejs/startup_scripts/raid_glass.js"
+hash = "832a100030ef12bc15c29cde0d107e72b4723f80682781ca9ab036a276b49266"
 
 [[files]]
 file = "kubejs/startup_scripts/raider_aim.js"
