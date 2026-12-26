@@ -1,0 +1,211 @@
+#Internal config layout version stamp; do not edit or lower it.
+# Default: 2
+# Range: > 0
+configVersion = 2
+
+	#Cultivation tank machine settings: growth speed, harvest yield,
+	#watering bonuses and the catalyst table.
+	[cultivation_tank.general]
+		#General gameplay settings for the cultivation machine.
+		#Multiplier for crop growth speed. 1.0 is the default. Higher = faster.
+		# Default: 1.0
+		# Range: 0.05 ~ 20.0
+		growthRateMultiplier = 1.0
+		#Multiplier for the amount of crops produced on each harvest. 1.0 is the default.
+		# Default: 1.0
+		# Range: 0.1 ~ 64.0
+		cropYieldMultiplier = 1.0
+
+	[cultivation_tank.watering]
+		#Settings related to watering the cultivation tank with a Spout.
+		#Extra yield multiplier applied on top of cropYieldMultiplier while the tank is watered. 1.5 means watered harvests produce 1.5x the crops; 1.0 disables the bonus.
+		# Default: 1.5
+		# Range: 1.0 ~ 10.0
+		wateringYieldBonus = 1.5
+		#Extra growth speed multiplier while the tank is watered. 2.0 means watered crops grow 2x as fast; 1.0 disables the bonus.
+		# Default: 2.0
+		# Range: 1.0 ~ 10.0
+		wateringGrowthBonus = 2.0
+		#How long the 'watered' state lasts (in lazy ticks, ~0.5s each; 20 = 10 seconds) after a Spout waters the tank.
+		# Default: 20
+		# Range: 1 ~ 600
+		wateredDuration = 20
+
+	[cultivation_tank.catalyst]
+		#Settings for the Cultivation Base catalyst slot.
+		#Accepted catalyst items and their effects. One entry per catalyst, formatted 'item;durationTicks;growthMultiplier;yieldMultiplier'.
+		#durationTicks: boosted ticks one item lasts (20 = 1 second).
+		#growthMultiplier/yieldMultiplier: multipliers while active; values below 1.0 slow crops down or reduce yield.
+		#Unknown item ids (e.g. from mods that are not installed) are ignored.
+		catalysts = ["minecraft:bone_meal;600;2.0;1.5", "farmersdelight:organic_compost;1800;4.0;2.0", "mynethersdelight:letios_compost;1800;2.0;4.0", "create_cultivation:efficient_fertilizer;900;3.0;2.0"]
+
+	[cultivation_tank.synergy]
+		#Bonus applied while watering and the catalyst are active at the same time.
+		#Extra multiplier applied to BOTH growth speed and harvest yield while the tank is watered AND the catalyst is active. 1.5 means 50% extra on top of the existing multipliers; 1.0 disables the synergy.
+		# Default: 1.5
+		# Range: 1.0 ~ 10.0
+		waterCatalystSynergyBonus = 1.5
+
+	[cultivation_tank.fertilizer]
+		#The standalone Efficient Fertilizer item's direct-use mode:
+		#right-clicking a crop behaves like bone meal with a bonus application.
+		#Chance (0.0-1.0) of a second full bone-meal application per use, on a copy of the stack (no extra item consumed). 0.5 = 1.5x bone meal effect on average; 0.0 = plain bone meal strength.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		bonusApplicationChance = 0.5
+
+	#Greenhouse settings: climate control devices and the crop
+	#bonuses granted by the controlled climate.
+	[greenhouse.climate_control]
+		#Climate control: device capacity decides both how far
+		#the climate can be pushed (|setpoint - ambient| * volume must fit
+		#into the summed capacity) and how fast it moves there.
+		#Climate work one air conditioner provides, in degC*blocks. 4000 means
+		#one unit shifts a 1000-block greenhouse by 4 degC or a 100-block one by 40 degC.
+		# Default: 4000.0
+		# Range: 1.0 ~ 1000000.0
+		airconditionerCapacity = 8000.0
+		#Climate work one humidifier provides, in %RH*blocks (raises humidity).
+		# Default: 4000.0
+		# Range: 1.0 ~ 1000000.0
+		humidifierCapacity = 8000.0
+		#Climate work one dehumidifier provides, in %RH*blocks (lowers humidity).
+		# Default: 4000.0
+		# Range: 1.0 ~ 1000000.0
+		dehumidifierCapacity = 8000.0
+		#Climate change speed factor. The live value moves at capacity/volume
+		#units per tick multiplied by this; 1.0 = a full-capacity 1000-block
+		#greenhouse shifts 4 degC per second.
+		# Default: 1.0
+		# Range: 0.05 ~ 20.0
+		climateRate = 1.0
+
+	[greenhouse.scan]
+		#Greenhouse enclosure scanning.
+		#Hard cap on the scanned greenhouse volume (interior + boundary + floor, in blocks). Scans exceeding it are invalid; the flood fill itself is unbounded, so this is purely a performance/memory guard. 2048 fits a ~12x12x14 enclosure.
+		# Default: 2048
+		# Range: 8 ~ 32768
+		maxGreenhouseVolume = 2048
+		#Ticks between enclosure re-scans while powered (20 = 1 second). Faster scans pick up greenhouse edits sooner at a small scan cost.
+		# Default: 100
+		# Range: 20 ~ 1200
+		scanIntervalTicks = 100
+
+	[greenhouse.sprinkler]
+		#The sprinkler's farmland hydration coverage.
+		#Horizontal radius (in blocks) of the farmland area the sprinkler keeps hydrated. 3 = a 7x7 area.
+		# Default: 3
+		# Range: 1 ~ 8
+		areaRadius = 3
+
+	[greenhouse.crop_boost]
+		#Multipliers for crops growing inside a powered greenhouse, decided
+		#by the live climate vs the crop's configured ranges: both dimensions
+		#optimal, exactly one optimal (other within survival), both merely
+		#surviving (no bonus), or stalled (outside survival: no growth, no yield).
+		#Harvest yield multiplier while temperature AND humidity are both inside the crop's optimal range.
+		# Default: 3.0
+		# Range: 0.0 ~ 64.0
+		climateOptimalYieldBonus = 3.0
+		#Growth speed multiplier while temperature AND humidity are both inside the crop's optimal range.
+		# Default: 9.0
+		# Range: 0.0 ~ 64.0
+		climateOptimalGrowthBonus = 9.0
+		#Harvest yield multiplier while exactly one dimension is optimal and the other is inside the survival range.
+		# Default: 1.5
+		# Range: 0.0 ~ 64.0
+		climateSurvivalYieldBonus = 1.5
+		#Growth speed multiplier while exactly one dimension is optimal and the other is inside the survival range.
+		# Default: 3.0
+		# Range: 0.0 ~ 64.0
+		climateSurvivalGrowthBonus = 3.0
+		#Harvest yield multiplier while both dimensions are inside the survival ranges but neither is optimal.
+		# Default: 1.0
+		# Range: 0.0 ~ 64.0
+		climateSurvivalOnlyYieldBonus = 1.0
+		#Growth speed multiplier while both dimensions are inside the survival ranges but neither is optimal.
+		# Default: 1.0
+		# Range: 0.0 ~ 64.0
+		climateSurvivalOnlyGrowthBonus = 1.0
+
+	[greenhouse.ambient_crops]
+		#Optional climate effects on crops growing OUTSIDE greenhouses,
+		#from the ambient biome temperature and humidity. The ladder is
+		#the same as the greenhouse one; a greenhouse registration always
+		#takes priority and shields its interior from these effects.
+		#Enable ambient climate effects on outdoor soil crops. Default: false (vanilla behaviour).
+		ambientCropsEnabled = false
+		#Ticks between outdoor crop climate re-checks (20 = 1 second). Each pass only visits already-tracked crops; lower values follow biome/season changes sooner.
+		# Default: 200
+		# Range: 20 ~ 2400
+		recheckIntervalTicks = 200
+		#Outdoor harvest yield multiplier while temperature AND humidity are both inside the crop's optimal range.
+		# Default: 1.5
+		# Range: 0.0 ~ 64.0
+		ambientOptimalYieldBonus = 1.5
+		#Outdoor growth speed multiplier while temperature AND humidity are both inside the crop's optimal range.
+		# Default: 2.0
+		# Range: 0.0 ~ 64.0
+		ambientOptimalGrowthBonus = 2.0
+		#Outdoor harvest yield multiplier while exactly one dimension is optimal and the other is inside the survival range.
+		# Default: 1.0
+		# Range: 0.0 ~ 64.0
+		ambientPartialYieldBonus = 1.0
+		#Outdoor growth speed multiplier while exactly one dimension is optimal and the other is inside the survival range.
+		# Default: 1.5
+		# Range: 0.0 ~ 64.0
+		ambientPartialGrowthBonus = 1.5
+		#Outdoor harvest yield multiplier while both dimensions are merely surviving. 1.0 = no bonus.
+		# Default: 1.0
+		# Range: 0.0 ~ 64.0
+		ambientSurvivalOnlyYieldBonus = 1.0
+		#Outdoor growth speed multiplier while both dimensions are merely surviving. 1.0 = no bonus.
+		# Default: 1.0
+		# Range: 0.0 ~ 64.0
+		ambientSurvivalOnlyGrowthBonus = 1.0
+
+[stall_fertilizer_block]
+	#While a crop is stalled (outside both of its survival ranges) fertilizing
+	#it has no effect anyway; this optionally rejects the item outright so
+	#the stall becomes visible to the player instead of silently wasting
+	#Block fertilizer items on crops the climate system currently holds in the stalled state. Default: true.
+	stallBlockEnabled = true
+	#Item ids rejected on stalled crops while the feature is enabled (default: bone meal and efficient fertilizer). Unknown ids are ignored.
+	blockedFertilizers = ["minecraft:bone_meal", "create_cultivation:efficient_fertilizer"]
+
+[sereneseasons]
+	#Serene Seasons integration: while a season is active, the resolved
+	#biome humidity is shifted by the season's offset (in %RH). Temperature
+	#follows Serene Seasons' own biome_temp_adjustment. Non-whitelisted
+	#dimensions and blacklisted biomes are never offset.
+	#Let Serene Seasons adjust this mod's ambient climate (season-shifted
+	#temperature and the configured seasonal humidity offsets).
+	#When disabled, this mod's ambient climate ignores Serene Seasons
+	#completely and follows the vanilla biome values. Default: true.
+	climateEnabled = true
+	#Humidity offset during Spring.
+	# Default: 5.0
+	# Range: -100.0 ~ 100.0
+	springHumidityOffset = 5.0
+	#Humidity offset during Summer.
+	# Default: 10.0
+	# Range: -100.0 ~ 100.0
+	summerHumidityOffset = 10.0
+	#Humidity offset during Autumn.
+	# Default: 0.0
+	# Range: -100.0 ~ 100.0
+	autumnHumidityOffset = 0.0
+	#Humidity offset during Winter.
+	# Default: -15.0
+	# Range: -100.0 ~ 100.0
+	winterHumidityOffset = -15.0
+
+[eclipticseasons]
+	#Ecliptic Seasons integration: the ambient climate follows the
+	#24 solar terms, using Ecliptic Seasons' own per-biome climate
+	#settings for temperature and humidity.
+	#Let Ecliptic Seasons adjust this mod's ambient climate with the
+	#current solar term. When disabled, this mod's ambient climate
+	#ignores Ecliptic Seasons completely and follows the vanilla biome
+	#values. Default: true.
+	climateEnabled = true
