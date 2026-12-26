@@ -81,10 +81,17 @@ const OWN_GROWTH = [
   'farmersdelight:tomatoes', 'farmersdelight:tomatoes_on_rope', 'supplementaries:rope_tomatoes', 'supplementaries:stick_tomatoes',
   'culturaldelights:beans', 'culturaldelights:rope_beans', 'culturaldelights:stick_beans', 'culturaldelights:corn'
 ]
+// Фитолампа Power Grid действует только на свой тег (в основном #bee_growables). Добавляем все культуры из таблицы и эти.
+// Листву фруктовых деревьев не добавляем: она плодоносит почти от каждого тика, лампа выдавала бы фрукты без остановки.
+const LAMP_EXTRA = [
+  'minecraft:cocoa', 'minecraft:bamboo', 'minecraft:nether_wart', 'farmersdelight:rice', 'farmersdelight:brown_mushroom_colony', 'farmersdelight:red_mushroom_colony',
+  'mynethersdelight:warped_fungus_colony', 'mynethersdelight:crimson_fungus_colony', 'mynethersdelight:powdery_cane', 'mynethersdelight:bullet_pepper'
+]
 const SEASON_TAGS = { sp: 'spring', su: 'summer', au: 'autumn', wi: 'winter', all: 'year_round' }
 
 ServerEvents.tags('block', event => {
   event.add('mcpack:greenhouse_own_growth', OWN_GROWTH)
+  event.add('powergrid:affected_by_lamp', LAMP_EXTRA.concat(Object.keys(CROPS).filter(id => !/_leaves$/.test(id))))
   for (var id in CROPS) if (CROPS[id][0]) CROPS[id][0].split(' ').forEach(s => event.add('sereneseasons:' + SEASON_TAGS[s] + '_crops', id))
 })
 

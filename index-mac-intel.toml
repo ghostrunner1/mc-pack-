@@ -1816,7 +1816,7 @@ hash = "ec55f2624bb0f2f46698be61b8f7562d42fe65bb63fd4f3a7cb14b01e0541796"
 
 [[files]]
 file = "kubejs/server_scripts/crop_seasons.js"
-hash = "8225b775f850aa246782d7b7cffbc66e37c00a361ce47d293cd1c196446ca314"
+hash = "838b1738c3c5c45c195dc772d58b41345d7d77e5e5961c2eb0d7f949bb9381f4"
 
 [[files]]
 file = "kubejs/server_scripts/economy.js"
@@ -2774,8 +2774,8 @@ hash = "560e80e531cc177883b43eb9193f0b4d39d1c8ad630c8bc46b67f44e131d501d"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.3.8.jar"
-hash = "90676b42d18435ce6d3ff8b623f17edcecd814765ab4b978ca0ce066ed4c3c57"
+file = "mods/mcpack-fixes-1.3.9.jar"
+hash = "74524c2f7268a98892314fb38b0fd79fb24a01d03b8941e837ed40cd3c8ecafd"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"
