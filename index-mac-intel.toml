@@ -92,6 +92,10 @@ hash = "7b8f57c3e3db74ce81f3d36faddbfbda1ebfb8e37436e9bd1faf3efe91e17c42"
 metafile = true
 
 [[files]]
+file = "config/sereneseasons/fertility.toml"
+hash = "97d9c64ea592630f11ff4d7cf5bb1929067a3369e597d6bb997d058233bc9ed6"
+
+[[files]]
 file = "config/sereneseasons/seasons.toml"
 hash = "1de4f156a2b01f1e89e42fbbf08922d06260ba597e6b272d8f9eee3259c29be3"
 
@@ -1811,6 +1815,10 @@ file = "kubejs/server_scripts/chromeware_mobs.js"
 hash = "ec55f2624bb0f2f46698be61b8f7562d42fe65bb63fd4f3a7cb14b01e0541796"
 
 [[files]]
+file = "kubejs/server_scripts/crop_seasons.js"
+hash = "8225b775f850aa246782d7b7cffbc66e37c00a361ce47d293cd1c196446ca314"
+
+[[files]]
 file = "kubejs/server_scripts/economy.js"
 hash = "f708ae40621381f1a8429c3ff264bd572273a98e91f4105057fdffaa411364c8"
 
@@ -2766,8 +2774,8 @@ hash = "560e80e531cc177883b43eb9193f0b4d39d1c8ad630c8bc46b67f44e131d501d"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.3.7.jar"
-hash = "717bd816a28762b70cc449aaa085ef3a510b456ab5e3631271aa88b8e79a36b9"
+file = "mods/mcpack-fixes-1.3.8.jar"
+hash = "90676b42d18435ce6d3ff8b623f17edcecd814765ab4b978ca0ce066ed4c3c57"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"

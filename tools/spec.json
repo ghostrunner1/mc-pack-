@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test3",
+ "version": "2.0.0-alpha.90-test4",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2036,8 +2036,8 @@
    "side": "both"
   },
   {
-   "path": "mods/mcpack-fixes-1.3.7.jar",
-   "local": "repo:mods/mcpack-fixes-1.3.7.jar",
+   "path": "mods/mcpack-fixes-1.3.8.jar",
+   "local": "repo:mods/mcpack-fixes-1.3.8.jar",
    "side": "both"
   },
   {
@@ -3673,6 +3673,16 @@
   {
    "path": "config/create_cultivation-common.toml",
    "local": "repo:config/create_cultivation-common.toml",
+   "side": "both"
+  },
+  {
+   "path": "config/sereneseasons/fertility.toml",
+   "local": "repo:config/sereneseasons/fertility.toml",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/crop_seasons.js",
+   "local": "repo:kubejs/server_scripts/crop_seasons.js",
    "side": "both"
   }
  ]

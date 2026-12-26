@@ -3,7 +3,7 @@
   "package": "ru.oleg.fixes.mixin",
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
-  "mixins": ["GreenhouseHarvestMixin", "HatSlotMixin", "KineticNetworkMixin", "NumismaticsBankAccessMixin", "OneTimeEventReceiverMixin", "PhysicsStaffActionPacketMixin", "SeasonGlassMixin"],
+  "mixins": ["GreenhouseHarvestMixin", "GreenhouseOwnGrowthMixin", "HatSlotMixin", "KineticNetworkMixin", "NumismaticsBankAccessMixin", "OneTimeEventReceiverMixin", "PhysicsStaffActionPacketMixin", "SeasonGlassMixin"],
   "client": ["FlywheelFenceMixin", "SkinSignatureMixin"],
   "injectors": {"defaultRequire": 1}
 }
