@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test9.1",
+ "version": "2.0.0-alpha.90-test10",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -3710,6 +3710,101 @@
    "path": "kubejs/startup_scripts/raid_glass.js",
    "local": "repo:kubejs/startup_scripts/raid_glass.js",
    "side": "both"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager.properties",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager.properties",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager10.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager10.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager11.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager11.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager12.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager12.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager13.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager13.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager14.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager14.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager15.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager15.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager16.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager16.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager17.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager17.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager18.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager18.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager19.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager19.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager2.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager2.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager3.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager3.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager4.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager4.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager5.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager6.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager6.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager7.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager7.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager8.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager8.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager9.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager9.png",
+   "side": "client"
   }
  ]
 }

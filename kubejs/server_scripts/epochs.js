@@ -173,7 +173,7 @@ const POOLS = {
   "heavy": [
    "pkm",
    "fn_evolys",
-   "minigun",
+   "m249",
    "rpg7"
   ],
   "captain": [
@@ -183,8 +183,31 @@ const POOLS = {
   ]
  }
 }
-POOLS['5'] = POOLS['4']
+// Эпоха 5 — ганпак Cyber Armorer. Не берём: Yukimura и Dian (умные пули), copperhead_psalm, grad_05 и grad_borzaya (взрывные).
+// Миниган не даём никому: он берёт патроны из инвентаря, а у моба их нет, и такой разбойник не стреляет.
+POOLS['5'] = {
+  rifleman: ['copperhead', 'ajax', 'saratoga', 'unity', 'overture'].map(g => 'cyber_armorer:' + g),
+  marksman: ['cyber_armorer:grad'],
+  heavy: ['cyber_armorer:carnage', 'cyber_armorer:m2038', 'pkm', 'fn_evolys'],
+  captain: ['3516', 'ajax_moron_labe', 'ajax_pit_bull', 'saratoga_fenrir', 'm2038_bloody_maria', 'carnage_guts'].map(g => 'cyber_armorer:' + g)
+}
 const GUN_INFO = {"uzi":{"mode":"AUTO","mag":20},"hk_mk23":{"mode":"SEMI","mag":12},"spr15hb":{"mode":"SEMI","mag":15},"m700":{"mode":"SEMI","mag":5},"m95":{"mode":"SEMI","mag":5},"cz75":{"mode":"AUTO","mag":16},"db_long":{"mode":"SEMI","mag":2},"fn_evolys":{"mode":"AUTO","mag":75},"vector45":{"mode":"AUTO","mag":20},"qbz_191":{"mode":"AUTO","mag":30},"scar_l":{"mode":"AUTO","mag":30},"type_81":{"mode":"AUTO","mag":30},"springfield1873":{"mode":"SEMI","mag":1},"ump45":{"mode":"AUTO","mag":25},"g36k":{"mode":"AUTO","mag":30},"hk_mp5a5":{"mode":"AUTO","mag":30},"qr_24":{"mode":"AUTO","mag":32},"aug":{"mode":"AUTO","mag":30},"taurus943":{"mode":"SEMI","mag":8},"scar_h":{"mode":"SEMI","mag":20},"ak74m":{"mode":"AUTO","mag":30},"hcar":{"mode":"AUTO","mag":20},"m1866":{"mode":"AUTO","mag":5},"p90":{"mode":"AUTO","mag":50},"db_short":{"mode":"BURST","mag":2},"mrad":{"mode":"SEMI","mag":10},"rhino357":{"mode":"SEMI","mag":6},"rpg7":{"mode":"SEMI","mag":1},"m1911":{"mode":"SEMI","mag":7},"timeless50":{"mode":"SEMI","mag":8},"hk416d":{"mode":"AUTO","mag":30},"m249":{"mode":"AUTO","mag":75},"fn_fal":{"mode":"SEMI","mag":20},"m16a1":{"mode":"AUTO","mag":20},"hk_mp7a1":{"mode":"AUTO","mag":20},"kar98":{"mode":"SEMI","mag":4},"deagle":{"mode":"SEMI","mag":7},"glock_17":{"mode":"SEMI","mag":17},"urgi":{"mode":"AUTO","mag":30},"tec_9":{"mode":"AUTO","mag":20},"spas_12":{"mode":"SEMI","mag":5},"qbz_95":{"mode":"AUTO","mag":30},"deagle_golden":{"mode":"SEMI","mag":9},"aa12":{"mode":"SEMI","mag":8},"taurus500":{"mode":"SEMI","mag":5},"ai_awp":{"mode":"SEMI","mag":5},"b93r":{"mode":"BURST","mag":20},"m9a4":{"mode":"SEMI","mag":17},"m4a1":{"mode":"AUTO","mag":30},"m107":{"mode":"SEMI","mag":10},"scar_mk20":{"mode":"SEMI","mag":10},"minigun":{"mode":"AUTO","mag":100},"m1897":{"mode":"AUTO","mag":5},"mk18":{"mode":"AUTO","mag":30},"m870":{"mode":"SEMI","mag":5},"m1014":{"mode":"SEMI","mag":6},"rpk":{"mode":"AUTO","mag":40},"m16a4":{"mode":"BURST","mag":30},"hm50b":{"mode":"SEMI","mag":10},"lonetrail":{"mode":"SEMI","mag":1},"mk14":{"mode":"SEMI","mag":10},"p320":{"mode":"SEMI","mag":12},"sks_tactical":{"mode":"SEMI","mag":10},"m320":{"mode":"SEMI","mag":1},"hk_g3":{"mode":"SEMI","mag":20},"svd":{"mode":"SEMI","mag":10},"mcx_spear_lt":{"mode":"AUTO","mag":30},"pkm":{"mode":"AUTO","mag":75},"ak47":{"mode":"AUTO","mag":30},"ak12":{"mode":"AUTO","mag":30}}
+Object.assign(GUN_INFO, {
+  'cyber_armorer:copperhead': { mode: 'AUTO', mag: 30 },
+  'cyber_armorer:ajax': { mode: 'AUTO', mag: 30 },
+  'cyber_armorer:saratoga': { mode: 'AUTO', mag: 40 },
+  'cyber_armorer:unity': { mode: 'SEMI', mag: 11 },
+  'cyber_armorer:overture': { mode: 'SEMI', mag: 6 },
+  'cyber_armorer:grad': { mode: 'SEMI', mag: 3 },
+  'cyber_armorer:carnage': { mode: 'SEMI', mag: 3 },
+  'cyber_armorer:m2038': { mode: 'SEMI', mag: 7 },
+  'cyber_armorer:3516': { mode: 'SEMI', mag: 10 },
+  'cyber_armorer:ajax_moron_labe': { mode: 'AUTO', mag: 30 },
+  'cyber_armorer:ajax_pit_bull': { mode: 'AUTO', mag: 20 },
+  'cyber_armorer:saratoga_fenrir': { mode: 'AUTO', mag: 40 },
+  'cyber_armorer:m2038_bloody_maria': { mode: 'SEMI', mag: 7 },
+  'cyber_armorer:carnage_guts': { mode: 'SEMI', mag: 5 }
+})
 
 function epochData(server) {
   var d = server.persistentData
@@ -263,7 +286,8 @@ function pickFrom(list) {
 
 function makeGun(id) {
   var info = GUN_INFO[id] || { mode: 'SEMI', mag: 10 }
-  return Item.of('tacz:modern_kinetic_gun[minecraft:custom_data={GunId:"tacz:' + id + '",GunFireMode:"' + info.mode + '",GunCurrentAmmoCount:' + info.mag + ',HasBulletInBarrel:1b}]')
+  var gun = id.indexOf(':') < 0 ? 'tacz:' + id : id
+  return Item.of('tacz:modern_kinetic_gun[minecraft:custom_data={GunId:"' + gun + '",GunFireMode:"' + info.mode + '",GunCurrentAmmoCount:' + info.mag + ',HasBulletInBarrel:1b}]')
 }
 
 // Эпоха, по которой снаряжается этот разбойник: 0 — эпохи ещё не начались, иначе текущая или

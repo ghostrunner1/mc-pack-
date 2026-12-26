@@ -1604,6 +1604,101 @@ hash = "55641345b29c7183b9c7805febf77e3b002e84ed2883f5147bf67b30ea5513ff"
 metafile = true
 
 [[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager.properties.pw.toml"
+hash = "eca2d2cb370fa0014b077e6a712aa97b02864a99aaf27c039acd6c8d0b6ef392"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager10.png.pw.toml"
+hash = "94c2041f287908b4e0135c9557050407bc8d6f697fdc674162ff7381b71dc866"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager11.png.pw.toml"
+hash = "cc7917461b3432bbf14a30342a15fe0b0ee979cc8e148603011a825e4fe5c43f"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager12.png.pw.toml"
+hash = "53c81b36807da8a3c01ae1049639012ec6d85306d974f62b19e915da57ad6e4f"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager13.png.pw.toml"
+hash = "b8408fcda16a7415915e2591842d3252fbaded64eccefabab56e21d8324303b8"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager14.png.pw.toml"
+hash = "f4a69edb11a5113c67a574619f2cfd7d04f5ef8a3d5772e6c29bb60b6ead6a6e"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager15.png.pw.toml"
+hash = "e5c9baba7481b250d31980c08fe4521c0e5d5cf3034d0d69f054be173e8486e9"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager16.png.pw.toml"
+hash = "9bbaa2df906319172b0cf9708fbcb250bca8d1b6b43abce7aa7205d78f9b2b1c"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager17.png.pw.toml"
+hash = "877e40265464fcfd1660a25fe6d21a47b012405c27b8ac0aae6c8f04a38dd363"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager18.png.pw.toml"
+hash = "ef841a8f937f5dee516b50d196a7a8fd20e01a36b98ca07a4523d043e6018915"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager19.png.pw.toml"
+hash = "8f88e5dfcfb9aa3bf616a3ea93b86ab01ba3dcac9efd30cfffbb4c53a1d77f74"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager2.png.pw.toml"
+hash = "2448f688c392311363b062b87c1e4dc29886ed13f6a823ffc1be635e7b6ff586"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager3.png.pw.toml"
+hash = "12313a75819fa7d8221441101f4b21b12eb51b24900c583439b2ba3476d4c73d"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager4.png.pw.toml"
+hash = "093b1bfe8640713a2dcadb41bf1bbcfed10386914f04f13fac7656b8423d5f3d"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager5.png.pw.toml"
+hash = "3b93c18ad8e323af5e9d0321b1c88164abf457c11fb238758fca36c4ddb24bba"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager6.png.pw.toml"
+hash = "e2c5d01beaceb26be272e0ce12245eb506717802f565fda0192435ace43a8934"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager7.png.pw.toml"
+hash = "03d43b5e6bc3e8d06f94dd2e524f0838401d2819365182767d85366a2c0e898f"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager8.png.pw.toml"
+hash = "ee91ddebe1657ceb9bed79d5b7abc51e8a96f4cb1d70eb6e944a1902694586bb"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager9.png.pw.toml"
+hash = "c38312fdc6fa4c2b29e60fcffcacc2b137ce65db28f4c4d41f39be296ca61c33"
+metafile = true
+
+[[files]]
 file = "kubejs/client_scripts/hide_items.js.pw.toml"
 hash = "cedb91d850b5c754bd9e3020c9a5f11f9a4d16503ab12c60aff44bb71e6bff92"
 metafile = true
@@ -1858,7 +1953,7 @@ hash = "ca3ad577f3bae6567fa0058ddd60cb0c9e115f410048f29bbce2cab8905efc41"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "115bc56ef70188dbc43d89865dcaa10c399c6ed311ae4a8d33c952fee20521ee"
+hash = "4041e727d2ad8218db077189290cce378c78034f7ae72bd57bdfe9de0ae485be"
 
 [[files]]
 file = "kubejs/server_scripts/friend_mods.js"
@@ -1886,7 +1981,7 @@ hash = "9954962a63d3569fd17ed573b63499db18b0d92ce76b4852ce1770fd25e9c2d8"
 
 [[files]]
 file = "kubejs/server_scripts/raider_damage.js"
-hash = "b10e643aa4f124bfe09a95bc9db65793c5102e984ee35a5667f8821fb619d558"
+hash = "7417932cbb435371595f7961746966319a81e87c383fb50f20840b89015f4a75"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"

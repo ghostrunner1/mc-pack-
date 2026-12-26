@@ -1,0 +1,8 @@
+name = "pillager.properties"
+filename = "pillager.properties"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager.properties"
+hash-format = "sha1"
+hash = "2511c05794c9fa21fddcae6e7cb957f4e053480d"
