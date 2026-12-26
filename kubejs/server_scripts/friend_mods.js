@@ -32,6 +32,14 @@ ServerEvents.recipes(event => {
     }).id('mcpack:' + w + '_broom')
   }
 
+  // Леса Вампиров в генерации нет, поэтому орхидея (нужна для зонтика) делается из цветка и полной бутылки с кровью; склянка возвращается.
+  if (Item.exists('vampirism:vampire_orchid')) {
+    event.shapeless('vampirism:vampire_orchid', [
+      Ingredient.of('#minecraft:small_flowers').except('vampirism:vampire_orchid'),
+      'vampirism:blood_bottle[vampirism:bottle_blood={blood:9}]'
+    ]).replaceIngredient('vampirism:blood_bottle', 'minecraft:glass_bottle').id('mcpack:vampire_orchid')
+  }
+
   if (!Item.exists('tempad:tempad')) return
   // Телепорт к игрокам не нужен; остальные приборы собираются на механических крафтерах из материалов нефти.
   event.remove({ id: 'tempad:player_teleport_upgrade' })

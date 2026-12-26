@@ -2547,7 +2547,7 @@ hash = "4041e727d2ad8218db077189290cce378c78034f7ae72bd57bdfe9de0ae485be"
 
 [[files]]
 file = "kubejs/server_scripts/friend_mods.js"
-hash = "e7e489c986551adae17cf8a899f864e2ca8ecb9587367d5a006866b29e016404"
+hash = "a87f5dc42bcdd578d8072db256b5df470025415249fe489a8ba02aade2118343"
 
 [[files]]
 file = "kubejs/server_scripts/general.js"
