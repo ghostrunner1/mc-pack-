@@ -1,0 +1,8 @@
+name = "amendments-1.21-2.3.7-neoforge"
+filename = "amendments-1.21-2.3.7-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6iTJugQR/versions/f5AlVVcs/amendments-1.21-2.3.7-neoforge.jar"
+hash-format = "sha1"
+hash = "33e4f9052ea1110c628a6b16cea73c9934b6a43e"

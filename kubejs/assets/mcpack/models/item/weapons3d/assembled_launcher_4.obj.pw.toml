@@ -3,6 +3,6 @@ filename = "assembled_launcher_4.obj"
 side = "client"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/weapons3d/assembled_launcher_4.obj"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/weapons3d/assembled_launcher_4.obj"
 hash-format = "sha1"
 hash = "d4e657f570f7c6cddcc3b0954766e6c04bb0c1b4"

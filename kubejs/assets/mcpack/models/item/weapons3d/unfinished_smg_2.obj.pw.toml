@@ -3,6 +3,6 @@ filename = "unfinished_smg_2.obj"
 side = "client"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/weapons3d/unfinished_smg_2.obj"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/weapons3d/unfinished_smg_2.obj"
 hash-format = "sha1"
 hash = "d07948a4f20a4a13e8d9a60932fe883e983f7317"

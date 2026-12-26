@@ -3,6 +3,6 @@ filename = "gun_stock_2.json"
 side = "client"
 
 [download]
-url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/main/_files/kubejs/assets/mcpack/models/item/gun_stock_2.json"
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/mcpack/models/item/gun_stock_2.json"
 hash-format = "sha1"
 hash = "66bb3cbb708af5862bb3989ee07061904586b330"
