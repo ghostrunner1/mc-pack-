@@ -5,4 +5,4 @@ side = "client"
 [download]
 url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager.properties"
 hash-format = "sha1"
-hash = "2511c05794c9fa21fddcae6e7cb957f4e053480d"
+hash = "8d5700b81f32e2a3f88bec17800623d3ac75269d"

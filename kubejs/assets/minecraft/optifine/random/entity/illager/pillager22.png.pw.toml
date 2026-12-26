@@ -1,0 +1,8 @@
+name = "pillager22.png"
+filename = "pillager22.png"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghostrunner1/mc-pack-/neoforge-new/_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager22.png"
+hash-format = "sha1"
+hash = "f2e4510709f960ebf1eeaeee75c9e029b8142841"

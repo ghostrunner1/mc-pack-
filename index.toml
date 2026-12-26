@@ -2091,7 +2091,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager.properties.pw.toml"
-hash = "eca2d2cb370fa0014b077e6a712aa97b02864a99aaf27c039acd6c8d0b6ef392"
+hash = "900bdc8d07246de5f3e5fe896777baaeb86a7b812f9bc3ec9872d6f907a38a6c"
 metafile = true
 
 [[files]]
@@ -2147,6 +2147,36 @@ metafile = true
 [[files]]
 file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager2.png.pw.toml"
 hash = "2448f688c392311363b062b87c1e4dc29886ed13f6a823ffc1be635e7b6ff586"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager20.png.pw.toml"
+hash = "a736bd7cbf37d8c2e5ec1b0180fc9d40e7567b4c39461aa5ac3e91e42015b5de"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager21.png.pw.toml"
+hash = "93206081cb4a5f5f0f5e6ed510ea92a75e0ef26d0fbd451b310b3d705996d4ac"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager22.png.pw.toml"
+hash = "82e3b502659ca8ed6a31bf5e8c0e374f7c6e12f3f0482d49db3d5d2ac1fc98cc"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager23.png.pw.toml"
+hash = "3ec5c66e847bb2418049c4d7a8686c87340b3813fb948e4eea3d6fd004f2acdb"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager24.png.pw.toml"
+hash = "515bd8a9c323713fc2e5680ef1fdfb43944edc286defd95089b4c61dc3a47ff8"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/minecraft/optifine/random/entity/illager/pillager25.png.pw.toml"
+hash = "b4c4fa58d4c71355210fec9977a406d982b7066ba594979516c1c164a9b9c0fa"
 metafile = true
 
 [[files]]

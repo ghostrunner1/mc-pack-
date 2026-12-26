@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test12",
+ "version": "2.0.0-alpha.90-test13",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4339,6 +4339,36 @@
   {
    "path": "kubejs/assets/mcpack/textures/item/weapons3d/gun_stock_sniper_5.png",
    "local": "repo:_files/kubejs/assets/mcpack/textures/item/weapons3d/gun_stock_sniper_5.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager20.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager20.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager21.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager21.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager22.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager22.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager23.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager23.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager24.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager24.png",
+   "side": "client"
+  },
+  {
+   "path": "kubejs/assets/minecraft/optifine/random/entity/illager/pillager25.png",
+   "local": "repo:_files/kubejs/assets/minecraft/optifine/random/entity/illager/pillager25.png",
    "side": "client"
   }
  ]
