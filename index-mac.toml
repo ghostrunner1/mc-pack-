@@ -135,6 +135,10 @@ file = "config/vampirism-balance.toml"
 hash = "ac49a465caf2473687d4631f30f513ced9062ad5bc20d01d409d8ce9216b9ae6"
 
 [[files]]
+file = "config/vampirism-common.toml"
+hash = "48c6172aac4a566ff2ae30866ef5e105df445b8a663c88cfcd8ce8ec899030f7"
+
+[[files]]
 file = "defaultconfigs/chromeware-server.toml"
 hash = "960491e39fd0447adddabc9479a0cb8273409a591fadac9391b98d132ea24088"
 
