@@ -15,6 +15,10 @@ hash = "70aeb4539cdf98e9ec3766a4feaaa7c5c710b665f665626677af78fd04d35060"
 metafile = true
 
 [[files]]
+file = "config/create-server.toml"
+hash = "f52e95acc0b5117d05ea774f2edae3238af0471a774cb36e18c45c56ba611293"
+
+[[files]]
 file = "config/create_cultivation-common.toml"
 hash = "c9805138b79d9fd5179c858ca9c14d34590421549c5413c0757f6ce4c35dd7f7"
 
@@ -129,6 +133,10 @@ metafile = true
 [[files]]
 file = "config/vampirism-balance.toml"
 hash = "ac49a465caf2473687d4631f30f513ced9062ad5bc20d01d409d8ce9216b9ae6"
+
+[[files]]
+file = "config/vampirism-common.toml"
+hash = "48c6172aac4a566ff2ae30866ef5e105df445b8a663c88cfcd8ce8ec899030f7"
 
 [[files]]
 file = "defaultconfigs/chromeware-server.toml"

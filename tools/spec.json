@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90.1",
+ "version": "2.0.0-alpha.90.2",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -3582,6 +3582,16 @@
   {
    "path": "config/vampirism-balance.toml",
    "local": "repo:config/vampirism-balance.toml",
+   "side": "both"
+  },
+  {
+   "path": "config/vampirism-common.toml",
+   "local": "repo:config/vampirism-common.toml",
+   "side": "both"
+  },
+  {
+   "path": "config/create-server.toml",
+   "local": "repo:config/create-server.toml",
    "side": "both"
   },
   {
