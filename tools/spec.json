@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test25",
+ "version": "2.0.0-alpha.90-test26",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4411,6 +4411,11 @@
   {
    "path": "config/ftbquests/quests/lang/ru_ru.snbt",
    "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/createpropulsion/tags/block/thermostat_targets.json",
+   "local": "repo:kubejs/data/createpropulsion/tags/block/thermostat_targets.json",
    "side": "both"
   },
   {

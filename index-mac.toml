@@ -2242,6 +2242,10 @@ file = "kubejs/data/create_pillagers_arise/worldgen/structure_set/cathedral_crea
 hash = "a45911e4ab6ed123575018ebe444e62cbdc824b855db46604f85822a7728fa6d"
 
 [[files]]
+file = "kubejs/data/createpropulsion/tags/block/thermostat_targets.json"
+hash = "cc19c09b36836ab6fc9d1ef8fe8c654363ac8567b97e23870c4c149c979f7f93"
+
+[[files]]
 file = "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/chicken.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 

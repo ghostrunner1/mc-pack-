@@ -1,0 +1,6 @@
+{
+  "values": [
+    {"id": "alconautics:distillation_tank", "required": false},
+    {"id": "alconautics:distillation_head", "required": false}
+  ]
+}
