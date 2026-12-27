@@ -1,0 +1,19 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:dark_forest",
+    "minecraft:forest",
+    "minecraft:taiga",
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "terralith:birch_taiga",
+    "terralith:siberian_taiga",
+    "terralith:forested_highlands",
+    "terralith:temperate_highlands"
+  ],
+  "replacement": "vampirism:vampire_forest",
+  "parameters": {
+    "mcpack:vampire_cells": [0.7, 2.0]
+  }
+}

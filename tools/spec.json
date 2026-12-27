@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90.3",
+ "version": "2.0.0-alpha.91",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1461,6 +1461,18 @@
    "side": "both"
   },
   {
+   "path": "mods/create-alconautics-2.1.3-beta.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10631/467/create-alconautics-2.1.3-beta.jar",
+   "hash": "e18edbfece29e4d352497faaa04bfbad715f945f",
+   "side": "both"
+  },
+  {
+   "path": "mods/ragdollified-1.21.1-1.1.1-RELEASE.jar",
+   "url": "https://cdn.modrinth.com/data/PMOR9v1z/versions/k5ZIe6El/ragdollified-1.21.1-1.1.1-RELEASE.jar",
+   "hash": "5b64b35627df64a934535e1c25721a40ef8c3884",
+   "side": "both"
+  },
+  {
    "path": "mods/PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/yjxtkvnD/PlayerAnimationLibNeoforge-1.1.6%2Bmc.1.21.1.jar",
    "hash": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
@@ -2025,8 +2037,8 @@
    "side": "both"
   },
   {
-   "path": "mods/mcpack-fixes-1.3.9.jar",
-   "local": "repo:mods/mcpack-fixes-1.3.9.jar",
+   "path": "mods/mcpack-fixes-1.3.12.jar",
+   "local": "repo:mods/mcpack-fixes-1.3.12.jar",
    "side": "both"
   },
   {
@@ -2149,6 +2161,11 @@
   {
    "path": "kubejs/startup_scripts/magic_armor.js",
    "local": "repo:kubejs/startup_scripts/magic_armor.js",
+   "side": "both"
+  },
+  {
+   "path": "config/create-server.toml",
+   "local": "repo:config/create-server.toml",
    "side": "both"
   },
   {
@@ -3585,13 +3602,23 @@
    "side": "both"
   },
   {
-   "path": "config/vampirism-common.toml",
-   "local": "repo:config/vampirism-common.toml",
+   "path": "kubejs/data/mcpack/lithostitched/biome_injector/vampire_forest.json",
+   "local": "repo:kubejs/data/mcpack/lithostitched/biome_injector/vampire_forest.json",
    "side": "both"
   },
   {
-   "path": "config/create-server.toml",
-   "local": "repo:config/create-server.toml",
+   "path": "kubejs/data/mcpack/lithostitched/fast_noise_config/vampire_cells.json",
+   "local": "repo:kubejs/data/mcpack/lithostitched/fast_noise_config/vampire_cells.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/worldgen/density_function/vampire_cells.json",
+   "local": "repo:kubejs/data/mcpack/worldgen/density_function/vampire_cells.json",
+   "side": "both"
+  },
+  {
+   "path": "config/vampirism-common.toml",
+   "local": "repo:config/vampirism-common.toml",
    "side": "both"
   },
   {
@@ -4384,6 +4411,11 @@
   {
    "path": "config/ftbquests/quests/lang/ru_ru.snbt",
    "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/createpropulsion/tags/block/thermostat_targets.json",
+   "local": "repo:kubejs/data/createpropulsion/tags/block/thermostat_targets.json",
    "side": "both"
   },
   {

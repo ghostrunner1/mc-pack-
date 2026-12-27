@@ -1,0 +1,8 @@
+name = "create-alconautics-2.1.3-beta"
+filename = "create-alconautics-2.1.3-beta.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10631/467/create-alconautics-2.1.3-beta.jar"
+hash-format = "sha1"
+hash = "e18edbfece29e4d352497faaa04bfbad715f945f"

@@ -1,5 +1,6 @@
 package ru.oleg.fixes;
 
+import com.simibubi.create.api.registry.CreateRegistries;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -11,5 +12,8 @@ public final class Fixes {
         var modifiers = DeferredRegister.create(NeoForgeRegistries.Keys.GLOBAL_LOOT_MODIFIER_SERIALIZERS, "mcpack_fixes");
         modifiers.register("epoch_chests", () -> EpochChests.CODEC);
         modifiers.register(bus);
+        var armPoints = DeferredRegister.create(CreateRegistries.ARM_INTERACTION_POINT_TYPE, "mcpack_fixes");
+        armPoints.register("solid_burner", SolidBurnerArm::new);
+        armPoints.register(bus);
     }
 }

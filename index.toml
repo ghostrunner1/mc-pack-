@@ -2232,6 +2232,10 @@ file = "kubejs/data/create_pillagers_arise/worldgen/structure_set/cathedral_crea
 hash = "a45911e4ab6ed123575018ebe444e62cbdc824b855db46604f85822a7728fa6d"
 
 [[files]]
+file = "kubejs/data/createpropulsion/tags/block/thermostat_targets.json"
+hash = "cc19c09b36836ab6fc9d1ef8fe8c654363ac8567b97e23870c4c149c979f7f93"
+
+[[files]]
 file = "kubejs/data/environmental/neoforge/biome_modifier/remove_spawn/chicken.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
@@ -2388,6 +2392,14 @@ file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
 [[files]]
+file = "kubejs/data/mcpack/lithostitched/biome_injector/vampire_forest.json"
+hash = "18fb05049c202e8d4cd46a6c1f0b22e949de1b61d18d7ec15063535ff4160b1b"
+
+[[files]]
+file = "kubejs/data/mcpack/lithostitched/fast_noise_config/vampire_cells.json"
+hash = "42a28759d17f06ea73cb6fe3de0a36d992f84f76bfda51beefe0e9cad9b2f07f"
+
+[[files]]
 file = "kubejs/data/mcpack/neoforge/biome_modifier/more_farm_animals.json"
 hash = "2b29de0915a00358eca35fe67b3283792a49df1c40971e7cd7ebed352522a62c"
 
@@ -2402,6 +2414,10 @@ hash = "d274039576dac10e911719df644d89b68a8d504991ebb36f059743c4418bec44"
 [[files]]
 file = "kubejs/data/mcpack/tags/worldgen/structure/raider_hq.json"
 hash = "d87e384ea58d1a81aaa5e1ea0922cb7a0244ec3cf1dfc65f15b4c3cc43c95773"
+
+[[files]]
+file = "kubejs/data/mcpack/worldgen/density_function/vampire_cells.json"
+hash = "b15f8e4390554c3a17a7f1bfd78c986f7a9b1d871af6f13d5b42d06411914ca0"
 
 [[files]]
 file = "kubejs/data/naturalist/neoforge/biome_modifier/remove_farm_animals_savanna.json"
@@ -2968,6 +2984,11 @@ hash = "a367f206ddb0cb8fb9711939a81f019e30642fb258efb7deb5d7b5f93f6803c5"
 metafile = true
 
 [[files]]
+file = "mods/create-alconautics-2.1.3-beta.pw.toml"
+hash = "947c12702103475439535f44e6864eedcaff06b664ba646b2e2f5205bd7c04fb"
+metafile = true
+
+[[files]]
 file = "mods/create-central-kitchen-2.6.2b.pw.toml"
 hash = "da003eacd7df51753c81c83940441cc5e2a14528f73cfb74da7bed68905eae75"
 metafile = true
@@ -3480,8 +3501,8 @@ hash = "8c2f4bba9409566b337f95d7e54dea444cb22d0b120b2559c1add840b7d833b0"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.3.9.jar"
-hash = "74524c2f7268a98892314fb38b0fd79fb24a01d03b8941e837ed40cd3c8ecafd"
+file = "mods/mcpack-fixes-1.3.12.jar"
+hash = "35df3fad02556e418f9b738a50cbbfe9d3660d25ed36e6fd4117656f5dc7386a"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"
@@ -3595,6 +3616,11 @@ metafile = true
 [[files]]
 file = "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.pw.toml"
 hash = "7834e6efbf435a90bd5cce335abb21df1159828931633fd18826874906cd003f"
+metafile = true
+
+[[files]]
+file = "mods/ragdollified-1.21.1-1.1.1-RELEASE.pw.toml"
+hash = "f1f491375aae5e66fea5a647dbd5b1254b57c75ce28f91d51f2497a8269c601d"
 metafile = true
 
 [[files]]
