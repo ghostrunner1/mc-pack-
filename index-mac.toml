@@ -3635,6 +3635,11 @@ hash = "7834e6efbf435a90bd5cce335abb21df1159828931633fd18826874906cd003f"
 metafile = true
 
 [[files]]
+file = "mods/ragdollified-1.21.1-1.1.1-RELEASE.pw.toml"
+hash = "f1f491375aae5e66fea5a647dbd5b1254b57c75ce28f91d51f2497a8269c601d"
+metafile = true
+
+[[files]]
 file = "mods/railways-0.2.1+neoforge-mc1.21.1.pw.toml"
 hash = "0b5461f9939455b0baad315a517e388c9581b05cc824bb9c1d46c1d495b60e9f"
 metafile = true

@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.90-test22",
+ "version": "2.0.0-alpha.90-test23",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1464,6 +1464,12 @@
    "path": "mods/create-alconautics-2.1.3-beta.jar",
    "url": "https://mediafilez.forgecdn.net/files/10631/467/create-alconautics-2.1.3-beta.jar",
    "hash": "e18edbfece29e4d352497faaa04bfbad715f945f",
+   "side": "both"
+  },
+  {
+   "path": "mods/ragdollified-1.21.1-1.1.1-RELEASE.jar",
+   "url": "https://cdn.modrinth.com/data/PMOR9v1z/versions/k5ZIe6El/ragdollified-1.21.1-1.1.1-RELEASE.jar",
+   "hash": "5b64b35627df64a934535e1c25721a40ef8c3884",
    "side": "both"
   },
   {
