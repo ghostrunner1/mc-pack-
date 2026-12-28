@@ -3004,8 +3004,8 @@ hash = "9f2e67f406b3f2bca3569b81725b3c73227ea38c11b1c94443db968889169612"
 metafile = true
 
 [[files]]
-file = "mods/create-integrated-farming-1.4.5.pw.toml"
-hash = "76e28dfc8ecad5144d7c146613699cf9a141479afea1374544990cbe2b8c537b"
+file = "mods/create-integrated-farming-1.4.5b.pw.toml"
+hash = "b3d398edabfd5dbd8fe7d9ff332e562f523cbae39ced4bf18758c0556fff55f8"
 metafile = true
 
 [[files]]
@@ -3192,8 +3192,8 @@ hash = "0848a9874b92b414e55e4a451e552b6ecbc7e990b18a8b39d78ee3ad5f89bb4f"
 metafile = true
 
 [[files]]
-file = "mods/diegesis-neoforge-1.21.1-1.0.0-beta.29.pw.toml"
-hash = "4a656ac200808cbdf7d1352afd0d6aea3e432ed012e1813a3fc4a6085b73712b"
+file = "mods/diegesis-neoforge-1.21.1-1.0.0-beta.34.pw.toml"
+hash = "2f9d792acd64cd439f19a874d9f806dc0537171301dc7f624885193fc815549e"
 metafile = true
 
 [[files]]
@@ -3331,8 +3331,8 @@ hash = "0afa15e53ebec5505db889d559fa289cdcd1d046db42e4355f691e11dc28dbb5"
 metafile = true
 
 [[files]]
-file = "mods/fusion-1.3.18.1-neoforge-mc1.21.1.pw.toml"
-hash = "cb7a66617b775d93dd8c741b573673160f4f3b1d82a752809fc3148cdb9200cf"
+file = "mods/fusion-1.3.20-neoforge-mc1.21.1.pw.toml"
+hash = "4cedb42dc988af3e2e12760098aafdbee66c668702d36eb72323973702e92414"
 metafile = true
 
 [[files]]
@@ -3376,8 +3376,8 @@ hash = "7962fc708ca22170f8dc49ab178708f60f5dcc6b14e0c6a6a75beee193a5b248"
 metafile = true
 
 [[files]]
-file = "mods/handson_delight-neoforge-1.21.1-1.10.2.pw.toml"
-hash = "d86706c792d13b2ddad9363217179837cee9241c2978cf5d3c4cf0b0ddc4f2f9"
+file = "mods/handson_delight-neoforge-1.21.1-1.11.1.pw.toml"
+hash = "d803d7cea966795d463feb503998e7edee613b786a5d3643dc54ff97da463715"
 metafile = true
 
 [[files]]
@@ -3545,8 +3545,8 @@ hash = "8f462fc9f34c5965594728bb97744d4c41d93057c5ee064848f59908b1e17c2b"
 metafile = true
 
 [[files]]
-file = "mods/misplacedambience-1.1.0-mc1.21.1-neoforge.pw.toml"
-hash = "275b1acbc0c7ca05ff758178686a4fb2aadd2ac6c877d227fe462df72c807f58"
+file = "mods/misplacedambience-1.2.0-mc1.21.1-neoforge.pw.toml"
+hash = "bf8874af9e6f12f93e30405057beeeadc831a81f13ae2797df35feb92ea1988c"
 metafile = true
 
 [[files]]
@@ -3555,8 +3555,8 @@ hash = "6d52e8aace4dee5fd11d682ea2d3c9a633454c1386ef60908f66121810659d29"
 metafile = true
 
 [[files]]
-file = "mods/moonlight-1.21.1-3.9.7-neoforge.pw.toml"
-hash = "14f3699a6b658ab11a5d4616434c486b1bac9204d5a2305e2e3479aed7a9cb7a"
+file = "mods/moonlight-1.21.1-3.9.9-neoforge.pw.toml"
+hash = "85fb7db9f7d1ed0ec559900c354ba6cef4d23be4224eb1bddb4854363e63f22b"
 metafile = true
 
 [[files]]
@@ -3724,8 +3724,8 @@ hash = "85ff8d94b59ab4fa8707694fe35ae1af69d40cbf5a52a2026b8d9fcf61faab08"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.pw.toml"
-hash = "632b01a5464a9a267c8d017dabe1606288a49a75dc272c5fde498bdfb358a735"
+file = "mods/sophisticatedbackpacks-1.21.1-3.26.28.2310.pw.toml"
+hash = "de275f398997823516de0c052eeafef8b58229da76a543f60abc18a1696ff7fa"
 metafile = true
 
 [[files]]
@@ -3734,18 +3734,18 @@ hash = "be4c4fab78980fbb7d91a6aa29949be7d74a95498fb3d347a3fd24ba86cf5672"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedcore-1.21.1-1.5.52.2544.pw.toml"
-hash = "e3fd876cbc1ec43f55072ecec2e3529ff564766a0d2d01d337aa9fbd0a734c62"
+file = "mods/sophisticatedcore-1.21.1-1.5.54.2555.pw.toml"
+hash = "ca18d5f614f53b9309d06e2b7bbef7c29b474b8658b9138ee65ac76a3a811e37"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedstorage-1.21.1-1.6.31.2284.pw.toml"
-hash = "745c36ee656c9b24e1bd5ed7390d33d9695d970ab5733dcddd3634f58e2bfded"
+file = "mods/sophisticatedstorage-1.21.1-1.6.32.2295.pw.toml"
+hash = "424f7bacd524c1d362e8ec171c65fcaa6cf5fdb4a147032d467ee42f498b044c"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.pw.toml"
-hash = "8eddb6b917673dc883564a3e72f299be0cd2c2a07a13f5e0aaa3cf41ac623fa1"
+file = "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.26.279.pw.toml"
+hash = "c2ac6e7fb8202ef434989fb490c576eb794d36d8bb7eb0173e3006eb4930b8c0"
 metafile = true
 
 [[files]]
@@ -3788,13 +3788,13 @@ hash = "cbc66bdb0f8e51e419930a825e3d0454bc2e614e51dbfda55193552139741034"
 metafile = true
 
 [[files]]
-file = "mods/supermartijn642corelib-1.1.29.1-neoforge-mc1.21.pw.toml"
-hash = "2431e746a6008b36095c265db6bcba0267e72906d7f77d08f51c6bb0cceb4cfc"
+file = "mods/supermartijn642corelib-1.1.30-neoforge-mc1.21.pw.toml"
+hash = "e61e1e336eeb8bfb34fdaedf6e148672f81dc0e966acef76ff83a0c47ef4a2ff"
 metafile = true
 
 [[files]]
-file = "mods/supplementaries-1.21.1-4.1.8-neoforge.pw.toml"
-hash = "3ca64f8ac4ddd130593719dfcacb6a1e361deccd34804e339d339cfa65ce9eda"
+file = "mods/supplementaries-1.21.1-4.1.9-neoforge.pw.toml"
+hash = "c6b560a2485d74cc7a7457b9a55a58ecf8d70d8776b87c1004db6410cd305a59"
 metafile = true
 
 [[files]]
