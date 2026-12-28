@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.91",
+ "version": "2.0.0-alpha.91.1",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -3624,6 +3624,11 @@
   {
    "path": "kubejs/server_scripts/friend_mods.js",
    "local": "repo:kubejs/server_scripts/friend_mods.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/limesand.js",
+   "local": "repo:kubejs/server_scripts/limesand.js",
    "side": "both"
   },
   {
