@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.91-test2",
+ "version": "2.0.0-alpha.91-test3",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1467,9 +1467,9 @@
    "side": "both"
   },
   {
-   "path": "mods/ragdollified-1.21.1-1.1.1-RELEASE.jar",
-   "url": "https://cdn.modrinth.com/data/PMOR9v1z/versions/k5ZIe6El/ragdollified-1.21.1-1.1.1-RELEASE.jar",
-   "hash": "5b64b35627df64a934535e1c25721a40ef8c3884",
+   "path": "mods/gore-ragdoll-0.6.1-neoforge-mc1.21.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10667/466/gore-ragdoll-0.6.1-neoforge-mc1.21.1.jar",
+   "hash": "fe51eb3ae82dceb4cb1c3a80a507716689f24a37",
    "side": "both"
   },
   {

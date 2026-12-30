@@ -1,0 +1,8 @@
+name = "gore-ragdoll-0.6.1-neoforge-mc1.21.1"
+filename = "gore-ragdoll-0.6.1-neoforge-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10667/466/gore-ragdoll-0.6.1-neoforge-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "fe51eb3ae82dceb4cb1c3a80a507716689f24a37"

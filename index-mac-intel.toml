@@ -3350,6 +3350,11 @@ hash = "607a0c89b3c88886e9a87f6b483346c361bc5d52ac946b6aec225f120ff50f23"
 metafile = true
 
 [[files]]
+file = "mods/gore-ragdoll-0.6.1-neoforge-mc1.21.1.pw.toml"
+hash = "09efe58b868ab42c0950b9f294fdc333c4f7dc66fb7eeea56777427788cd4be1"
+metafile = true
+
+[[files]]
 file = "mods/graveyard-NEOFORGE-4.0.1+mc1.21.1.pw.toml"
 hash = "33c9d59dc28b6fbf4bc5b5e5dc7cf3c4771ee45f44d23eea70f2f451b2d95c19"
 metafile = true
@@ -3620,11 +3625,6 @@ metafile = true
 [[files]]
 file = "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.pw.toml"
 hash = "7834e6efbf435a90bd5cce335abb21df1159828931633fd18826874906cd003f"
-metafile = true
-
-[[files]]
-file = "mods/ragdollified-1.21.1-1.1.1-RELEASE.pw.toml"
-hash = "f1f491375aae5e66fea5a647dbd5b1254b57c75ce28f91d51f2497a8269c601d"
 metafile = true
 
 [[files]]
