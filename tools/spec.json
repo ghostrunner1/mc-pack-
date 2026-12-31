@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.92-test1",
+ "version": "2.0.0-alpha.92-test2",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4533,6 +4533,21 @@
   {
    "path": "config/create_riftborne-server.toml",
    "local": "repo:config/create_riftborne-server.toml",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/rocket.js",
+   "local": "repo:kubejs/server_scripts/rocket.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/startup_scripts/rocket_items.js",
+   "local": "repo:kubejs/startup_scripts/rocket_items.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/advancement/space_era.json",
+   "local": "repo:kubejs/data/mcpack/advancement/space_era.json",
    "side": "both"
   }
  ]

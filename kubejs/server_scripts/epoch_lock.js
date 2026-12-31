@@ -4,7 +4,6 @@
 const EPOCH_LOCK_FILE = 'kubejs/config/epoch_lock.json'
 const EPOCH_LOCK_NORTHSTAR = 6
 const EPOCH_LOCK_RIFTBORNE = 7
-const EPOCH_LOCK_NS_ITEMS = ['rocket_station', 'rocket_controls', 'rocket_thruster', 'rocket_combustion_chamber', 'interplanetary_navigator', 'rocket_waypoint', 'space_atlas']
 const EPOCH_LOCK_ENCH_TAGS = ['in_enchanting_table', 'non_treasure', 'tradeable', 'on_random_loot', 'on_mob_spawn_equipment', 'on_traded_equipment']
 
 function epochLockRead() {
@@ -19,8 +18,8 @@ function epochLockRead() {
 const EPOCH_LOCK_OPENED = epochLockRead()
 const EPOCH_LOCK_STATE = { busy: false }
 
+// Рецепты ракеты Northstar — в rocket.js: родные убраны навсегда, наши появляются с EPOCH_LOCK_NORTHSTAR
 ServerEvents.recipes(event => {
-  if (EPOCH_LOCK_OPENED < EPOCH_LOCK_NORTHSTAR) EPOCH_LOCK_NS_ITEMS.forEach(id => event.remove({ output: 'northstar:' + id }))
   if (EPOCH_LOCK_OPENED < EPOCH_LOCK_RIFTBORNE) {
     event.remove({ mod: 'create_riftborne' })
     event.remove({ output: /^create_riftborne:/ })

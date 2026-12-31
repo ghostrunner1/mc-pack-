@@ -1,7 +1,7 @@
 // Штаб разбойников и Генерал.
 // Донесения падают за зачистку крупных баз (с эпохи 3), три штуки и пустая карта — сводка, ПКМ по ней даёт
 // карту к ближайшему собору. С эпохи 4 в соборе вместе с гарнизоном (bases.js) сидит Генерал: 200 здоровья,
-// три фазы. Первая победа над ним открывает эпоху 5. Сейф и фуражка — один раз с каждого собора.
+// три фазы. Первая победа над ним открывает эпоху 5, победа над Генералом в хроме (он приходит с эпохи 5) — эпоху 6. Сейф и фуражка — один раз с каждого собора.
 // Состояние — в mcpackGarrisons базы: general (жив ли), generalCame (уже приходил), generalPhase.
 const GENERAL_EPOCH = 4
 const REPORT_EPOCH = 3
@@ -124,6 +124,7 @@ function generalSpawn(level, b, st, anchors) {
   }
   if (!level.addFreshEntity(mob)) return
   st.putBoolean('general', true)
+  st.putBoolean('generalChrome', chrome)
   st.putBoolean('generalCame', true)
   st.putInt('generalPhase', 1)
   st.putBoolean('generalMet', false)
@@ -149,6 +150,8 @@ function generalWatch(level, b, st) {
   if (!st.getBoolean('general') || GENERAL_LIVE[b.key]) return
   var mob = generalFind(level, b)
   if (!mob) return
+  // Генерал мог появиться до того, как этот флаг завели
+  if (mob.persistentData.getBoolean('mcpackChrome')) st.putBoolean('generalChrome', true)
   var bar = new HqBossBar(Text.red('Генерал'), HqBarColor.RED, HqBarStyle.NOTCHED_6)
   GENERAL_LIVE[b.key] = { mob: mob, bar: bar }
 }
@@ -215,7 +218,7 @@ function generalReward(level, b, killer, team, given) {
   }
   killer.give(bpLegend())
   server.tell(Text.gold('★ Генерал разбойников убит! ').append(Text.white(team.map(p => String(p.username)).join(', '))).append(Text.gold(' — по ' + spurs + ' сп. каждому.')))
-  reachEpoch(server, 5, killer)
+  reachEpoch(server, baseState(server, b.key).getBoolean('generalChrome') ? 6 : 5, killer)
 }
 
 // Возвращение Генерала. Собор заселяется, только когда к нему подошли (bases.js), поэтому срок считаем здесь

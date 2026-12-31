@@ -1,0 +1,15 @@
+{
+  "parent": "mcpack:chrome_era",
+  "display": {
+    "icon": { "id": "minecraft:firework_rocket" },
+    "title": "Эпоха 6: космос",
+    "description": "Победите Генерала, которого собрали заново",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "granted": { "trigger": "minecraft:impossible" }
+  }
+}

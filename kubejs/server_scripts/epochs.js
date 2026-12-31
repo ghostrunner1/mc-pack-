@@ -5,9 +5,11 @@
 // Броня — по тем же эпохам, что и оружие; на иллагерах её рисует наш клиентский мод tools/illagerarmor.
 // Стрельбу, перезарядку и выпадение патронов делает мод Guard Villagers TACZ Support
 // (его случайная выдача оружия выключена в config/guardvillagerstaczsupport-common.toml).
-// Админ-команда: /epoch (статус), /epoch set <0-5>.
-// Эпоха 5 («хром»): пока без вехи (только /epoch set 5), оружие как в 4; при старте выдаётся
-// скрытое достижение mcpack:chrome_era — от него Chromeware начинает хромировать разбойников.
+// Админ-команда: /epoch (статус), /epoch set <0-6>.
+// Эпоха 5 («хром») начинается с первой победы над Генералом (general.js); при старте выдаётся скрытое
+// достижение mcpack:chrome_era — от него Chromeware начинает хромировать разбойников.
+// Эпоха 6 («космос») — с победы над Генералом в хроме. На Земле у разбойников остаётся всё от эпохи 5
+// (GEAR_LAST), рецепты ракеты открывает epoch_lock.js, сами рецепты — rocket.js.
 
 const EPOCH_TRIGGERS = {
   1: ['create:brass_ingot'],
@@ -15,15 +17,18 @@ const EPOCH_TRIGGERS = {
   3: ['tfmg:steel_ingot'],
   4: ['tfmg:plastic_sheet', 'tfmg:gasoline_bucket', 'tfmg:diesel_bucket', 'tfmg:kerosene_bucket', 'tfmg:naphtha_bucket', 'tfmg:lpg_bucket']
 }
-const EPOCH_NAMES = { 0: 'начало', 1: 'латунь', 2: 'точный механизм', 3: 'сталь', 4: 'нефть', 5: 'хром' }
+const EPOCH_NAMES = { 0: 'начало', 1: 'латунь', 2: 'точный механизм', 3: 'сталь', 4: 'нефть', 5: 'хром', 6: 'космос' }
+const EPOCH_LAST = 6
+const GEAR_LAST = 5  // последняя эпоха, для которой есть своё снаряжение разбойников
 const EPOCH_RUMORS = {
   1: 'Говорят, разбойники раздобыли револьверы и дробовики…',
   2: 'У разбойников видели автоматы. Кто-то им продаёт механизмы.',
   3: 'Разбойники перевооружаются: современные автоматы, снайперы, пулемёты.',
   4: 'В лагерях разбойников заметили тяжёлое оружие. Будьте осторожны.',
-  5: 'Разбойники начали ставить себе импланты. Они уже не совсем люди.'
+  5: 'Разбойники начали ставить себе импланты. Они уже не совсем люди.',
+  6: 'В бумагах Генерала нашли чертежи ракеты. Тот, кто его собирал, сидит не на Земле.'
 }
-const RUMOR_DELAY = { 5: 600 }  // задержка сообщения о новой эпохе, тики
+const RUMOR_DELAY = { 5: 600, 6: 600 }  // задержка сообщения о новой эпохе, тики
 // Доля нового оружия по дням перехода (день 0..4), дальше держится последнее значение.
 const TRANSITION = [0.10, 0.30, 0.50, 0.65, 0.75]
 const TRANSITION_DAYS = TRANSITION.length
@@ -236,8 +241,11 @@ function startEpoch(server, epoch) {
   var d = epochData(server)
   d.putInt('epoch', epoch)
   d.putLong('epochStart', dayTime(server))
-  // Эпоха 5 начинается со смертью Генерала: слух придерживаем, чтобы не тонул в сообщениях о зачистке
-  server.scheduleInTicks(RUMOR_DELAY[epoch] || 1, () => tellRumor(server, epoch))
+  // Эпохи 5 и 6 начинаются со смертью Генерала: слух придерживаем, чтобы не тонул в сообщениях о зачистке
+  server.scheduleInTicks(RUMOR_DELAY[epoch] || 1, () => {
+    tellRumor(server, epoch)
+    syncSpaceEra(server)
+  })
   console.info('[epochs] эпоха ' + epoch + ' (' + EPOCH_NAMES[epoch] + ') началась')
   syncChromeEra(server)
 }
@@ -251,6 +259,12 @@ function syncChromeEra(server) {
   server.runCommandSilent('advancement grant @a only mcpack:chrome_era')
   d.putBoolean('chromeEra', true)
   console.info('[epochs] эра хрома: достижение mcpack:chrome_era выдано')
+}
+
+// Достижение эпохи 6 получают все, и те, кто зайдёт позже: повторная выдача ничего не делает.
+function syncSpaceEra(server) {
+  if (epochData(server).getInt('epoch') < 6 || server.playerList.playerCount < 1) return
+  server.runCommandSilent('advancement grant @a only mcpack:space_era')
 }
 
 // Следующая эпоха стартует, только когда переход предыдущей закончен.
@@ -291,14 +305,14 @@ function makeGun(id) {
 }
 
 // Эпоха, по которой снаряжается этот разбойник: 0 — эпохи ещё не начались, иначе текущая или
-// (в открытом мире, пока идёт переход) предыдущая.
+// (в открытом мире, пока идёт переход) предыдущая. После GEAR_LAST снаряжение не меняется.
 function chooseGearEpoch(server, captain, defender) {
   updateEpoch(server)
   var d = epochData(server)
   var epoch = d.getInt('epoch')
-  if (epoch <= 0 || captain || defender) return epoch
+  if (epoch <= 0 || captain || defender) return Math.min(epoch, GEAR_LAST)
   var share = TRANSITION[Math.min(daysSinceStart(server), TRANSITION_DAYS - 1)]
-  return Math.random() > share ? epoch - 1 : epoch
+  return Math.min(Math.random() > share ? epoch - 1 : epoch, GEAR_LAST)
 }
 
 function chooseGun(epoch, captain) {
@@ -416,6 +430,7 @@ ServerEvents.tick(event => {
   if (event.server.tickCount % 1200 === 0) {
     updateEpoch(event.server)
     syncChromeEra(event.server)
+    syncSpaceEra(event.server)
   }
 })
 
@@ -435,12 +450,13 @@ function epochStatusCommand(ctx) {
 function epochSetCommand(ctx) {
   try {
     var srv = ctx.source.server
-    var value = Math.max(0, Math.min(5, IntegerArgumentType.getInteger(ctx, 'value')))
+    var value = Math.max(0, Math.min(EPOCH_LAST, IntegerArgumentType.getInteger(ctx, 'value')))
     var data = epochData(srv)
     data.putInt('epochTarget', value)
     data.putInt('epoch', value)
     data.putLong('epochStart', Math.floor(dayTime(srv) - TRANSITION_DAYS * DAY_TICKS))
     syncChromeEra(srv)
+    syncSpaceEra(srv)
     ctx.source.sendSystemMessage(Text.of('Эпоха установлена: ' + value + ' (' + EPOCH_NAMES[value] + ', переход завершён)'))
   } catch (err) {
     ctx.source.sendSystemMessage(Text.red('/epoch set: ' + err))
@@ -475,7 +491,7 @@ ServerEvents.commandRegistry(event => {
     .then(Commands.literal('psycho').executes(ctx => bossCommand(ctx, 'psycho')).then(Commands.literal('hunt').executes(ctx => psychoCommand(ctx))))
     .then(Commands.literal('raid').executes(ctx => raidCommand(ctx, false)).then(Commands.literal('killa').executes(ctx => raidCommand(ctx, true))).then(Commands.literal('when').executes(ctx => raidWhen(ctx))))
     .then(Commands.literal('captain').executes(ctx => epochCaptainCommand(ctx)))
-    .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, 5)).executes(ctx => epochSetCommand(ctx))))
+    .then(Commands.literal('set').then(Commands.argument('value', IntegerArgumentType.integer(0, EPOCH_LAST)).executes(ctx => epochSetCommand(ctx))))
   )
 })
 

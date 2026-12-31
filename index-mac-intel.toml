@@ -2408,6 +2408,10 @@ file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
 [[files]]
+file = "kubejs/data/mcpack/advancement/space_era.json"
+hash = "338a98dbdb865c89670e829359a245f136bc4bb124c745bc134b6f0f33dd6d87"
+
+[[files]]
 file = "kubejs/data/mcpack/lithostitched/biome_injector/vampire_forest.json"
 hash = "18fb05049c202e8d4cd46a6c1f0b22e949de1b61d18d7ec15063535ff4160b1b"
 
@@ -2569,11 +2573,11 @@ hash = "ca3ad577f3bae6567fa0058ddd60cb0c9e115f410048f29bbce2cab8905efc41"
 
 [[files]]
 file = "kubejs/server_scripts/epoch_lock.js"
-hash = "75d136ea7dca0f7fcd4adf8ff1f192c5ec7450337977c97209fa61f7d4431ccb"
+hash = "d29b1cb129650817af002d12a7939a31a3c922c00efd8bc4955ed52d57d88c5b"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "680567d9e26f6e8f9ca1dce1f63e35369d8d104637e849b048f969afc3572d8c"
+hash = "22c4f6e155e453de246dae7de3bbb0817b90b9a2d3df4a46671dc546261c67d7"
 
 [[files]]
 file = "kubejs/server_scripts/friend_mods.js"
@@ -2581,7 +2585,7 @@ hash = "a87f5dc42bcdd578d8072db256b5df470025415249fe489a8ba02aade2118343"
 
 [[files]]
 file = "kubejs/server_scripts/general.js"
-hash = "bc54346bebe6e18f3cb52edbb81b77a2d0a2a9f4eeb4931a5aba34482324bda9"
+hash = "6e0b8842462d82f3822f8f345fae2eb1c76dd67e99f2c46be957a40b6e1c6700"
 
 [[files]]
 file = "kubejs/server_scripts/limesand.js"
@@ -2618,6 +2622,10 @@ hash = "b149958309f3de0772c7265d6034f4b5b47885b299b34cafd0e0634c71b4aee3"
 [[files]]
 file = "kubejs/server_scripts/raids.js"
 hash = "cc534ad9764c59b2f046ee2f7225f9924844412219c808f26b4833ab43b6d730"
+
+[[files]]
+file = "kubejs/server_scripts/rocket.js"
+hash = "6f70a304b1ac1ec4a49c13eca6da6b33b9067470f24b02044f85c60197a432d5"
 
 [[files]]
 file = "kubejs/server_scripts/silt_dirt.js"
@@ -2662,6 +2670,10 @@ hash = "d7452795bde972a6757b9fc0741f7cce8ed0a180376545c5de0f0b04d321d947"
 [[files]]
 file = "kubejs/startup_scripts/raider_aim.js"
 hash = "ae6b492753f3b170b2b9a1e3af1274401d691f20035f816c5f1045b15541b9c1"
+
+[[files]]
+file = "kubejs/startup_scripts/rocket_items.js"
+hash = "b95844fd514b7d16657bc2916e80b1164f8923a477de8fd7ea114d24760aafe9"
 
 [[files]]
 file = "kubejs/startup_scripts/weapons_items.js"
