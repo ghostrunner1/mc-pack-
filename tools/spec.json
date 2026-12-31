@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.91-test9",
+ "version": "2.0.0-alpha.91-test10",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4496,6 +4496,27 @@
   {
    "path": "config/ftbquests/quests/lang/ru_ru.snbt",
    "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
+   "side": "both"
+  },
+  {
+   "path": "mods/Northstar-0.6.6+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/UZiq3QVW/versions/2xMVbJcV/Northstar-0.6.6%2B1.21.1.jar",
+   "hash": "21290951e26b8ca0c73955a13de4aa014f473a11",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/northstar_lock.js",
+   "local": "repo:kubejs/server_scripts/northstar_lock.js",
+   "side": "both"
+  },
+  {
+   "path": "config/northstar-server.toml",
+   "local": "repo:config/northstar-server.toml",
+   "side": "both"
+  },
+  {
+   "path": "config/tempad.jsonc",
+   "local": "repo:config/tempad.jsonc",
    "side": "both"
   }
  ]

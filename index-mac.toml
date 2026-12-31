@@ -92,6 +92,10 @@ file = "config/irons_spellbooks-server.toml"
 hash = "6fca417a038c373fa0289bcc04f0f24400acfb026fd614e451e06b1df9e7792f"
 
 [[files]]
+file = "config/northstar-server.toml"
+hash = "72ccf389f1c01ae0c3a8e15b4e6efe6a6017a203b1d9f168277766a723e5387d"
+
+[[files]]
 file = "config/paxi/datapacks/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.pw.toml"
 hash = "86dee99ac3d1629e475793df41732dd8d2b8ae58b7ac6e7477e20cf5abcf6fe6"
 metafile = true
@@ -133,6 +137,10 @@ hash = "21268235e6b0874545d634ceae877bbdf96f166cf9e328f8c3b8b29b770aabc3"
 file = "config/skinrestorer/config.json.pw.toml"
 hash = "13d76c85cc5e9e692aaa622ae2f118e3c2582d00f61acc8c3c5d9b52abaf5e3a"
 metafile = true
+
+[[files]]
+file = "config/tempad.jsonc"
+hash = "0c2161906dff930d6d730245efd62ecf02e6f4b44bf72d26da2b8026cb1e2ea9"
 
 [[files]]
 file = "config/vampirism-balance.toml"
@@ -2590,6 +2598,10 @@ file = "kubejs/server_scripts/magic.js"
 hash = "3c0e7604df37deffe6325ec362b9947fc9102c8393ec184982b9df290201bf6d"
 
 [[files]]
+file = "kubejs/server_scripts/northstar_lock.js"
+hash = "529d59022b220f70c006ee7f810a9d5ca74350d4d1256188fdd4bbb5262408b3"
+
+[[files]]
 file = "kubejs/server_scripts/phantom_footsteps.js"
 hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 
@@ -2775,6 +2787,11 @@ metafile = true
 [[files]]
 file = "mods/Neoforge-Aeronautics-Calibrated-1.4.0.pw.toml"
 hash = "33e7cdf4a6b323b9ed8b89315dd7856525e1e266d6f99d31a3b67fa61dc87295"
+metafile = true
+
+[[files]]
+file = "mods/Northstar-0.6.6+1.21.1.pw.toml"
+hash = "6161ef7ceb9a1b7a80c6706394353b299a06829be099b82bffcb9c03bb1f1c70"
 metafile = true
 
 [[files]]
