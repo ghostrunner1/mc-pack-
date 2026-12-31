@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.91-test11",
+ "version": "2.0.0-alpha.92-test1",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4515,9 +4515,9 @@
    "side": "both"
   },
   {
-   "path": "mods/create-riftborne-1.21.1-1.0.0-beta.6.jar",
-   "url": "https://mediafilez.forgecdn.net/files/9707/396/create-riftborne-1.21.1-1.0.0-beta.6.jar",
-   "hash": "e22158d97bd46ab3beb4b53c9df6006edcad73aa",
+   "path": "mods/create-riftborne-1.21.1-1.0.0.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10771/196/create-riftborne-1.21.1-1.0.0.jar",
+   "hash": "540ba4d52306ca59158d45c7e576e66af3a512fc",
    "side": "both"
   },
   {

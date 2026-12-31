@@ -24,7 +24,7 @@ hash = "c9805138b79d9fd5179c858ca9c14d34590421549c5413c0757f6ce4c35dd7f7"
 
 [[files]]
 file = "config/create_riftborne-server.toml"
-hash = "e8e8e7580a0df2e1816e29c2be9b990d93bb7597a98ca289174f3f452722636e"
+hash = "1f005906ff6c4b595569813f969e90babe884073b8c33ed29838407c93977f0e"
 
 [[files]]
 file = "config/flywheel-client.toml.pw.toml"
@@ -3060,8 +3060,8 @@ hash = "b3d398edabfd5dbd8fe7d9ff332e562f523cbae39ced4bf18758c0556fff55f8"
 metafile = true
 
 [[files]]
-file = "mods/create-riftborne-1.21.1-1.0.0-beta.6.pw.toml"
-hash = "a51f17e2ce1c8d7fe341ddc4a787e02916b0908ed4a5710d8fe1b486d252d89c"
+file = "mods/create-riftborne-1.21.1-1.0.0.pw.toml"
+hash = "b3acffc1d0efbbd30bd9d79fe64e9371bb3babb9b350dc2174e9882d4a37ce57"
 metafile = true
 
 [[files]]

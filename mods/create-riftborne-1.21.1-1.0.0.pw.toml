@@ -1,0 +1,8 @@
+name = "create-riftborne-1.21.1-1.0.0"
+filename = "create-riftborne-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10771/196/create-riftborne-1.21.1-1.0.0.jar"
+hash-format = "sha1"
+hash = "540ba4d52306ca59158d45c7e576e66af3a512fc"

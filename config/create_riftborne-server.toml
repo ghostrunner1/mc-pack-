@@ -8,8 +8,7 @@
 		# Range: 0.0 ~ 50.0
 		coreExplosionPower = 4.0
 		#Lowest fan speed (RPM) that cools the Core at all.
-		#The fan must blow at the Core from at most coreCoolingMaxDistance blocks away, with only air in between,
-		#or a bulk processing catalyst like lava, fire or water, which makes it heat or cool the Core.
+		#The fan must blow at the Core from at most coreCoolingMaxDistance blocks away.
 		# Default: 32
 		# Range: 1 ~ 100000
 		coreCoolingMinRpm = 32
@@ -17,12 +16,11 @@
 		# Default: 256
 		# Range: 1 ~ 100000
 		coreCoolingFullRpm = 256
-		#How much a cold fan (ice, snow or water nearby) at full speed shortens the cooldown, from 0 to 0.99.
-		#0.95 makes the cooldown run about 20 times faster.
+		#Share (0 to 1) of the cooldown a cold fan (ice, snow or water nearby) at full speed cuts off.
 		# Default: 0.95
 		# Range: 0.0 ~ 0.99
 		coreCoolingMaxReduction = 0.95
-		#How well a fan without ice, snow or water cools, compared to a cold fan. 0.5 = half as well.
+		#How well a fan without ice, snow or water cools, compared to a cold fan.
 		# Default: 0.5
 		# Range: 0.0 ~ 1.0
 		coreCoolingWarmFactor = 0.5
@@ -49,7 +47,7 @@
 		# Range: 0.0 ~ 1000000.0
 		coreTempMax = 10000.0
 		#Temperature (°C) from which a jump can misfire into the Rift.
-		#The chance rises from here up to coreMisfireMaxChance at coreTempMax.
+		#The chance rises from here up to coreMisfireCap at coreTempMax.
 		# Default: 8000.0
 		# Range: 0.0 ~ 1000000.0
 		coreTempMisfire = 8000.0
@@ -57,17 +55,15 @@
 		# Default: 9500.0
 		# Range: 0.0 ~ 1000000.0
 		coreTempCritical = 9500.0
-		#How fast the Core heats up with a hot fan at full speed. Higher = faster.
+		#How fast the Core heats up with a hot fan at full speed.
 		# Default: 0.012
 		# Range: 0.0 ~ 1.0
 		coreHeatRate = 0.012
-		#Highest temperature rise (°C) per tick while heating. Lower = slower heating.
-		#At 20 it takes about 20 seconds of full-speed heating to reach the misfire zone.
+		#Highest temperature rise (°C) per tick while heating.
 		# Default: 20.0
 		# Range: 0.0 ~ 1000000.0
 		coreHeatMaxRise = 20.0
 		#Highest temperature rise (°C) per tick while a hot fan warms a cooled Core back up to the base temperature.
-		#At 1.0 a fully cooled Core takes about 3.5 seconds to warm back up.
 		# Default: 1.0
 		# Range: 0.0 ~ 1000000.0
 		coreWarmMaxRise = 1.0
@@ -76,19 +72,18 @@
 		# Default: 3.0
 		# Range: 1.0 ~ 100.0
 		coreHeatChargeBoost = 3.0
-		#How fast the Core cools down toward its target temperature. Higher = faster.
+		#How fast the Core cools down toward its target temperature.
 		# Default: 0.03
 		# Range: 0.0 ~ 1.0
 		coreCoolRate = 0.03
-		#Highest temperature drop (°C) per tick while cooling. Lower = slower cooling.
-		#At 80 a fully heated Core takes about 8 seconds to cool back down.
+		#Highest temperature drop (°C) per tick while cooling.
 		# Default: 80.0
 		# Range: 0.0 ~ 1000000.0
 		coreCoolMaxDrop = 80.0
 		#Highest chance (0 to 1) that a jump misfires into the Rift, reached at the maximum temperature.
-		# Default: 0.6
+		# Default: 0.8
 		# Range: 0.0 ~ 1.0
-		coreMisfireMaxChance = 0.6
+		coreMisfireCap = 0.8
 		#Extra cooldown seconds after a jump at the maximum temperature. Less heat adds less.
 		# Default: 60
 		# Range: 0 ~ 100000
@@ -130,7 +125,7 @@
 		# Default: 3000
 		# Range: 0 ~ 8000
 		jumpDirectionalBaseCost = 3000
-		#Multiplier on the distance cost of a Directional Jump. 2.0 = twice the cost per block of an anchor jump.
+		#Multiplier on the distance cost of a Directional Jump, compared to an anchor jump.
 		# Default: 2.0
 		# Range: 0.0 ~ 16.0
 		jumpDirectionalDistanceMult = 2.0
@@ -138,23 +133,31 @@
 		# Default: 150
 		# Range: 0 ~ 8000
 		jumpMassCostPer100 = 150
+		#Ship mass (kpg) above which the fuel cost rises more slowly.
+		# Default: 10000
+		# Range: 1 ~ 1000000000
+		jumpHeavyMass = 10000
+		#Ship mass (kpg) that is too heavy to jump. The fuel cost rises steeply shortly before it.
+		# Default: 1000000
+		# Range: 1 ~ 1000000000
+		jumpMaxMass = 1000000
 		#Lowest Stabilizer charge (0 to 1) needed to jump.
 		# Default: 1.0
 		# Range: 0.0 ~ 1.0
 		jumpMinCharge = 1.0
-		#How many blocks above the target anchor the ship arrives. Lower = closer to the anchor.
+		#How many blocks above the target anchor the ship arrives.
 		# Default: 5.0
 		# Range: -64.0 ~ 256.0
 		jumpYOffset = 5.0
 		#Seconds after a jump during which the Last Position return jump is available.
 		# Default: 300
 		# Range: 0 ~ 86400
-		returnWindowSeconds = 0
+		returnWindowSeconds = 300
 		#Seconds a jump charges up before the ship teleports.
 		# Default: 4
 		# Range: 1 ~ 60
 		jumpChargeSeconds = 4
-		#Stabilizer charge (0 to 1) used per jump. 0.10 = 10%.
+		#Stabilizer charge (0 to 1) used per jump.
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
 		jumpChargeCost = 0.1
@@ -187,6 +190,7 @@
 		# Range: 1 ~ 10000000
 		directionalJumpCtrlStep = 1000
 		#How many blocks above the highest ground a Directional Jump puts the bottom of the ship.
+		#A ship that was higher keeps its height.
 		# Default: 30
 		# Range: 1 ~ 256
 		directionalJumpClearanceBlocks = 30
@@ -198,7 +202,7 @@
 		#Coordinate scale per dimension for the fuel cost of jumps between dimensions, as "<dimension id>=<ratio>".
 		#Works like the Nether's 1:8. Dimensions not listed use 1.0.
 		crossDimRatios = ["minecraft:the_nether=8.0", "create_riftborne:rift=16.0"]
-		#Extra fuel cost (%) for jumps into another dimension. 20 = +20%, 0 = none.
+		#Extra fuel cost (%) for jumps into another dimension. 0 = none.
 		#Does not apply to the Last Position and Leave the Rift return jumps.
 		# Default: 20
 		# Range: 0 ~ 1000
@@ -218,9 +222,9 @@
 
 	[rift_engine.call]
 		#Whether the Rift Engine Remote works.
-		#A ship far away is only loaded for the moment of the jump, never kept loaded.
+		#A ship far away only loads for the jump.
 		enableShipCall = true
-		#How long (ticks) the Remote waits for a ship far away to load before giving up. 20 ticks = 1 second.
+		#How long (ticks) the Remote waits for a ship far away to load before giving up.
 		#Raise it if calls time out in freshly generated terrain.
 		# Default: 200
 		# Range: 20 ~ 12000
@@ -229,10 +233,13 @@
 		# Default: 2.0
 		# Range: 0.0 ~ 100.0
 		callCostMultiplier = 2.0
+		#How far (blocks) the Remote's landing outline can be moved away from you when calling the ship.
+		# Default: 64
+		# Range: 16 ~ 256
+		callPlaceReach = 64
 
 	[rift_engine.reinforcement]
 		#Share (0 to 1) of the jump fuel cost saved with all 9 frame casings reinforced. Each casing saves 1/9 of it.
-		#0.75 = jumps cost a quarter with the whole frame reinforced.
 		# Default: 0.75
 		# Range: 0.0 ~ 1.0
 		reinforcementCostMax = 0.75
@@ -258,11 +265,11 @@
 		# Default: 1.0
 		# Range: 0.0 ~ 10.0
 		stasisCoreCompensation = 1.0
-		#How firmly the Stasis Core holds the ship at its height. Higher = firmer, 0 = off (the ship slowly drifts up).
+		#How firmly the Stasis Core holds the ship at its height. 0 = off (the ship slowly drifts up).
 		# Default: 6.0
 		# Range: 0.0 ~ 1000.0
 		stasisCoreStiffness = 6.0
-		#How quickly the ship settles at its height without bouncing. Higher = calmer.
+		#How quickly the ship settles at its height without bouncing.
 		# Default: 5.0
 		# Range: 0.0 ~ 100.0
 		stasisCoreDamping = 5.0
@@ -271,11 +278,11 @@
 		# Default: 0.5
 		# Range: 0.0 ~ 256.0
 		stasisCoreHoldTolerance = 0.5
-		#How firmly the Stasis Core keeps the ship level. Turning stays free. 0 = off, so uneven loads can tilt the ship.
+		#How firmly the Stasis Core keeps the ship level. Turning stays free. 0 = off.
 		# Default: 10.0
 		# Range: 0.0 ~ 1000.0
 		stasisCoreAttitudeStiffness = 10.0
-		#How quickly the ship settles level without wobbling. Higher = calmer.
+		#How quickly the ship settles level without wobbling.
 		# Default: 8.0
 		# Range: 0.0 ~ 100.0
 		stasisCoreAttitudeDamping = 8.0
@@ -288,30 +295,56 @@
 		# Range: 0 ~ 8000
 		stasisCoreBaseFluidPerSecond = 4
 		#Extra fluid use (mB per second) per 100 units of ship mass at 256 RPM.
-		#Example: base 4 plus 0.3 per 100 mass makes a ship of 2000 mass use about 10 mB/s.
 		# Default: 0.3
 		# Range: 0.0 ~ 8000.0
 		stasisCoreExtraFluidPer100Mass = 0.3
-		#Highest fluid use (mB per second), so one Mechanical Pump can always keep it running.
+		#Highest fluid use (mB per second).
 		# Default: 1000
 		# Range: 1 ~ 8000
 		stasisCoreMaxFluidPerSecond = 1000
-		#How strongly the Stasis Core stops its ship drifting sideways. 0 = no friction, 3.0 stops drift in 1 to 2 seconds.
+		#How strongly the Stasis Core stops its ship drifting sideways. 0 = no friction.
 		#Propellers can still move the ship.
 		# Default: 3.0
 		# Range: 0.0 ~ 100.0
 		stasisCoreFriction = 3.0
-		#Above this speed (blocks per second) the Stasis Core turns friction on by itself, even if it is switched off.
-		#This keeps frictionless ships from speeding up forever. Set it very high to disable.
+		#Above this speed (blocks per second) the Stasis Core turns friction on by itself, also when it is switched off.
+		#Set it very high to disable.
 		# Default: 200.0
 		# Range: 1.0 ~ 100000.0
 		stasisCoreAutoFrictionSpeed = 200.0
 
-	[physics.stasis_field]
-		#Distance (blocks) from the Stasis Field to the near side of its zone.
+	[physics.gravity_field]
+		#Starting zone width (blocks) of a newly placed field and how far the zone reaches in front of it.
+		#Both can be changed in-world.
 		# Default: 2.0
+		# Range: 1.0 ~ 16.0
+		gravityFieldSize = 2.0
+		#Stress impact (SU per RPM) of the Gravity Field.
+		# Default: 16.0
+		# Range: 0.0 ~ 1024.0
+		gravityFieldStressImpact = 16.0
+		#Base Stabilized Phase Fluid use (mB per second) at 32 RPM. At 256 RPM it uses half.
+		# Default: 4
+		# Range: 0 ~ 8000
+		gravityFieldBaseFluidPerSecond = 4
+		#Extra fluid use (mB per second) per block of zone volume at 32 RPM.
+		# Default: 0.0064
+		# Range: 0.0 ~ 1000.0
+		gravityFieldExtraFluidPerVolume = 0.0064
+		#Extra fluid use (mB per second) per 100 units of ship mass at 32 RPM in Whole ship mode.
+		# Default: 0.3
+		# Range: 0.0 ~ 8000.0
+		gravityFieldExtraFluidPer100Mass = 0.3
+		#Highest fluid use (mB per second).
+		# Default: 1000
+		# Range: 1 ~ 8000
+		gravityFieldMaxFluidPerSecond = 1000
+
+	[physics.stasis_field]
+		#Distance (blocks) from the middle of the Stasis Field to the near side of its zone.
+		# Default: 1.0
 		# Range: 0.0 ~ 64.0
-		stasisFieldOffset = 2.0
+		stasisFieldOffset = 1.0
 		#Starting zone width and length (blocks) of a newly placed field. Both can be changed in-world from 1 to 16.
 		# Default: 2.0
 		# Range: 1.0 ~ 16.0
@@ -324,8 +357,7 @@
 		# Default: 4
 		# Range: 0 ~ 8000
 		stasisFieldBaseFluidPerSecond = 4
-		#Extra fluid use (mB per second) per block of zone volume at 256 RPM. A zone of size N has N^3 blocks.
-		#Example: base 4 plus 0.0064 per block makes a 16^3 zone use about 30 mB/s.
+		#Extra fluid use (mB per second) per block of zone volume at 256 RPM.
 		# Default: 0.0064
 		# Range: 0.0 ~ 1000.0
 		stasisFieldExtraFluidPerVolume = 0.0064
@@ -337,27 +369,27 @@
 		# Default: 0.18
 		# Range: 0.0 ~ 5.0
 		stasisFieldFlyVerticalCap = 0.18
-		#How long (ticks) players take no fall damage after leaving the field. 20 ticks = 1 second.
+		#How long (ticks) players take no fall damage after leaving the field.
 		# Default: 200
 		# Range: 0 ~ 12000
 		stasisFieldFallGraceTicks = 200
-		#How strongly the field slows down caught ships while friction is on.
-		#0 = no friction, 3.0 stops a ship in 1 to 2 seconds.
+		#How strongly the field slows down caught ships while friction is on. 0 = no friction.
 		# Default: 3.0
 		# Range: 0.0 ~ 100.0
 		stasisFieldFriction = 3.0
-		#Highest fluid use (mB per second), so one Mechanical Pump can always keep it running.
+		#Highest fluid use (mB per second).
 		# Default: 1000
 		# Range: 1 ~ 8000
 		stasisFieldMaxFluidPerSecond = 1000
-		#With Create: Big Cannons installed, cannon projectiles freeze in place inside the zone until they leave it.
+		#With the Lens Upgrade, projectiles, including Create: Big Cannons shells,
+		#freeze in place inside the zone until they leave it.
 		stasisFieldFreezeProjectiles = true
 
 	[physics.repulsor_field]
-		#Distance (blocks) from the Repulsor Field to the near side of its zone.
-		# Default: 2.0
+		#Distance (blocks) from the middle of the Repulsor Field to the near side of its zone.
+		# Default: 1.0
 		# Range: 0.0 ~ 64.0
-		repulsorFieldOffset = 2.0
+		repulsorFieldOffset = 1.0
 		#Starting zone width and length (blocks) of a newly placed field. Both can be changed in-world from 1 to 16.
 		# Default: 2.0
 		# Range: 1.0 ~ 16.0
@@ -370,11 +402,11 @@
 		# Default: 4
 		# Range: 0 ~ 8000
 		repulsorFieldBaseFluidPerSecond = 4
-		#Extra fluid use (mB per second) per block of zone volume at 256 RPM. A zone of size N has N^3 blocks.
+		#Extra fluid use (mB per second) per block of zone volume at 256 RPM.
 		# Default: 0.0064
 		# Range: 0.0 ~ 1000.0
 		repulsorFieldExtraFluidPerVolume = 0.0064
-		#Highest fluid use (mB per second), so one Mechanical Pump can always keep it running.
+		#Highest fluid use (mB per second).
 		# Default: 1000
 		# Range: 1 ~ 8000
 		repulsorFieldMaxFluidPerSecond = 1000
@@ -387,43 +419,168 @@
 		# Default: 0.22
 		# Range: 0.0 ~ 50.0
 		repulsorFieldEntityPush = 0.22
-		#Share (0 to 1) of the push left at the far side of the zone. 1.0 = the same everywhere, 0.0 = none at the far side.
+		#Share (0 to 1) of the push left at the far side of the zone.
 		# Default: 0.6
 		# Range: 0.0 ~ 1.0
 		repulsorFieldFalloffFloor = 0.6
-		#With Create: Big Cannons installed, cannon projectiles that hit the zone glance off it like off a wall.
+		#With the Lens Upgrade, projectiles, including Create: Big Cannons shells,
+		#bounce off the zone.
 		repulsorFieldDeflectProjectiles = true
-		#Share (0 to 1) of a cannon projectile's speed it keeps when the zone bounces it back.
+		#Share (0 to 1) of a projectile's speed it keeps when the zone bounces it back.
 		# Default: 0.3
 		# Range: 0.0 ~ 1.0
 		repulsorFieldShellBounce = 0.3
 
-	[physics.pulse_drive]
-		#Highest strength setting of the Pulse Drive. Each point adds pulseDriveSpeedPerStrength to a dash.
+	[physics.phase_drive]
+		#Force (pN) of one Phase Drive in Continuous mode at redstone signal 15.
+		#A weaker signal pushes less.
+		# Default: 1500.0
+		# Range: 0.0 ~ 100000.0
+		phaseDriveForce = 1500.0
+		#Fluid use (mB per minute) of one Phase Drive in Continuous mode at redstone signal 15.
+		# Default: 180
+		# Range: 0 ~ 100000
+		phaseDriveFluidPerMinute = 180
+		#Highest strength setting of the Phase Drive in Pulse mode.
+		#Each point adds phaseDriveForcePerStrength to a pulse.
 		# Default: 10
 		# Range: 1 ~ 64
-		pulseDriveMaxStrength = 10
-		#Dash speed (blocks per second) per strength point. It is the same for any ship mass.
-		# Default: 6.0
-		# Range: 0.0 ~ 50.0
-		pulseDriveSpeedPerStrength = 6.0
-		#Wait time (ticks) between dashes. 20 ticks = 1 second.
+		phaseDriveMaxStrength = 10
+		#Pulse force (pN) per strength point.
+		# Default: 900.0
+		# Range: 0.0 ~ 100000.0
+		phaseDriveForcePerStrength = 900.0
+		#How much a Phase Drive away from the ship's middle turns the ship when it fires in Pulse mode.
+		#0 = it only pushes, 1 = full physics.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		phaseDriveSpin = 0.1
+		#Wait time (ticks) between pulses.
 		# Default: 25
 		# Range: 0 ~ 1200
-		pulseDriveCooldownTicks = 25
-		#Base Stabilized Phase Fluid cost (mB) per dash.
-		# Default: 10
+		phaseDriveCooldownTicks = 25
+		#Base Stabilized Phase Fluid cost (mB) per pulse.
+		# Default: 15
 		# Range: 0 ~ 8000
-		pulseDriveFluidBase = 10
-		#Extra fluid cost (mB) per dash and strength point.
-		#Example: base 10 plus 5 per point makes a strength 10 dash cost 60 mB.
-		# Default: 5
+		phaseDriveFluidBase = 15
+		#Extra fluid cost (mB) per pulse and strength point.
+		# Default: 8
 		# Range: 0 ~ 8000
-		pulseDriveFluidPerStrength = 5
-		#Fluid tank size (mB) of the Pulse Drive.
+		phaseDriveFluidPerStrength = 8
+		#Fluid tank size (mB) of the Phase Drive.
 		# Default: 4000
 		# Range: 0 ~ 1000000
-		pulseDriveCapacity = 4000
+		phaseDriveCapacity = 4000
+		#How far (blocks) the exhaust reaches out of the nozzle in a pulse or at redstone signal 15.
+		#A weaker signal reaches less far, down to 1 block.
+		# Default: 3.0
+		# Range: 1.0 ~ 16.0
+		phaseDriveExhaustLength = 3.0
+		#Damage per strength point to players and mobs in the exhaust (2 = one heart). 0 turns it off.
+		# Default: 0.8
+		# Range: 0.0 ~ 100.0
+		phaseDriveExhaustDamagePerStrength = 0.8
+		#Knockback (blocks per tick) per strength point on players, mobs and items in the exhaust.
+		# Default: 0.2
+		# Range: 0.0 ~ 10.0
+		phaseDriveExhaustPushPerStrength = 0.2
+		#Push (blocks per tick) on players, mobs and items in the exhaust in Continuous mode.
+		#It is added every tick. 0 turns it off.
+		# Default: 0.05
+		# Range: 0.0 ~ 10.0
+		phaseDriveExhaustPush = 0.05
+		#How far the exhaust gives players phase blight, as a share of how far it pushes. 1 = the same.
+		# Default: 1.5
+		# Range: 1.0 ~ 10.0
+		phaseDriveBlightReach = 1.5
+		#Seconds in the exhaust at redstone signal 15 until phase blight is full in Continuous mode.
+		#A weaker signal takes longer. The air flow of a superphasing Shulker Burner uses it too.
+		#0 turns it off.
+		# Default: 5
+		# Range: 0 ~ 86400
+		phaseDriveBlightSeconds = 5
+		#Phase blight (0 to 1) players in the exhaust get from a pulse. 0 turns it off.
+		# Default: 0.4
+		# Range: 0.0 ~ 1.0
+		phaseDriveBlightPerDash = 0.4
+		#Force of a 2x2x2 Phase Drive as a share of its 8 blocks on their own.
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		phaseDriveThrust2x2x2 = 1.0
+		#Force of a 3x3x3 Phase Drive as a share of its 27 blocks on their own.
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		phaseDriveThrust3x3x3 = 1.0
+		#Fluid use of a 2x2x2 Phase Drive as a share of its 8 blocks on their own.
+		# Default: 0.8
+		# Range: 0.0 ~ 10.0
+		phaseDriveFuel2x2x2 = 0.8
+		#Fluid use of a 3x3x3 Phase Drive as a share of its 27 blocks on their own.
+		# Default: 0.6
+		# Range: 0.0 ~ 10.0
+		phaseDriveFuel3x3x3 = 0.6
+
+	[physics.hover_drive]
+		#Highest height (blocks) a Hover Drive can be set to.
+		# Default: 16
+		# Range: 1 ~ 64
+		hoverDriveMaxHeight = 16
+		#Stabilized Phase Fluid use (mB per minute) of a Hover Drive while it pushes.
+		# Default: 120
+		# Range: 0 ~ 100000
+		hoverDriveFluidPerMinute = 120
+		#Fluid tank size (mB) of the Hover Drive.
+		# Default: 4000
+		# Range: 0 ~ 1000000
+		hoverDriveCapacity = 4000
+		#How hard a Hover Drive pushes for each block it is below its height (blocks per second squared).
+		#It is the same for any ship mass.
+		# Default: 25.0
+		# Range: 0.0 ~ 1000.0
+		hoverDriveStiffness = 25.0
+		#How quickly a ship stops bouncing at its hover height (per second).
+		# Default: 8.0
+		# Range: 0.0 ~ 100.0
+		hoverDriveDamping = 8.0
+		#Strongest push (blocks per second squared) of one Hover Drive.
+		#Higher = a ship that falls close to the ground gets pushed up harder.
+		# Default: 40.0
+		# Range: 0.0 ~ 1000.0
+		hoverDriveMaxAcceleration = 40.0
+		#Most force (pN) one Hover Drive pushes with. A 1x2x2 has 4 times as much, a 1x3x3 9 times.
+		#If one drive needs more to hold up its part of the ship, the whole ship sinks.
+		# Default: 1500.0
+		# Range: 0.0 ~ 100000.0
+		hoverDriveForce = 1500.0
+		#How quickly a hovering ship loses sideways speed (per second). Higher = it slides less, but
+		#propellers and other thrusters reach a lower top speed while it hovers.
+		# Default: 1.2
+		# Range: 0.0 ~ 100.0
+		hoverDriveDriftDamping = 1.2
+		#Extra braking (per second) against slow sideways drift. It fades out above about 3 blocks per second.
+		# Default: 1.5
+		# Range: 0.0 ~ 100.0
+		hoverDriveDriftGrip = 1.5
+		#Seconds a Hover Drive keeps its height when the ground drops away under it.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		hoverDriveGraceSeconds = 0.5
+		#Seconds the ship then sinks slowly before the drive lets it fall.
+		# Default: 2.0
+		# Range: 0.0 ~ 60.0
+		hoverDriveSlowFallSeconds = 2.0
+		#How fast (blocks per second) the ship sinks during that time.
+		# Default: 2.5
+		# Range: 0.0 ~ 100.0
+		hoverDriveSlowFallSpeed = 2.5
+		#Fluid use of a 1x2x2 Hover Drive as a share of its 4 blocks on their own.
+		# Default: 0.8
+		# Range: 0.0 ~ 10.0
+		hoverDriveFuel1x2x2 = 0.8
+		#Fluid use of a 1x3x3 Hover Drive as a share of its 9 blocks on their own.
+		# Default: 0.6
+		# Range: 0.0 ~ 10.0
+		hoverDriveFuel1x3x3 = 0.6
 
 	[physics.tether_winch]
 		#Range (blocks) of the Tether Winch at 256 RPM.
@@ -438,7 +595,7 @@
 		#Whether pulling on a tight tether drags the winch's ship toward you. Experimental.
 		tetherWinchShipPullEnabled = false
 		#How strongly a tight tether drags the winch's ship toward you. 0 = off.
-		#It is the same for any ship mass, so light ships move easily and heavy ones barely.
+		#It is the same for any ship mass.
 		# Default: 15.0
 		# Range: 0.0 ~ 100000.0
 		tetherWinchShipPull = 15.0
@@ -462,18 +619,29 @@
 		tetherWinchAutoConnect = false
 
 	[physics.phase_sticker]
-		#Ship mass one active Phase Sticker can lock in place. Heavier ships only slow down and need more stickers.
+		#Ship mass (kpg) one active Phase Sticker can lock in place. Heavier ships only slow down and need more stickers.
 		#Most ships weigh about 300 to 1600.
 		# Default: 500.0
 		# Range: 0.0 ~ 1.0E12
 		phaseStickerMassPerLock = 500.0
+
+	[physics.spatial_projector]
+		#Lowest speed (RPM) the Spatial Projector works at.
+		#It shows more at higher speeds, up to 256 RPM.
+		# Default: 16
+		# Range: 1 ~ 256
+		spatialProjectorMinRpm = 16
+		#Stress impact (SU per RPM) of the Spatial Projector.
+		# Default: 4.0
+		# Range: 0.0 ~ 1024.0
+		spatialProjectorStressImpact = 4.0
 
 	[slipgates.item_slipgate]
 		#Lowest speed (RPM) both Slipgates need to transfer anything. Above it, the slower gate sets the transfer speed.
 		# Default: 64
 		# Range: 1 ~ 100000
 		slipgateMinRpm = 64
-		#Fuel tank size (mB) of the Item Slipgate.
+		#Fuel tank size (mB) of all Slipgates.
 		# Default: 4000
 		# Range: 0 ~ 1000000
 		slipgateCapacity = 4000
@@ -481,17 +649,15 @@
 		# Default: 1
 		# Range: 0 ~ 8000
 		slipgateBaseFluidPerItem = 1
-		#Every this many blocks between the gates adds 1 mB per item.
-		#Example: 128 makes a transfer over 1280 blocks cost 10 mB more per item.
+		#Distance (blocks) between the gates for each extra 1 mB per item.
 		# Default: 128
 		# Range: 1 ~ 100000
 		slipgateBlocksPerExtraFluid = 128
-		#Stress impact (SU per RPM) of the Item Slipgate.
+		#Stress impact (SU per RPM) of the Item and Fluid Slipgate.
 		# Default: 8.0
 		# Range: 0.0 ~ 1024.0
 		slipgateStressImpact = 8.0
 		#Ticks between transfers at the lowest speed. It gets faster up to slipgateTransferTicksMin at 256 RPM.
-		#20 ticks = 1 second.
 		# Default: 100
 		# Range: 1 ~ 1200
 		slipgateTransferTicksAtMinRpm = 100
@@ -524,6 +690,58 @@
 		# Range: 1 ~ 100000
 		fluidSlipgateBatch = 250
 
+	[slipgates.kinetic_slipgate]
+		#Lowest speed (RPM) a Kinetic Slipgate sends at.
+		# Default: 16
+		# Range: 1 ~ 100000
+		kineticSlipgateMinRpm = 16
+		#Fuel (mB per minute) a Kinetic Slipgate burns while it sends 1,000,000 SU over a short distance.
+		#It burns up to twice as much at kineticSlipgateMaxLossDistance and into another dimension.
+		# Default: 100.0
+		# Range: 0.0 ~ 1000000.0
+		kineticSlipgateFluidPerMillionSu = 100.0
+		#Fuel (mB) one Corrupted Shard charge lasts for when a Kinetic Slipgate sends to another dimension.
+		# Default: 100
+		# Range: 1 ~ 1000000
+		kineticSlipgateFluidPerCharge = 100
+		#Share (0 to 1) of the SU a Kinetic Slipgate loses on the way when the gates stand right next to each other.
+		#The loss grows evenly with distance up to kineticSlipgateMaxLoss.
+		# Default: 0.03
+		# Range: 0.0 ~ 1.0
+		kineticSlipgateMinLoss = 0.03
+		#Share (0 to 1) of the SU a Kinetic Slipgate loses on the way at kineticSlipgateMaxLossDistance blocks or more.
+		# Default: 0.45
+		# Range: 0.0 ~ 1.0
+		kineticSlipgateMaxLoss = 0.45
+		#Distance (blocks) at which a Kinetic Slipgate reaches kineticSlipgateMaxLoss.
+		# Default: 5000
+		# Range: 1 ~ 1000000
+		kineticSlipgateMaxLossDistance = 5000
+		#Share (0 to 1) of the SU a Kinetic Slipgate loses when it sends into another dimension.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		kineticSlipgateCrossDimLoss = 0.5
+		#Smallest extra share (0 to 1) of the SU lost during an Unstable Phase Slurry dip.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		kineticSlipgateSlurryDipMin = 0.1
+		#Largest extra share (0 to 1) of the SU lost during an Unstable Phase Slurry dip.
+		# Default: 0.2
+		# Range: 0.0 ~ 1.0
+		kineticSlipgateSlurryDipMax = 0.2
+		#Average time (seconds) between two Unstable Phase Slurry dips.
+		# Default: 30
+		# Range: 1 ~ 3600
+		kineticSlipgateSlurryDipEvery = 30
+		#Shortest Unstable Phase Slurry dip (seconds).
+		# Default: 2
+		# Range: 1 ~ 600
+		kineticSlipgateSlurryDipMinSeconds = 2
+		#Longest Unstable Phase Slurry dip (seconds).
+		# Default: 4
+		# Range: 1 ~ 600
+		kineticSlipgateSlurryDipMaxSeconds = 4
+
 	[apex.unit]
 		#Speed (RPM) of the A.P.E.X. Unit Tap. Only the stress capacity changes with the level.
 		# Default: 256
@@ -533,12 +751,12 @@
 		# Default: 8388608
 		# Range: > 0
 		apexMaxStress = 8388608
-		#Phase Fluid (mB per minute) a unit uses at level 9. Each level below halves it.
+		#Stabilized Phase Fluid (mB per minute) a unit uses at level 9. Each level below halves it.
 		# Default: 4096
 		# Range: 0 ~ 1000000
 		apexMaxFluid = 4096
-		#Rift Ichor Chunks collected per harvest by the Anomaly Manipulator. Only a Tier 2 unit at level 9 harvests.
-		#0 = off. The Base holds up to 64.
+		#Rift Ichor Chunks collected per harvest by the Anomaly Manipulator. 0 = off.
+		#Only a unit at level 9 harvests. The Controller holds up to 64.
 		# Default: 1
 		# Range: 0 ~ 64
 		apexChunksPerHarvest = 1
@@ -577,26 +795,31 @@
 		# Range: 1 ~ 9
 		apexNormalPhaseMaxLevel = 5
 		#When on, breaking a running A.P.E.X. Unit causes a meltdown that destroys the unit and a large area around it.
-		#Off by default because it is very destructive. When off, the unit just shuts down.
+		#When off, the unit only shuts down.
 		apexMeltdown = false
 
 	[apex.nexus]
-		#Mass the A.P.E.X. Nexus needs to collect for Genesis before it can make a Primordium.
+		#Mass (kpg) the A.P.E.X. Nexus needs to collect for Genesis before it can make a Primordium.
 		# Default: 1000000
 		# Range: 1 ~ 1000000000
 		genesisTargetMass = 1000000
-		#Mass a normal mob is worth when the Nexus eats it.
+		#Mass (kpg) a normal mob is worth when the Nexus eats it.
 		# Default: 20.0
 		# Range: 0.0 ~ 1000000.0
 		nexusMobMass = 20.0
-		#Mass of a mob on the small list (birds, rabbits, fish).
+		#Mass (kpg) of a mob on the small list (birds, rabbits, fish).
 		# Default: 5.0
 		# Range: 0.0 ~ 1000000.0
 		nexusSmallMobMass = 5.0
-		#Mass of a mob on the big list (Warden, Ravager and similar).
+		#Mass (kpg) of a mob on the big list (Warden, Ravager and similar).
 		# Default: 100.0
 		# Range: 0.0 ~ 1000000.0
 		nexusBigMobMass = 100.0
+		#Mass (kpg) a Create: Big Cannons shell is worth when it is fired into the Nexus.
+		#The entity tag create_riftborne:nexus_shells sets which shells count.
+		# Default: 15.0
+		# Range: 0.0 ~ 1000000.0
+		nexusShellMass = 15.0
 		#Entity ids that count as small mobs. Mobs on neither list use nexusMobMass.
 		nexusSmallMobs = ["minecraft:chicken", "minecraft:parrot", "minecraft:bat", "minecraft:rabbit", "minecraft:bee", "minecraft:allay", "minecraft:cod", "minecraft:salmon", "minecraft:tropical_fish", "minecraft:pufferfish", "minecraft:tadpole", "minecraft:frog", "minecraft:silverfish", "minecraft:endermite", "minecraft:ocelot", "minecraft:cat", "minecraft:fox"]
 		#Entity ids that count as big mobs.
@@ -629,16 +852,46 @@
 		# Default: 64.0
 		# Range: 1.0 ~ 256.0
 		nexusFreeJumpRange = 64.0
+		#Whether Rift Engine jumps within nexusFreeJumpRange of a Nexus with full Ascension are free.
+		nexusFreeJumps = true
+		#Range (blocks) around an active A.P.E.X. Nexus with full Ascension in which sending Slipgates
+		#are free.
+		# Default: 32.0
+		# Range: 1.0 ~ 256.0
+		nexusFreeSlipgateRange = 32.0
+		#Whether Slipgates within nexusFreeSlipgateRange of a Nexus with full Ascension send without fuel
+		#or Corrupted Shard charges.
+		nexusFreeSlipgates = true
+
+	[apex.nexus_relay]
+		#Lowest speed (RPM) at which an A.P.E.X. Nexus Relay works.
+		# Default: 64
+		# Range: 1 ~ 256
+		apexNexusRelayMinRpm = 64
+		#Range (blocks) of an A.P.E.X. Nexus Relay at the lowest speed.
+		#It grows up to apexNexusRelayMaxRange at 256 RPM. Machines within it get the Nexus boost,
+		#and the next Relay must stand within it to pick up the signal.
+		# Default: 8.0
+		# Range: 1.0 ~ 64.0
+		apexNexusRelayMinRange = 8.0
+		#Range (blocks) of an A.P.E.X. Nexus Relay at 256 RPM.
+		# Default: 16.0
+		# Range: 1.0 ~ 64.0
+		apexNexusRelayMaxRange = 16.0
+		#Stress impact (SU per RPM) of the A.P.E.X. Nexus Relay.
+		# Default: 8.0
+		# Range: 0.0 ~ 1024.0
+		apexNexusRelayStressImpact = 8.0
 
 	[rift_dimension.anomaly]
 		#Whether anomalies appear in the Rift.
-		#Anything that enters one, a player or a whole ship, is thrown out to the Overworld.
+		#Players and ships that enter one are thrown out to the Overworld.
 		anomalyEnabled = true
 		#How often (ticks) each player in the Rift has a chance to spawn a new anomaly nearby.
 		# Default: 100
 		# Range: 1 ~ 24000
 		anomalyCheckIntervalTicks = 100
-		#Chance (0 to 1) per check and player to spawn an anomaly. 0.02 every 100 ticks is about one every few minutes.
+		#Chance (0 to 1) per check and player to spawn an anomaly.
 		# Default: 0.02
 		# Range: 0.0 ~ 1.0
 		anomalySpawnChance = 0.02
@@ -668,29 +921,11 @@
 		#true = X and Z scaled by the Rift's 1:16 ratio, like a normal return jump.
 		anomalyScaleCoordinates = false
 		#When on, anomalies send you to a random dimension instead of the Overworld, never back into the Rift.
-		#Landing in other dimensions can be dangerous.
 		anomalyRandomDimension = false
 
 	[world.building_blocks]
-		#What happens when Diurnal and Nocturnal End Stone touch. OFF: nothing.
-		#EXPLODE: an explosion (see endStoneReactionExplosionPower).
-		#ANNIHILATE: blocks disappear without drops (see annihilationTarget).
-		#Allowed Values: OFF, EXPLODE, ANNIHILATE
-		endStoneReaction = "OFF"
-		#Explosion strength for EXPLODE (TNT is 4.0).
-		# Default: 4.0
-		# Range: 0.0 ~ 50.0
-		endStoneReactionExplosionPower = 4.0
-		#Which block disappears for ANNIHILATE: BOTH, only the DIURNAL one or only the NOCTURNAL one.
-		#Allowed Values: BOTH, DIURNAL, NOCTURNAL
-		annihilationTarget = "BOTH"
-		#How often (ticks) touching Diurnal and Nocturnal End Stone on ships is checked. 20 ticks = 1 second.
-		#Lower = faster reaction but more server load. Blocks that are not on ships react right away.
-		# Default: 10
-		# Range: 1 ~ 1200
-		endStoneCheckIntervalTicks = 10
 		#Whether Nocturnal End Stone slowly turns nearby End Stone into Dimming, then Gloaming, then Nocturnal End Stone.
-		#Left on, it spreads to all End Stone it can reach over time. Off = all four blocks stay as they are.
+		#Left on, it spreads to all End Stone it can reach over time.
 		endStoneSpread = true
 		#How fast the corruption spreads (0 to 1). 1.0 = as fast as possible.
 		# Default: 0.2
@@ -708,15 +943,15 @@
 		# Default: 2.0
 		# Range: 0.25 ~ 120.0
 		nocturnalFeedIntervalSeconds = 2.0
-		#Extra spreading per full bar (10 hearts) of drained phase blight. Higher = faster spreading.
+		#Extra spreading per full bar (10 hearts) of drained phase blight.
 		# Default: 500
 		# Range: 1 ~ 1000000
 		nocturnalFeedStepsPerHeartBar = 500
 
 	[world.unstable_ingot]
-		#Whether carrying Unstable Noctite Ingots builds up phase blight.
+		#Whether carrying Unstable Noctite Ingots, Nuggets or Blocks builds up phase blight.
 		unstableIngotBlight = true
-		#Number of carried ingots for the normal blight rate. Fewer ingots build it up slower, more build it up faster.
+		#Number of carried ingots for the normal blight rate. Nuggets count as 1/9 ingot, blocks as 9.
 		# Default: 64
 		# Range: 1 ~ 2304
 		unstableComfortAmount = 64
