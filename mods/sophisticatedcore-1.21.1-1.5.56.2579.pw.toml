@@ -1,0 +1,8 @@
+name = "sophisticatedcore-1.21.1-1.5.56.2579"
+filename = "sophisticatedcore-1.21.1-1.5.56.2579.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nmoqTijg/versions/K13jerwk/sophisticatedcore-1.21.1-1.5.56.2579.jar"
+hash-format = "sha1"
+hash = "1b0779993d70dc88acf439105a4111e6e70966d5"
