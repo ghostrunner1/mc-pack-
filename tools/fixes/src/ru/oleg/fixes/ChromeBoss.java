@@ -57,6 +57,28 @@ public final class ChromeBoss {
         return (fit ? "" : "НЕ ПОДОШЁЛ НИ ОДИН НАБОР: ") + String.join(" ", got);
     }
 
+    /**
+     * Внешний вид железа, звать после outfit. limbs — части из BodyPart через запятую: иллагерам мод сам ставит только руки.
+     * metal и trim — цвета 0xRRGGBB вместо случайных.
+     */
+    @SuppressWarnings({"unchecked", "rawtypes"})
+    public static void look(Mob mob, String limbs, int metal, int trim) throws ReflectiveOperationException {
+        Class<?> frames = Class.forName("com.chromeware.body.CyberLimbs");
+        Class<Enum> parts = (Class<Enum>) Class.forName("com.chromeware.body.BodyPart");
+        Object frame = frames.getMethod("get", LivingEntity.class).invoke(null, mob);
+        Method with = frames.getMethod("with", parts, boolean.class);
+        for (String part : limbs.split(",")) frame = with.invoke(frame, Enum.valueOf(parts, part), true);
+        mob.setData((AttachmentType) attachment(frames, "FRAMES"), frame);
+        Class<?> colors = Class.forName("com.chromeware.cyberware.ImplantColors");
+        Object paint = colors.getField("EMPTY").get(null);
+        Method color = colors.getMethod("with", String.class, int.class);
+        for (String implant : (List<String>) colors.getField("IMPLANTS").get(null)) {
+            paint = color.invoke(paint, implant + ":brass", metal);
+            paint = color.invoke(paint, implant + ":copper", trim);
+        }
+        mob.setData((AttachmentType) attachment(Class.forName("com.chromeware.cyberware.PlayerData"), "IMPLANT_COLORS"), paint);
+    }
+
     /** Список имплантов моба, для журнала и проверок. */
     public static List<String> implants(LivingEntity mob) throws ReflectiveOperationException {
         List<String> out = new ArrayList<>();

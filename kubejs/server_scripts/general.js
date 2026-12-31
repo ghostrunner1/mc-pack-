@@ -17,8 +17,9 @@ const GENERAL_LINES = {
 }
 // С эпохи 5 Генерал приходит в хроме (импланты Chromeware ставит ChromeBoss из mcpack-fixes).
 // armor: броня с имплантами упирается в потолок 30, и пули почти не берут; минус возвращает урон по нему к разумному.
+// Штанов и ботинок на нём нет: видны киберноги (limbs), а их защита возвращена в armor и toughness.
 // Берсерк ему не давать: на 11 секунд он делает владельца неуязвимым. Щиты вблизи и второе сердце тоже отсеиваем.
-const GENERAL_CHROME = { epoch: 5, health: 250, armor: -16, build: 'GUN', tier: 5, need: 'sandevistan', avoid: 'second_heart,optical_camo,countershell,peripheral_inverse,proxishield' }
+const GENERAL_CHROME = { epoch: 5, health: 250, armor: -19, toughness: 7, limbs: 'LEFT_LEG,RIGHT_LEG,BODY', metal: 0x454B54, trim: 0x343941, build: 'GUN', tier: 5, need: 'sandevistan', avoid: 'second_heart,optical_camo,countershell,peripheral_inverse,proxishield' }
 const GENERAL_CHROME_LINES = {
   1: 'Думали, похоронили? Меня собрали заново.',
   2: 'Половина меня из стали. Чем бить будете? Резерв, огонь!',
@@ -106,17 +107,20 @@ function generalSpawn(level, b, st, anchors) {
   mob.setAttributeBaseValue('minecraft:generic.knockback_resistance', 0.6)
   mob.setHealth(GENERAL_HEALTH)
   var slots = [EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET]
-  for (var s = 0; s < 4; s++) {
+  var chrome = level.server.persistentData.getInt('epoch') >= GENERAL_CHROME.epoch
+  for (var s = 0; s < (chrome ? 2 : 4); s++) {
     mob.setItemSlot(slots[s], Item.of(GENERAL_ARMOR[s]))
     mob.setDropChance(slots[s], 0)
   }
   generalEquip(mob, 1)
   ChromeBoss.plain(mob)
-  if (level.server.persistentData.getInt('epoch') >= GENERAL_CHROME.epoch) {
+  if (chrome) {
     mob.persistentData.putBoolean('mcpackChrome', true)
     mob.setAttributeBaseValue('minecraft:generic.max_health', GENERAL_CHROME.health)
     mob.setAttributeBaseValue('minecraft:generic.armor', GENERAL_CHROME.armor)
+    mob.setAttributeBaseValue('minecraft:generic.armor_toughness', GENERAL_CHROME.toughness)
     console.info('[general] хром: ' + ChromeBoss.outfit(mob, GENERAL_CHROME.build, GENERAL_CHROME.tier, false, GENERAL_CHROME.need, GENERAL_CHROME.avoid))
+    ChromeBoss.look(mob, GENERAL_CHROME.limbs, GENERAL_CHROME.metal, GENERAL_CHROME.trim)
   }
   if (!level.addFreshEntity(mob)) return
   st.putBoolean('general', true)

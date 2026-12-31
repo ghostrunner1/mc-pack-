@@ -2565,7 +2565,7 @@ hash = "a87f5dc42bcdd578d8072db256b5df470025415249fe489a8ba02aade2118343"
 
 [[files]]
 file = "kubejs/server_scripts/general.js"
-hash = "0e9daebaad6d0aea1cae6c41151101bf27bf64755e8f035a2dbe0bf036c1df34"
+hash = "bc54346bebe6e18f3cb52edbb81b77a2d0a2a9f4eeb4931a5aba34482324bda9"
 
 [[files]]
 file = "kubejs/server_scripts/limesand.js"
@@ -3522,8 +3522,8 @@ hash = "560e80e531cc177883b43eb9193f0b4d39d1c8ad630c8bc46b67f44e131d501d"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.3.14.jar"
-hash = "dd6086599ca78524f3358be03ece95e0d84ffc0fa953488cfa556a3ab89918d8"
+file = "mods/mcpack-fixes-1.3.15.jar"
+hash = "e53c6188ba373ad59cd069044a0622fe74eb94ca7c2fbf0d7c89bc98164e604f"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"

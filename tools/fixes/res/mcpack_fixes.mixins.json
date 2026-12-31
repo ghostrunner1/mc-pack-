@@ -4,6 +4,6 @@
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "mixins": ["ChromeShardMixin", "GreenhouseHarvestMixin", "GreenhouseOwnGrowthMixin", "GreenhousePickMixin", "GreenhousePopMixin", "HatSlotMixin", "KineticNetworkMixin", "NumismaticsBankAccessMixin", "OneTimeEventReceiverMixin", "PhysicsStaffActionPacketMixin", "SeasonGlassMixin", "StillBurnerMixin", "VampireCapMixin"],
-  "client": ["FlywheelFenceMixin", "SkinSignatureMixin"],
+  "client": ["ChromeLegMixin", "FlywheelFenceMixin", "SkinSignatureMixin"],
   "injectors": {"defaultRequire": 1}
 }
