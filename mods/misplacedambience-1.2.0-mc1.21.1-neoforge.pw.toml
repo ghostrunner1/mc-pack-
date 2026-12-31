@@ -1,0 +1,8 @@
+name = "misplacedambience-1.2.0-mc1.21.1-neoforge"
+filename = "misplacedambience-1.2.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oSs3mp4q/versions/aBzVFVCk/misplacedambience-1.2.0-mc1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "14c92219383be208096972b14c5f5b9c3eca0290"

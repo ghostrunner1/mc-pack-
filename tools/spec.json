@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.91.1",
+ "version": "2.0.0-alpha.92",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -207,9 +207,9 @@
    "side": "both"
   },
   {
-   "path": "mods/create-integrated-farming-1.4.5.jar",
-   "url": "https://cdn.modrinth.com/data/9k1pAsfR/versions/uNiiTscR/create-integrated-farming-1.4.5.jar",
-   "hash": "480e7b9c344b98c61052a7ffb005dd0a07dde15c",
+   "path": "mods/create-integrated-farming-1.4.5b.jar",
+   "url": "https://cdn.modrinth.com/data/9k1pAsfR/versions/BQ8Z8vDJ/create-integrated-farming-1.4.5b.jar",
+   "hash": "fc0606432c305a93682132f05805ac4aa76a340f",
    "side": "both"
   },
   {
@@ -556,15 +556,15 @@
    "side": "both"
   },
   {
-   "path": "mods/handson_delight-neoforge-1.21.1-1.10.2.jar",
-   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/DxFnJrLv/handson_delight-neoforge-1.21.1-1.10.2.jar",
-   "hash": "d5f40e9d5d042ad7957d301e22d89779bc84a46c",
+   "path": "mods/handson_delight-neoforge-1.21.1-1.11.1.jar",
+   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/Var6OTce/handson_delight-neoforge-1.21.1-1.11.1.jar",
+   "hash": "bb2ee9debf8db938f2f67ddca49af6e480e17369",
    "side": "both"
   },
   {
-   "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.29.jar",
-   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/MX6pBsj9/diegesis-neoforge-1.21.1-1.0.0-beta.29.jar",
-   "hash": "c90710cc7ca968c70b3f00a714a1e0e9a778a760",
+   "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.34.jar",
+   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/Uf3LyjA3/diegesis-neoforge-1.21.1-1.0.0-beta.34.jar",
+   "hash": "60ce22b689c10ec7dd412dbe02b0957e56ac8997",
    "side": "both"
   },
   {
@@ -592,9 +592,9 @@
    "side": "both"
   },
   {
-   "path": "mods/fusion-1.3.18.1-neoforge-mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/nSvATzNI/fusion-1.3.18.1-neoforge-mc1.21.1.jar",
-   "hash": "1a5718e18098e87f33956828f818d12c062ecca4",
+   "path": "mods/fusion-1.3.20-neoforge-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/YshEcCxT/fusion-1.3.20-neoforge-mc1.21.1.jar",
+   "hash": "46c0b55ac3cae1a8355db18a4d319bb682388792",
    "side": "client"
   },
   {
@@ -804,9 +804,9 @@
    "side": "both"
   },
   {
-   "path": "mods/moonlight-1.21.1-3.9.7-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/Knz2URAH/moonlight-1.21.1-3.9.7-neoforge.jar",
-   "hash": "54524dfe517241d70a1702b39c1da881cfc3cdc4",
+   "path": "mods/moonlight-1.21.1-3.9.9-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/vTcxyqHZ/moonlight-1.21.1-3.9.9-neoforge.jar",
+   "hash": "8c7172db5247c06d7ca47c8863a66c3827e835bc",
    "side": "both"
   },
   {
@@ -988,9 +988,9 @@
    "side": "client"
   },
   {
-   "path": "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
-   "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
-   "hash": "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb",
+   "path": "mods/sophisticatedbackpacks-1.21.1-3.26.30.2330.jar",
+   "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/kjwyZxEq/sophisticatedbackpacks-1.21.1-3.26.30.2330.jar",
+   "hash": "a46c4a35f2883b563dedef7ef70a23c0851370d2",
    "side": "both"
   },
   {
@@ -1000,21 +1000,21 @@
    "side": "both"
   },
   {
-   "path": "mods/sophisticatedcore-1.21.1-1.5.52.2544.jar",
-   "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar",
-   "hash": "9a05a777a9132dd56791c0d92c1ff70e4d525d77",
+   "path": "mods/sophisticatedcore-1.21.1-1.5.56.2579.jar",
+   "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/K13jerwk/sophisticatedcore-1.21.1-1.5.56.2579.jar",
+   "hash": "1b0779993d70dc88acf439105a4111e6e70966d5",
    "side": "both"
   },
   {
-   "path": "mods/sophisticatedstorage-1.21.1-1.6.31.2284.jar",
-   "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/UqI8RVOa/sophisticatedstorage-1.21.1-1.6.31.2284.jar",
-   "hash": "84885e396d36b8629de5138baec2d1eb7dd3d3a7",
+   "path": "mods/sophisticatedstorage-1.21.1-1.6.33.2311.jar",
+   "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/IKReDVIF/sophisticatedstorage-1.21.1-1.6.33.2311.jar",
+   "hash": "1726f7f488404c0df73112996c16b96a64aefbcc",
    "side": "both"
   },
   {
-   "path": "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
-   "url": "https://cdn.modrinth.com/data/MJ0hdevs/versions/5zj70a5y/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
-   "hash": "b65e0dcce0bab4e979393f29b259fc2d859daf64",
+   "path": "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.26.279.jar",
+   "url": "https://cdn.modrinth.com/data/MJ0hdevs/versions/xNvopRCR/sophisticatedstoragecreateintegration-1.21.1-0.1.26.279.jar",
+   "hash": "3fe3d26c5fc786dcc11e30ca725f796c05f16f9f",
    "side": "both"
   },
   {
@@ -1070,15 +1070,15 @@
    "side": "both"
   },
   {
-   "path": "mods/supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar",
-   "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/dHxKMItg/supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar",
-   "hash": "9303fe24878856589660173e2696396494ec64a2",
+   "path": "mods/supermartijn642corelib-1.1.30-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/obGIXpaM/supermartijn642corelib-1.1.30-neoforge-mc1.21.jar",
+   "hash": "941f91ca66013b1d605b7968c455e1c76fe3e8ab",
    "side": "both"
   },
   {
-   "path": "mods/supplementaries-1.21.1-4.1.8-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MpRgZvM7/supplementaries-1.21.1-4.1.8-neoforge.jar",
-   "hash": "3b52d6c563c7a46ba9abb047a12153cf809e848e",
+   "path": "mods/supplementaries-1.21.1-4.1.9-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/kvlMrZR2/supplementaries-1.21.1-4.1.9-neoforge.jar",
+   "hash": "7a0eb451f03bf61cea8b35b2b206cce3969e3f8d",
    "side": "both"
   },
   {
@@ -1261,6 +1261,11 @@
    "side": "both"
   },
   {
+   "path": "config/paxi/datapacks/mcpack-ore-veins.zip",
+   "local": "repo:config/paxi/datapacks/mcpack-ore-veins.zip",
+   "side": "both"
+  },
+  {
    "path": "config/paxi/datapacks/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.zip",
    "url": "https://cdn.modrinth.com/data/WCR1qfos/versions/coJcFs0W/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.zip",
    "hash": "3d510ddad8f60e26a3106541b7b028cb508bc2d3",
@@ -1333,9 +1338,9 @@
    "side": "both"
   },
   {
-   "path": "mods/misplacedambience-1.1.0-mc1.21.1-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/oSs3mp4q/versions/zEaUN5UD/misplacedambience-1.1.0-mc1.21.1-neoforge.jar",
-   "hash": "63b666a362949d549ee25c9c4da7e79c9be01d2f",
+   "path": "mods/misplacedambience-1.2.0-mc1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/oSs3mp4q/versions/aBzVFVCk/misplacedambience-1.2.0-mc1.21.1-neoforge.jar",
+   "hash": "14c92219383be208096972b14c5f5b9c3eca0290",
    "side": "both"
   },
   {
@@ -1467,9 +1472,9 @@
    "side": "both"
   },
   {
-   "path": "mods/ragdollified-1.21.1-1.1.1-RELEASE.jar",
-   "url": "https://cdn.modrinth.com/data/PMOR9v1z/versions/k5ZIe6El/ragdollified-1.21.1-1.1.1-RELEASE.jar",
-   "hash": "5b64b35627df64a934535e1c25721a40ef8c3884",
+   "path": "mods/gore-ragdoll-0.6.1-neoforge-mc1.21.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10667/466/gore-ragdoll-0.6.1-neoforge-mc1.21.1.jar",
+   "hash": "fe51eb3ae82dceb4cb1c3a80a507716689f24a37",
    "side": "both"
   },
   {
@@ -1511,6 +1516,11 @@
   {
    "path": "defaultconfigs/chromeware-server.toml",
    "local": "repo:defaultconfigs/chromeware-server.toml",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/chromeware_gate.js",
+   "local": "repo:kubejs/server_scripts/chromeware_gate.js",
    "side": "both"
   },
   {
@@ -2037,8 +2047,8 @@
    "side": "both"
   },
   {
-   "path": "mods/mcpack-fixes-1.3.12.jar",
-   "local": "repo:mods/mcpack-fixes-1.3.12.jar",
+   "path": "mods/mcpack-fixes-1.3.15.jar",
+   "local": "repo:mods/mcpack-fixes-1.3.15.jar",
    "side": "both"
   },
   {
@@ -2151,6 +2161,11 @@
   {
    "path": "kubejs/server_scripts/magic.js",
    "local": "repo:kubejs/server_scripts/magic.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/psycho.js",
+   "local": "repo:kubejs/server_scripts/psycho.js",
    "side": "both"
   },
   {
@@ -4369,56 +4384,6 @@
    "side": "both"
   },
   {
-   "path": "config/ftbquests/quests/chapter_groups.snbt",
-   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/data.snbt",
-   "local": "repo:config/ftbquests/quests/data.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch2.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch2.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch3.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch3.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch4.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch4.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch5.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch5.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/raiders.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/start.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
-   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
-   "side": "both"
-  },
-  {
    "path": "kubejs/data/createpropulsion/tags/block/thermostat_targets.json",
    "local": "repo:kubejs/data/createpropulsion/tags/block/thermostat_targets.json",
    "side": "both"
@@ -4481,6 +4446,77 @@
   {
    "path": "kubejs/data/null_presence/function/features/remnants/watcher_frame.mcfunction",
    "local": "repo:kubejs/data/null_presence/function/features/remnants/watcher_frame.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapter_groups.snbt",
+   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/data.snbt",
+   "local": "repo:config/ftbquests/quests/data.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch2.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch2.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch3.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch3.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch4.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch4.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch5.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch5.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/raiders.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/start.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
+   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
+   "side": "both"
+  },
+  {
+   "path": "mods/Northstar-0.6.6+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/UZiq3QVW/versions/2xMVbJcV/Northstar-0.6.6%2B1.21.1.jar",
+   "hash": "21290951e26b8ca0c73955a13de4aa014f473a11",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/northstar_lock.js",
+   "local": "repo:kubejs/server_scripts/northstar_lock.js",
+   "side": "both"
+  },
+  {
+   "path": "config/northstar-server.toml",
+   "local": "repo:config/northstar-server.toml",
+   "side": "both"
+  },
+  {
+   "path": "config/tempad.jsonc",
+   "local": "repo:config/tempad.jsonc",
    "side": "both"
   }
  ]

@@ -47,7 +47,7 @@ hash = "65b52647375451950013327f2b59478911a0b92db42310419c6a05bf734ffaa5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/raiders.snbt"
-hash = "cecea45a7044663fdcd4534a764d1fff0acb7af5d34c18a59a32966e7344a4db"
+hash = "d4a5bfd764c42dc657422a1f9c4148c2b4c039e404f319a164030c444d87fd6e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
@@ -59,7 +59,7 @@ hash = "4caceece5c0613afb9417209d643579ceb7130d5b07c9aff21b6f2250dc3a19d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "688d770814e8b8d76be12b748d2c062a52acc089ec84989cf733b413ed929cd8"
+hash = "34f389f03cddfa726bbc798135a68290474d5c47d04994b32f35686462f4d4c1"
 
 [[files]]
 file = "config/graveyard.json5"
@@ -82,6 +82,10 @@ file = "config/irons_spellbooks-server.toml"
 hash = "6fca417a038c373fa0289bcc04f0f24400acfb026fd614e451e06b1df9e7792f"
 
 [[files]]
+file = "config/northstar-server.toml"
+hash = "72ccf389f1c01ae0c3a8e15b4e6efe6a6017a203b1d9f168277766a723e5387d"
+
+[[files]]
 file = "config/paxi/datapacks/PK_No_Creeper_Grief_V.3.0.1_MC_1.21.pw.toml"
 hash = "86dee99ac3d1629e475793df41732dd8d2b8ae58b7ac6e7477e20cf5abcf6fe6"
 metafile = true
@@ -93,6 +97,10 @@ hash = "bb85989cc70c5dcb201e5e3fd6160532142015a09c633467b574b36c8ae9c270"
 [[files]]
 file = "config/paxi/datapacks/engine-fuels.zip"
 hash = "e09c72c55b0b86f1b576683dbb76bc91a45bf12cb344ce583cb8a0a05cb9f261"
+
+[[files]]
+file = "config/paxi/datapacks/mcpack-ore-veins.zip"
+hash = "54c6e57d0a6f716faeb74cf3673edc977bc84750ff53a106871ccfe193095138"
 
 [[files]]
 file = "config/paxi/datapacks/mcpack-overrides/pack.mcmeta"
@@ -119,6 +127,10 @@ hash = "21268235e6b0874545d634ceae877bbdf96f166cf9e328f8c3b8b29b770aabc3"
 file = "config/skinrestorer/config.json.pw.toml"
 hash = "67c40f22ff7a3c4fdaba8b43f2dcfd6c21d2311b27679a4bc49a25358fae5f84"
 metafile = true
+
+[[files]]
+file = "config/tempad.jsonc"
+hash = "0c2161906dff930d6d730245efd62ecf02e6f4b44bf72d26da2b8026cb1e2ea9"
 
 [[files]]
 file = "config/vampirism-balance.toml"
@@ -2505,7 +2517,7 @@ hash = "fd37b788d808250ff9ce4769d9dcc05474adb5ea0ba6d6ee887a0cb47ac7f413"
 
 [[files]]
 file = "kubejs/server_scripts/bases.js"
-hash = "fb184b7d271e3a3843df4dd1ebf52b0be5b86656ed24400d7fc18c3fef4d4f95"
+hash = "3f26715f1bb7ca51c44f0ec044703fb0b4d8fa338a940c6669156899f22aa09a"
 
 [[files]]
 file = "kubejs/server_scripts/blueprints.js"
@@ -2513,7 +2525,11 @@ hash = "d101e4f9a15b8831a4d4cd2c42b87089929d351fd25ce08d5873076b8f2c7157"
 
 [[files]]
 file = "kubejs/server_scripts/bosses.js"
-hash = "1f178aa3a7e936ed3f0449985525504b5412d8df5e9bbcd8f7a810ca51747fe8"
+hash = "453b5b7f9784451dd7525094da94b902dedb588fcfb737192ce20005f2a3b763"
+
+[[files]]
+file = "kubejs/server_scripts/chromeware_gate.js"
+hash = "6597968be584f515ed3ab6b74f2250f8da3900672208073dc35f38c47f75e1c7"
 
 [[files]]
 file = "kubejs/server_scripts/chromeware_mobs.js"
@@ -2549,7 +2565,7 @@ hash = "ca3ad577f3bae6567fa0058ddd60cb0c9e115f410048f29bbce2cab8905efc41"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "4041e727d2ad8218db077189290cce378c78034f7ae72bd57bdfe9de0ae485be"
+hash = "680567d9e26f6e8f9ca1dce1f63e35369d8d104637e849b048f969afc3572d8c"
 
 [[files]]
 file = "kubejs/server_scripts/friend_mods.js"
@@ -2557,7 +2573,7 @@ hash = "a87f5dc42bcdd578d8072db256b5df470025415249fe489a8ba02aade2118343"
 
 [[files]]
 file = "kubejs/server_scripts/general.js"
-hash = "cec31a93a582501f6c01124506850e4cc1cc3da80b9b10a1c6b0cac114c23c93"
+hash = "bc54346bebe6e18f3cb52edbb81b77a2d0a2a9f4eeb4931a5aba34482324bda9"
 
 [[files]]
 file = "kubejs/server_scripts/limesand.js"
@@ -2572,16 +2588,24 @@ file = "kubejs/server_scripts/magic.js"
 hash = "3c0e7604df37deffe6325ec362b9947fc9102c8393ec184982b9df290201bf6d"
 
 [[files]]
+file = "kubejs/server_scripts/northstar_lock.js"
+hash = "529d59022b220f70c006ee7f810a9d5ca74350d4d1256188fdd4bbb5262408b3"
+
+[[files]]
 file = "kubejs/server_scripts/phantom_footsteps.js"
 hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 
 [[files]]
+file = "kubejs/server_scripts/psycho.js"
+hash = "99a969d18024ce613fe9103cf422cf1e2d22c2832de20ebcb99f185ab559007a"
+
+[[files]]
 file = "kubejs/server_scripts/quests.js"
-hash = "8b39c8cba23ba95a8447e41ad984728b7ecff1a9750c046485c7c2732ef2d9f2"
+hash = "c1cd073215b28687090aec516bc062ee1eb10a02b4466d0c19844e2d1f7b63a5"
 
 [[files]]
 file = "kubejs/server_scripts/raider_damage.js"
-hash = "7417932cbb435371595f7961746966319a81e87c383fb50f20840b89015f4a75"
+hash = "b149958309f3de0772c7265d6034f4b5b47885b299b34cafd0e0634c71b4aee3"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"
@@ -2753,6 +2777,11 @@ metafile = true
 [[files]]
 file = "mods/Neoforge-Aeronautics-Calibrated-1.4.0.pw.toml"
 hash = "33e7cdf4a6b323b9ed8b89315dd7856525e1e266d6f99d31a3b67fa61dc87295"
+metafile = true
+
+[[files]]
+file = "mods/Northstar-0.6.6+1.21.1.pw.toml"
+hash = "6161ef7ceb9a1b7a80c6706394353b299a06829be099b82bffcb9c03bb1f1c70"
 metafile = true
 
 [[files]]
@@ -3008,8 +3037,8 @@ hash = "9f2e67f406b3f2bca3569b81725b3c73227ea38c11b1c94443db968889169612"
 metafile = true
 
 [[files]]
-file = "mods/create-integrated-farming-1.4.5.pw.toml"
-hash = "76e28dfc8ecad5144d7c146613699cf9a141479afea1374544990cbe2b8c537b"
+file = "mods/create-integrated-farming-1.4.5b.pw.toml"
+hash = "b3d398edabfd5dbd8fe7d9ff332e562f523cbae39ced4bf18758c0556fff55f8"
 metafile = true
 
 [[files]]
@@ -3196,8 +3225,8 @@ hash = "0848a9874b92b414e55e4a451e552b6ecbc7e990b18a8b39d78ee3ad5f89bb4f"
 metafile = true
 
 [[files]]
-file = "mods/diegesis-neoforge-1.21.1-1.0.0-beta.29.pw.toml"
-hash = "4a656ac200808cbdf7d1352afd0d6aea3e432ed012e1813a3fc4a6085b73712b"
+file = "mods/diegesis-neoforge-1.21.1-1.0.0-beta.34.pw.toml"
+hash = "2f9d792acd64cd439f19a874d9f806dc0537171301dc7f624885193fc815549e"
 metafile = true
 
 [[files]]
@@ -3335,8 +3364,8 @@ hash = "0afa15e53ebec5505db889d559fa289cdcd1d046db42e4355f691e11dc28dbb5"
 metafile = true
 
 [[files]]
-file = "mods/fusion-1.3.18.1-neoforge-mc1.21.1.pw.toml"
-hash = "cb7a66617b775d93dd8c741b573673160f4f3b1d82a752809fc3148cdb9200cf"
+file = "mods/fusion-1.3.20-neoforge-mc1.21.1.pw.toml"
+hash = "4cedb42dc988af3e2e12760098aafdbee66c668702d36eb72323973702e92414"
 metafile = true
 
 [[files]]
@@ -3352,6 +3381,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib-neoforge-1.21.1-4.9.6.pw.toml"
 hash = "607a0c89b3c88886e9a87f6b483346c361bc5d52ac946b6aec225f120ff50f23"
+metafile = true
+
+[[files]]
+file = "mods/gore-ragdoll-0.6.1-neoforge-mc1.21.1.pw.toml"
+hash = "09efe58b868ab42c0950b9f294fdc333c4f7dc66fb7eeea56777427788cd4be1"
 metafile = true
 
 [[files]]
@@ -3380,8 +3414,8 @@ hash = "7962fc708ca22170f8dc49ab178708f60f5dcc6b14e0c6a6a75beee193a5b248"
 metafile = true
 
 [[files]]
-file = "mods/handson_delight-neoforge-1.21.1-1.10.2.pw.toml"
-hash = "d86706c792d13b2ddad9363217179837cee9241c2978cf5d3c4cf0b0ddc4f2f9"
+file = "mods/handson_delight-neoforge-1.21.1-1.11.1.pw.toml"
+hash = "d803d7cea966795d463feb503998e7edee613b786a5d3643dc54ff97da463715"
 metafile = true
 
 [[files]]
@@ -3505,8 +3539,8 @@ hash = "8c2f4bba9409566b337f95d7e54dea444cb22d0b120b2559c1add840b7d833b0"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.3.12.jar"
-hash = "35df3fad02556e418f9b738a50cbbfe9d3660d25ed36e6fd4117656f5dc7386a"
+file = "mods/mcpack-fixes-1.3.15.jar"
+hash = "e53c6188ba373ad59cd069044a0622fe74eb94ca7c2fbf0d7c89bc98164e604f"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"
@@ -3549,8 +3583,8 @@ hash = "8f462fc9f34c5965594728bb97744d4c41d93057c5ee064848f59908b1e17c2b"
 metafile = true
 
 [[files]]
-file = "mods/misplacedambience-1.1.0-mc1.21.1-neoforge.pw.toml"
-hash = "275b1acbc0c7ca05ff758178686a4fb2aadd2ac6c877d227fe462df72c807f58"
+file = "mods/misplacedambience-1.2.0-mc1.21.1-neoforge.pw.toml"
+hash = "bf8874af9e6f12f93e30405057beeeadc831a81f13ae2797df35feb92ea1988c"
 metafile = true
 
 [[files]]
@@ -3559,8 +3593,8 @@ hash = "6d52e8aace4dee5fd11d682ea2d3c9a633454c1386ef60908f66121810659d29"
 metafile = true
 
 [[files]]
-file = "mods/moonlight-1.21.1-3.9.7-neoforge.pw.toml"
-hash = "14f3699a6b658ab11a5d4616434c486b1bac9204d5a2305e2e3479aed7a9cb7a"
+file = "mods/moonlight-1.21.1-3.9.9-neoforge.pw.toml"
+hash = "85fb7db9f7d1ed0ec559900c354ba6cef4d23be4224eb1bddb4854363e63f22b"
 metafile = true
 
 [[files]]
@@ -3620,11 +3654,6 @@ metafile = true
 [[files]]
 file = "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.pw.toml"
 hash = "7834e6efbf435a90bd5cce335abb21df1159828931633fd18826874906cd003f"
-metafile = true
-
-[[files]]
-file = "mods/ragdollified-1.21.1-1.1.1-RELEASE.pw.toml"
-hash = "f1f491375aae5e66fea5a647dbd5b1254b57c75ce28f91d51f2497a8269c601d"
 metafile = true
 
 [[files]]
@@ -3728,8 +3757,8 @@ hash = "85ff8d94b59ab4fa8707694fe35ae1af69d40cbf5a52a2026b8d9fcf61faab08"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.pw.toml"
-hash = "632b01a5464a9a267c8d017dabe1606288a49a75dc272c5fde498bdfb358a735"
+file = "mods/sophisticatedbackpacks-1.21.1-3.26.30.2330.pw.toml"
+hash = "72d9822a0ddb9ddc900bffb1c3e504d5dede574fe74313bf763a4758136acc5c"
 metafile = true
 
 [[files]]
@@ -3738,18 +3767,18 @@ hash = "be4c4fab78980fbb7d91a6aa29949be7d74a95498fb3d347a3fd24ba86cf5672"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedcore-1.21.1-1.5.52.2544.pw.toml"
-hash = "e3fd876cbc1ec43f55072ecec2e3529ff564766a0d2d01d337aa9fbd0a734c62"
+file = "mods/sophisticatedcore-1.21.1-1.5.56.2579.pw.toml"
+hash = "f73e44e3753a185646b2f9050e5ca0b00950e965b6a8a62f6729c6d58267d7bd"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedstorage-1.21.1-1.6.31.2284.pw.toml"
-hash = "745c36ee656c9b24e1bd5ed7390d33d9695d970ab5733dcddd3634f58e2bfded"
+file = "mods/sophisticatedstorage-1.21.1-1.6.33.2311.pw.toml"
+hash = "92490c5a9303063181f862328587b0f54bfc626be5678d8f5cbdae3c8d8a95b2"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.pw.toml"
-hash = "8eddb6b917673dc883564a3e72f299be0cd2c2a07a13f5e0aaa3cf41ac623fa1"
+file = "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.26.279.pw.toml"
+hash = "c2ac6e7fb8202ef434989fb490c576eb794d36d8bb7eb0173e3006eb4930b8c0"
 metafile = true
 
 [[files]]
@@ -3792,13 +3821,13 @@ hash = "cbc66bdb0f8e51e419930a825e3d0454bc2e614e51dbfda55193552139741034"
 metafile = true
 
 [[files]]
-file = "mods/supermartijn642corelib-1.1.29.1-neoforge-mc1.21.pw.toml"
-hash = "2431e746a6008b36095c265db6bcba0267e72906d7f77d08f51c6bb0cceb4cfc"
+file = "mods/supermartijn642corelib-1.1.30-neoforge-mc1.21.pw.toml"
+hash = "e61e1e336eeb8bfb34fdaedf6e148672f81dc0e966acef76ff83a0c47ef4a2ff"
 metafile = true
 
 [[files]]
-file = "mods/supplementaries-1.21.1-4.1.8-neoforge.pw.toml"
-hash = "3ca64f8ac4ddd130593719dfcacb6a1e361deccd34804e339d339cfa65ce9eda"
+file = "mods/supplementaries-1.21.1-4.1.9-neoforge.pw.toml"
+hash = "c6b560a2485d74cc7a7457b9a55a58ecf8d70d8776b87c1004db6410cd305a59"
 metafile = true
 
 [[files]]
