@@ -2603,7 +2603,7 @@ hash = "c1cd073215b28687090aec516bc062ee1eb10a02b4466d0c19844e2d1f7b63a5"
 
 [[files]]
 file = "kubejs/server_scripts/raider_damage.js"
-hash = "2aa6796b152ca21cea8a68a9db755630ff7ef0272a22b599724649d74241eea3"
+hash = "b149958309f3de0772c7265d6034f4b5b47885b299b34cafd0e0634c71b4aee3"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"
