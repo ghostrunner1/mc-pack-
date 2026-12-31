@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.91-test4",
+ "version": "2.0.0-alpha.91-test5",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -1258,6 +1258,11 @@
   {
    "path": "config/paxi/datapacks/engine-fuels.zip",
    "local": "repo:config/paxi/datapacks/engine-fuels.zip",
+   "side": "both"
+  },
+  {
+   "path": "config/paxi/datapacks/mcpack-ore-veins.zip",
+   "local": "repo:config/paxi/datapacks/mcpack-ore-veins.zip",
    "side": "both"
   },
   {

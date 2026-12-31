@@ -95,6 +95,10 @@ file = "config/paxi/datapacks/engine-fuels.zip"
 hash = "e09c72c55b0b86f1b576683dbb76bc91a45bf12cb344ce583cb8a0a05cb9f261"
 
 [[files]]
+file = "config/paxi/datapacks/mcpack-ore-veins.zip"
+hash = "54c6e57d0a6f716faeb74cf3673edc977bc84750ff53a106871ccfe193095138"
+
+[[files]]
 file = "config/paxi/datapacks/mcpack-overrides/pack.mcmeta"
 hash = "2cfa5c9152c9d9e24cb4a21e7ea6cfb82ba4c67db71bf726a4f923911f7c3959"
 
