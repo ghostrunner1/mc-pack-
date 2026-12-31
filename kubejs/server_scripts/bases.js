@@ -341,6 +341,14 @@ function baseClear(level, b, killer) {
   var epoch = Math.max(0, Math.min(5, server.persistentData.getInt('epoch')))
   st.putString('state', 'cleared')
   st.putInt('day', baseDay(server))
+  // Для объявления о возвращении Генерала (general.js): где стоит база, и отсчёт заново
+  st.putInt('x0', b.x0)
+  st.putInt('z0', b.z0)
+  st.putInt('x1', b.x1)
+  st.putInt('z1', b.z1)
+  st.putInt('cx', Math.floor((b.x0 + b.x1) / 2))
+  st.putInt('cz', Math.floor((b.z0 + b.z1) / 2))
+  st.putBoolean('generalBack', false)
   var given = server.persistentData
   if (!given.contains('mcpackBases')) given.put('mcpackBases', {})
   given = given.getCompound('mcpackBases')

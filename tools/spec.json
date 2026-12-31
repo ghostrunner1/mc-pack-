@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.91-test6",
+ "version": "2.0.0-alpha.91-test7",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -2047,8 +2047,8 @@
    "side": "both"
   },
   {
-   "path": "mods/mcpack-fixes-1.3.13.jar",
-   "local": "repo:mods/mcpack-fixes-1.3.13.jar",
+   "path": "mods/mcpack-fixes-1.3.14.jar",
+   "local": "repo:mods/mcpack-fixes-1.3.14.jar",
    "side": "both"
   },
   {
@@ -2161,6 +2161,11 @@
   {
    "path": "kubejs/server_scripts/magic.js",
    "local": "repo:kubejs/server_scripts/magic.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/psycho.js",
+   "local": "repo:kubejs/server_scripts/psycho.js",
    "side": "both"
   },
   {
@@ -4379,56 +4384,6 @@
    "side": "both"
   },
   {
-   "path": "config/ftbquests/quests/chapter_groups.snbt",
-   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/data.snbt",
-   "local": "repo:config/ftbquests/quests/data.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch2.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch2.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch3.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch3.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch4.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch4.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch5.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch5.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/raiders.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/start.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
-   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
-   "side": "both"
-  },
-  {
    "path": "kubejs/data/createpropulsion/tags/block/thermostat_targets.json",
    "local": "repo:kubejs/data/createpropulsion/tags/block/thermostat_targets.json",
    "side": "both"
@@ -4491,6 +4446,56 @@
   {
    "path": "kubejs/data/null_presence/function/features/remnants/watcher_frame.mcfunction",
    "local": "repo:kubejs/data/null_presence/function/features/remnants/watcher_frame.mcfunction",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapter_groups.snbt",
+   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/data.snbt",
+   "local": "repo:config/ftbquests/quests/data.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch2.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch2.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch3.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch3.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch4.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch4.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch5.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch5.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/raiders.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/start.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
+   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
    "side": "both"
   }
  ]

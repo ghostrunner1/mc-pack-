@@ -15,6 +15,16 @@ const GENERAL_LINES = {
   2: 'Резерв, ко мне! Подавить огнём!',
   3: 'Хватит. Я сам с вами разберусь.'
 }
+// С эпохи 5 Генерал приходит в хроме (импланты Chromeware ставит ChromeBoss из mcpack-fixes).
+// armor: броня с имплантами упирается в потолок 30, и пули почти не берут; минус возвращает урон по нему к разумному.
+// Берсерк ему не давать: на 11 секунд он делает владельца неуязвимым. Щиты вблизи и второе сердце тоже отсеиваем.
+const GENERAL_CHROME = { epoch: 5, health: 250, armor: -16, build: 'GUN', tier: 5, need: 'sandevistan', avoid: 'second_heart,optical_camo,countershell,peripheral_inverse,proxishield' }
+const GENERAL_CHROME_LINES = {
+  1: 'Думали, похоронили? Меня собрали заново.',
+  2: 'Половина меня из стали. Чем бить будете? Резерв, огонь!',
+  3: 'Хватит. Отключаю болевой порог.'
+}
+const ChromeBoss = Java.loadClass('ru.oleg.fixes.ChromeBoss')
 const GENERAL_LIVE = {}        // ключ базы → { mob, bar }: только на время работы сервера
 const HqTagKey = Java.loadClass('net.minecraft.tags.TagKey')
 const HqMapItem = Java.loadClass('net.minecraft.world.item.MapItem')
@@ -101,10 +111,18 @@ function generalSpawn(level, b, st, anchors) {
     mob.setDropChance(slots[s], 0)
   }
   generalEquip(mob, 1)
+  ChromeBoss.plain(mob)
+  if (level.server.persistentData.getInt('epoch') >= GENERAL_CHROME.epoch) {
+    mob.persistentData.putBoolean('mcpackChrome', true)
+    mob.setAttributeBaseValue('minecraft:generic.max_health', GENERAL_CHROME.health)
+    mob.setAttributeBaseValue('minecraft:generic.armor', GENERAL_CHROME.armor)
+    console.info('[general] хром: ' + ChromeBoss.outfit(mob, GENERAL_CHROME.build, GENERAL_CHROME.tier, false, GENERAL_CHROME.need, GENERAL_CHROME.avoid))
+  }
   if (!level.addFreshEntity(mob)) return
   st.putBoolean('general', true)
   st.putBoolean('generalCame', true)
   st.putInt('generalPhase', 1)
+  st.putBoolean('generalMet', false)
   console.info('[general] ' + b.key + ': Генерал в штабе ' + spot.getX() + ' ' + spot.getY() + ' ' + spot.getZ())
 }
 
@@ -132,13 +150,18 @@ function generalWatch(level, b, st) {
 }
 
 function generalPhase(level, key, mob, st) {
+  var lines = mob.persistentData.getBoolean('mcpackChrome') ? GENERAL_CHROME_LINES : GENERAL_LINES
+  if (!st.getBoolean('generalMet') && mob.getTarget() && mob.getTarget().isPlayer()) {
+    st.putBoolean('generalMet', true)
+    generalSay(level, mob, lines[1])
+  }
   var part = mob.getHealth() / mob.getMaxHealth()
   var want = part > 0.66 ? 1 : part > 0.33 ? 2 : 3
   var phase = Math.max(1, st.getInt('generalPhase'))
   if (want <= phase) return
   st.putInt('generalPhase', want)
   generalEquip(mob, want)
-  generalSay(level, mob, GENERAL_LINES[want])
+  generalSay(level, mob, lines[want])
   if (phase < 2) {
     for (var i = 0; i < GENERAL_HELPERS; i++) {
       var spot = baseSpotNear(level, mob.blockPosition())
@@ -190,3 +213,81 @@ function generalReward(level, b, killer, team, given) {
   server.tell(Text.gold('★ Генерал разбойников убит! ').append(Text.white(team.map(p => String(p.username)).join(', '))).append(Text.gold(' — по ' + spurs + ' сп. каждому.')))
   reachEpoch(server, 5, killer)
 }
+
+// Возвращение Генерала. Собор заселяется, только когда к нему подошли (bases.js), поэтому срок считаем здесь
+// по сохранённым базам, чанки ради этого не грузим. Сообщаем один раз за возвращение: generalBack — уже объявили,
+// generalSeen — кто видел; остальным покажем при входе, пока Генерал жив.
+function generalBackText(st, key) {
+  var at = key.split('@')[1].split(',')
+  var x = st.contains('cx') ? st.getInt('cx') : Number(at[0]) * 16 + 8
+  var z = st.contains('cz') ? st.getInt('cz') : Number(at[1]) * 16 + 8
+  return Text.red('★ Генерал вернулся в штаб: ').append(Text.gold('X ' + x + ', Z ' + z + '.')).append(Text.gray(st.getBoolean('generalBackChrome') ? ' Говорят, теперь он весь в хроме.' : ''))
+}
+
+function generalShow(server, player, st, key) {
+  var seen = st.getCompound('generalSeen')
+  if (seen.getBoolean(String(player.uuid))) return
+  seen.putBoolean(String(player.uuid), true)
+  st.put('generalSeen', seen)
+  player.tell(generalBackText(st, key))
+  server.runCommandSilent('execute as ' + player.username + ' at @s run playsound minecraft:item.goat_horn.sound.2 master @s ~ ~ ~ 0.8 0.7')
+}
+
+function generalKeys(server) {
+  var out = []
+  baseStates(server).getAllKeys().forEach(k => {
+    var kind = BASE_KINDS[String(k).split('@')[0]]
+    if (kind && kind[1] === 'hq') out.push(String(k))
+  })
+  return out
+}
+
+// Генерал ждёт в штабе: уже сидит там или придёт, как только к штабу подойдут
+function generalWaits(server, st) {
+  if (st.getString('state') !== 'cleared') return st.getBoolean('general') || (st.getString('state') === 'new' && !st.getBoolean('generalCame'))
+  return baseDay(server) - st.getInt('day') >= BASE_RESPAWN_DAYS
+}
+
+function generalReturns(server) {
+  var epoch = server.persistentData.getInt('epoch')
+  if (epoch < GENERAL_EPOCH) return
+  var given = server.persistentData.getCompound('mcpackBases')
+  generalKeys(server).forEach(key => {
+    if (!given.getBoolean('general:' + key)) return
+    var st = baseState(server, key)
+    if (st.getBoolean('generalBack')) return
+    // /time set откатывает счёт дней назад, как в bases.js
+    if (st.getString('state') === 'cleared' && baseDay(server) < st.getInt('day')) st.putInt('day', baseDay(server))
+    if (!generalWaits(server, st)) return
+    var at = key.split('@')[1].split(',')
+    var cx = Number(at[0]) * 16 + 8
+    var cz = Number(at[1]) * 16 + 8
+    var box = st.contains('x0') ? { x0: st.getInt('x0'), z0: st.getInt('z0'), x1: st.getInt('x1'), z1: st.getInt('z1') } : { x0: cx - 48, z0: cz - 48, x1: cx + 48, z1: cz + 48 }
+    // Там живёт игрок — Генерал не придёт
+    if (st.getString('state') === 'cleared' && baseHasHome(server, box)) return
+    st.putBoolean('generalBack', true)
+    st.putBoolean('generalBackChrome', epoch >= GENERAL_CHROME.epoch)
+    st.put('generalSeen', {})
+    console.info('[general] ' + key + ': Генерал вернулся, объявлено')
+    server.players.forEach(p => generalShow(server, p, st, key))
+  })
+}
+
+ServerEvents.tick(event => {
+  if (event.server.tickCount % 200 !== 57) return
+  try { generalReturns(event.server) } catch (e) { console.error('[general] возвращение: ' + e) }
+})
+
+PlayerEvents.loggedIn(event => {
+  var player = event.player
+  var server = event.server
+  server.scheduleInTicks(100, () => {
+    try {
+      if (player.isRemoved() || player.isFake()) return
+      generalKeys(server).forEach(key => {
+        var st = baseState(server, key)
+        if (st.getBoolean('generalBack') && generalWaits(server, st)) generalShow(server, player, st, key)
+      })
+    } catch (e) { console.error('[general] вход: ' + e) }
+  })
+})

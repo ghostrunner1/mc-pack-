@@ -583,5 +583,51 @@
 				}
 			]
 		}
+		{
+			id: "31830E90182BC325"
+			x: 12.0d
+			y: 2.5d
+			icon: {
+				id: "chromeware:mantis_blades"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"10128AF0A40A522C"
+			]
+			tasks: [
+				{
+					id: "154350A000332588"
+					type: "advancement"
+					advancement: "mcpack:quest/psycho"
+					criterion: ""
+					icon: {
+						id: "chromeware:mantis_blades"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1090D604BB7EABC9"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 2
+				}
+				{
+					id: "5FC54ACD5F413923"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
 	]
 }
