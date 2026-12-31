@@ -13,6 +13,10 @@ file = "config/create_cultivation-common.toml"
 hash = "c9805138b79d9fd5179c858ca9c14d34590421549c5413c0757f6ce4c35dd7f7"
 
 [[files]]
+file = "config/create_riftborne-server.toml"
+hash = "e8e8e7580a0df2e1816e29c2be9b990d93bb7597a98ca289174f3f452722636e"
+
+[[files]]
 file = "config/flywheel-client.toml.pw.toml"
 hash = "9e5b7aafa53ae3bfb4574e7d07d65fffc86592e5e21dde4d75f9edbd11afb6b9"
 metafile = true
@@ -2564,6 +2568,10 @@ file = "kubejs/server_scripts/enchantments_ores.js"
 hash = "ca3ad577f3bae6567fa0058ddd60cb0c9e115f410048f29bbce2cab8905efc41"
 
 [[files]]
+file = "kubejs/server_scripts/epoch_lock.js"
+hash = "75d136ea7dca0f7fcd4adf8ff1f192c5ec7450337977c97209fa61f7d4431ccb"
+
+[[files]]
 file = "kubejs/server_scripts/epochs.js"
 hash = "680567d9e26f6e8f9ca1dce1f63e35369d8d104637e849b048f969afc3572d8c"
 
@@ -2588,8 +2596,8 @@ file = "kubejs/server_scripts/magic.js"
 hash = "3c0e7604df37deffe6325ec362b9947fc9102c8393ec184982b9df290201bf6d"
 
 [[files]]
-file = "kubejs/server_scripts/northstar_lock.js"
-hash = "529d59022b220f70c006ee7f810a9d5ca74350d4d1256188fdd4bbb5262408b3"
+file = "kubejs/server_scripts/northstar_recipes.js"
+hash = "314ab06a271edb5b79932ede2324ace188d37dfe17a9b5e6c6dce8314d1187b5"
 
 [[files]]
 file = "kubejs/server_scripts/phantom_footsteps.js"
@@ -3034,6 +3042,11 @@ metafile = true
 [[files]]
 file = "mods/create-integrated-farming-1.4.5b.pw.toml"
 hash = "b3d398edabfd5dbd8fe7d9ff332e562f523cbae39ced4bf18758c0556fff55f8"
+metafile = true
+
+[[files]]
+file = "mods/create-riftborne-1.21.1-1.0.0-beta.6.pw.toml"
+hash = "a51f17e2ce1c8d7fe341ddc4a787e02916b0908ed4a5710d8fe1b486d252d89c"
 metafile = true
 
 [[files]]

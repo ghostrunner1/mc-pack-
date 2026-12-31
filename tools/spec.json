@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.91-test10",
+ "version": "2.0.0-alpha.91-test11",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4505,11 +4505,6 @@
    "side": "both"
   },
   {
-   "path": "kubejs/server_scripts/northstar_lock.js",
-   "local": "repo:kubejs/server_scripts/northstar_lock.js",
-   "side": "both"
-  },
-  {
    "path": "config/northstar-server.toml",
    "local": "repo:config/northstar-server.toml",
    "side": "both"
@@ -4517,6 +4512,27 @@
   {
    "path": "config/tempad.jsonc",
    "local": "repo:config/tempad.jsonc",
+   "side": "both"
+  },
+  {
+   "path": "mods/create-riftborne-1.21.1-1.0.0-beta.6.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9707/396/create-riftborne-1.21.1-1.0.0-beta.6.jar",
+   "hash": "e22158d97bd46ab3beb4b53c9df6006edcad73aa",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/epoch_lock.js",
+   "local": "repo:kubejs/server_scripts/epoch_lock.js",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/northstar_recipes.js",
+   "local": "repo:kubejs/server_scripts/northstar_recipes.js",
+   "side": "both"
+  },
+  {
+   "path": "config/create_riftborne-server.toml",
+   "local": "repo:config/create_riftborne-server.toml",
    "side": "both"
   }
  ]
