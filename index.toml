@@ -2520,6 +2520,10 @@ file = "kubejs/server_scripts/bosses.js"
 hash = "1f178aa3a7e936ed3f0449985525504b5412d8df5e9bbcd8f7a810ca51747fe8"
 
 [[files]]
+file = "kubejs/server_scripts/chromeware_gate.js"
+hash = "6597968be584f515ed3ab6b74f2250f8da3900672208073dc35f38c47f75e1c7"
+
+[[files]]
 file = "kubejs/server_scripts/chromeware_mobs.js"
 hash = "ec55f2624bb0f2f46698be61b8f7562d42fe65bb63fd4f3a7cb14b01e0541796"
 
@@ -3514,8 +3518,8 @@ hash = "8c2f4bba9409566b337f95d7e54dea444cb22d0b120b2559c1add840b7d833b0"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.3.12.jar"
-hash = "35df3fad02556e418f9b738a50cbbfe9d3660d25ed36e6fd4117656f5dc7386a"
+file = "mods/mcpack-fixes-1.3.13.jar"
+hash = "c1ca629be3f1269634d24f0746e246f36e2decb357265b2b3843e62249e81d7d"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"
