@@ -133,6 +133,14 @@ hash = "13d76c85cc5e9e692aaa622ae2f118e3c2582d00f61acc8c3c5d9b52abaf5e3a"
 metafile = true
 
 [[files]]
+file = "config/sta-bombs.toml"
+hash = "a1cdeb278eccb2b9c857cca245bba8ee3340c26d66d96737d95cf64fd4a5789e"
+
+[[files]]
+file = "config/sta-common.toml"
+hash = "cc546f265b28953eebdd4f05968272b301993553d60f1572f2a1824c27bc61e6"
+
+[[files]]
 file = "config/tempad.jsonc"
 hash = "0c2161906dff930d6d730245efd62ecf02e6f4b44bf72d26da2b8026cb1e2ea9"
 
@@ -2240,7 +2248,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/client_scripts/hide_items.js.pw.toml"
-hash = "cedb91d850b5c754bd9e3020c9a5f11f9a4d16503ab12c60aff44bb71e6bff92"
+hash = "0a30d13654280a4f78e720488a29cd8cc7dba095d99832687c4c8dd6568dc973"
 metafile = true
 
 [[files]]
@@ -2573,11 +2581,11 @@ hash = "ca3ad577f3bae6567fa0058ddd60cb0c9e115f410048f29bbce2cab8905efc41"
 
 [[files]]
 file = "kubejs/server_scripts/epoch_lock.js"
-hash = "d29b1cb129650817af002d12a7939a31a3c922c00efd8bc4955ed52d57d88c5b"
+hash = "ff12ccf33462c4cd0235ba5129b95e6f5a6a4e636fd916af48d86a86cd878e90"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "22c4f6e155e453de246dae7de3bbb0817b90b9a2d3df4a46671dc546261c67d7"
+hash = "5a5ef734b83abe52e1c4993f1370e12968bc2315903b5e03366dba03c620d6a6"
 
 [[files]]
 file = "kubejs/server_scripts/friend_mods.js"
@@ -2630,6 +2638,10 @@ hash = "6f70a304b1ac1ec4a49c13eca6da6b33b9067470f24b02044f85c60197a432d5"
 [[files]]
 file = "kubejs/server_scripts/silt_dirt.js"
 hash = "286e1b5e88144750c5a1936602022d3bbff7fbe48ae50f74924ad03f09da3159"
+
+[[files]]
+file = "kubejs/server_scripts/split_the_atom.js"
+hash = "1457db4c9d3e0dcbde1cc23fd488e57ae08a41b5c28efa9d2eded7b678dc97cd"
 
 [[files]]
 file = "kubejs/server_scripts/tacz_disable_default_guns.js"
@@ -3824,6 +3836,11 @@ metafile = true
 [[files]]
 file = "mods/spelunkerspalette-1.4.4.pw.toml"
 hash = "2bd5b71912155a8da966432a982686274dea3dfb544ecac723d997eb76a29738"
+metafile = true
+
+[[files]]
+file = "mods/sta-0.8.0-with-ruminate-0.7.1.pw.toml"
+hash = "c59d37dda4254129f374a99cffe0a56d195973cf7f8c352780f01094c4316a2a"
 metafile = true
 
 [[files]]

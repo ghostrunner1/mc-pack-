@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.92-test2",
+ "version": "2.0.0-alpha.92-test3",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4548,6 +4548,27 @@
   {
    "path": "kubejs/data/mcpack/advancement/space_era.json",
    "local": "repo:kubejs/data/mcpack/advancement/space_era.json",
+   "side": "both"
+  },
+  {
+   "path": "mods/sta-0.8.0-with-ruminate-0.7.1.jar",
+   "url": "https://cdn.modrinth.com/data/YwoCm4mI/versions/Fc1tKhD8/sta-0.8.0-with-ruminate-0.7.1.jar",
+   "hash": "b0bc94f21f29e48e16af803dacfa6b2cbd3977b4",
+   "side": "both"
+  },
+  {
+   "path": "config/sta-common.toml",
+   "local": "repo:config/sta-common.toml",
+   "side": "both"
+  },
+  {
+   "path": "config/sta-bombs.toml",
+   "local": "repo:config/sta-bombs.toml",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/server_scripts/split_the_atom.js",
+   "local": "repo:kubejs/server_scripts/split_the_atom.js",
    "side": "both"
   }
  ]

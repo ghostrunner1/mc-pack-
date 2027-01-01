@@ -1,0 +1,6 @@
+#Nuclear bombs
+[bombs]
+	#When off, bombs can still be built and fitted but refuse to arm, and any bomb already armed or counting down is made safe. The /sta nuke command is not affected.
+	enabled = false
+	#When off, ComputerCraft computers can read bombs and disarm them but cannot arm them or change their fuse settings.
+	computerArming = true

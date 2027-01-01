@@ -1,0 +1,8 @@
+name = "sta-0.8.0-with-ruminate-0.7.1"
+filename = "sta-0.8.0-with-ruminate-0.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YwoCm4mI/versions/Fc1tKhD8/sta-0.8.0-with-ruminate-0.7.1.jar"
+hash-format = "sha1"
+hash = "b0bc94f21f29e48e16af803dacfa6b2cbd3977b4"
