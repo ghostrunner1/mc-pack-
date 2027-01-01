@@ -10,6 +10,7 @@
 // достижение mcpack:chrome_era — от него Chromeware начинает хромировать разбойников.
 // Эпоха 6 («космос») — с победы над Генералом в хроме. На Земле у разбойников остаётся всё от эпохи 5
 // (GEAR_LAST), рецепты ракеты открывает epoch_lock.js, сами рецепты — rocket.js.
+// Эпоха 7 («разлом») — с победы над Генералом на Марсе (general.js, planets.js), epoch_lock.js открывает Create Riftborne.
 
 const EPOCH_TRIGGERS = {
   1: ['create:brass_ingot'],
@@ -18,7 +19,7 @@ const EPOCH_TRIGGERS = {
   4: ['tfmg:plastic_sheet', 'tfmg:gasoline_bucket', 'tfmg:diesel_bucket', 'tfmg:kerosene_bucket', 'tfmg:naphtha_bucket', 'tfmg:lpg_bucket']
 }
 const EPOCH_NAMES = { 0: 'начало', 1: 'латунь', 2: 'точный механизм', 3: 'сталь', 4: 'нефть', 5: 'хром', 6: 'космос', 7: 'разлом' }
-const EPOCH_LAST = 7  // в игре эпоха 7 пока не наступает, только командой /epoch set 7: открывает Riftborne для просмотра рецептов
+const EPOCH_LAST = 7
 const GEAR_LAST = 5  // последняя эпоха, для которой есть своё снаряжение разбойников
 const EPOCH_RUMORS = {
   1: 'Говорят, разбойники раздобыли револьверы и дробовики…',
@@ -26,9 +27,10 @@ const EPOCH_RUMORS = {
   3: 'Разбойники перевооружаются: современные автоматы, снайперы, пулемёты.',
   4: 'В лагерях разбойников заметили тяжёлое оружие. Будьте осторожны.',
   5: 'Разбойники начали ставить себе импланты. Они уже не совсем люди.',
-  6: 'В бумагах Генерала нашли чертежи ракеты. Тот, кто его собирал, сидит не на Земле.'
+  6: 'В бумагах Генерала нашли чертежи ракеты. Тот, кто его собирал, сидит не на Земле.',
+  7: 'Чип Генерала поймал направление. Сигнал идёт из Разлома, и дорогу туда теперь можно построить.'
 }
-const RUMOR_DELAY = { 5: 600, 6: 600 }  // задержка сообщения о новой эпохе, тики
+const RUMOR_DELAY = { 5: 600, 6: 600, 7: 600 }  // задержка сообщения о новой эпохе, тики
 // Доля нового оружия по дням перехода (день 0..4), дальше держится последнее значение.
 const TRANSITION = [0.10, 0.30, 0.50, 0.65, 0.75]
 const TRANSITION_DAYS = TRANSITION.length
@@ -241,7 +243,7 @@ function startEpoch(server, epoch) {
   var d = epochData(server)
   d.putInt('epoch', epoch)
   d.putLong('epochStart', dayTime(server))
-  // Эпохи 5 и 6 начинаются со смертью Генерала: слух придерживаем, чтобы не тонул в сообщениях о зачистке
+  // Эпохи 5–7 начинаются со смертью Генерала: слух придерживаем, чтобы не тонул в сообщениях о зачистке
   server.scheduleInTicks(RUMOR_DELAY[epoch] || 1, () => {
     tellRumor(server, epoch)
     syncSpaceEra(server)
@@ -261,10 +263,12 @@ function syncChromeEra(server) {
   console.info('[epochs] эра хрома: достижение mcpack:chrome_era выдано')
 }
 
-// Достижение эпохи 6 получают все, и те, кто зайдёт позже: повторная выдача ничего не делает.
+// Достижения эпох 6 и 7 получают все, и те, кто зайдёт позже: повторная выдача ничего не делает.
 function syncSpaceEra(server) {
-  if (epochData(server).getInt('epoch') < 6 || server.playerList.playerCount < 1) return
+  var epoch = epochData(server).getInt('epoch')
+  if (epoch < 6 || server.playerList.playerCount < 1) return
   server.runCommandSilent('advancement grant @a only mcpack:space_era')
+  if (epoch >= 7) server.runCommandSilent('advancement grant @a only mcpack:rift_era')
 }
 
 // Следующая эпоха стартует, только когда переход предыдущей закончен.

@@ -1,0 +1,688 @@
+{
+	id: "79B8E9CDAEF64DD2"
+	group: "105548368DAD8113"
+	order_index: 6
+	filename: "epoch6"
+	icon: {
+		id: "northstar:rocket_station"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "143EAC4CB1778223"
+	quest_links: [
+		{
+			id: "3824D59B7E7C996F"
+			linked_quest: "31B76B42CD4193D1"
+			x: -2.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.5d
+		}
+	]
+	quests: [
+		{
+			id: "3A4644DC52720AA9"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "northstar:rocket_station"
+				count: 1
+			}
+			shape: "gear"
+			size: 2.0d
+			dependencies: [
+				"31B76B42CD4193D1"
+				"3D1580F7F2F63A43"
+			]
+			tasks: [
+				{
+					id: "5274A64AFF3A9871"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5465F218A3047249"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "57594B0690B0ECCD"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3327B8909B1866A9"
+			x: 2.5d
+			y: 0.0d
+			icon: {
+				id: "northstar:rocket_combustion_chamber"
+				count: 1
+			}
+			dependencies: [
+				"3A4644DC52720AA9"
+			]
+			tasks: [
+				{
+					id: "31E92F6233E13086"
+					type: "item"
+					item: {
+						id: "northstar:rocket_combustion_chamber"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "78B168186D2F910D"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "57D87FACB4A1AC32"
+			x: 5.0d
+			y: -1.0d
+			icon: {
+				id: "northstar:rocket_thruster"
+				count: 1
+			}
+			dependencies: [
+				"3327B8909B1866A9"
+			]
+			tasks: [
+				{
+					id: "3CB4ECDE144EDFA0"
+					type: "item"
+					item: {
+						id: "northstar:rocket_thruster"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "7DC3CA06A7A0F49C"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "311B2B7660759EF0"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "73404004FCBCB609"
+			x: 5.0d
+			y: 1.0d
+			icon: {
+				id: "northstar:rocket_controls"
+				count: 1
+			}
+			dependencies: [
+				"3A4644DC52720AA9"
+			]
+			tasks: [
+				{
+					id: "507C629C8B4C0D20"
+					type: "item"
+					item: {
+						id: "northstar:rocket_station"
+						count: 1
+					}
+				}
+				{
+					id: "5BD884A02DEEBAC6"
+					type: "item"
+					item: {
+						id: "northstar:rocket_controls"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3995F922D541D194"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 2
+				}
+				{
+					id: "113246EB9C0FF0C2"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "31D368564D8EF25E"
+			x: 2.5d
+			y: 2.5d
+			icon: {
+				id: "northstar:space_atlas"
+				count: 1
+			}
+			dependencies: [
+				"3A4644DC52720AA9"
+			]
+			tasks: [
+				{
+					id: "797A7F56ECCF2CEC"
+					type: "item"
+					item: {
+						id: "northstar:telescope"
+						count: 1
+					}
+				}
+				{
+					id: "3B064014F7579180"
+					type: "item"
+					item: {
+						id: "northstar:astronomy_table"
+						count: 1
+					}
+				}
+				{
+					id: "15C3B4C6088B05AE"
+					type: "item"
+					item: {
+						id: "northstar:space_atlas"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5EFD78EE6EE1BFCD"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7C30B5C8234D0D4A"
+			x: 2.5d
+			y: -2.5d
+			icon: {
+				id: "northstar:iron_space_suit_helmet"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"3A4644DC52720AA9"
+			]
+			tasks: [
+				{
+					id: "31EC6EC69BE2ACDE"
+					type: "item"
+					item: {
+						id: "northstar:iron_space_suit_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "3A9D41C4226D9C3E"
+					type: "item"
+					item: {
+						id: "northstar:iron_space_suit_chestpiece"
+						count: 1
+					}
+				}
+				{
+					id: "549912D0B06DC4AD"
+					type: "item"
+					item: {
+						id: "northstar:iron_space_suit_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "3E6A6C11BD9F377D"
+					type: "item"
+					item: {
+						id: "northstar:iron_space_suit_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5D0B2E5EE8ACD492"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "143EAC4CB1778223"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "northstar:moon_stone"
+				count: 1
+			}
+			shape: "gear"
+			size: 2.0d
+			dependencies: [
+				"57D87FACB4A1AC32"
+				"73404004FCBCB609"
+				"31D368564D8EF25E"
+				"7C30B5C8234D0D4A"
+			]
+			tasks: [
+				{
+					id: "3B640F11EC8E15C6"
+					type: "advancement"
+					advancement: "mcpack:quest/land_moon"
+					criterion: ""
+					icon: {
+						id: "northstar:moon_stone"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35D2C92611DF1C9C"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 2
+				}
+				{
+					id: "3A08033B37BBB7C9"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "1E0ABF10ADA458A8"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3A85C34D296D8C53"
+			x: 10.5d
+			y: -2.0d
+			icon: {
+				id: "minecraft:goat_horn"
+				count: 1
+			}
+			dependencies: [
+				"143EAC4CB1778223"
+			]
+			tasks: [
+				{
+					id: "17FBADED72FA36C7"
+					type: "advancement"
+					advancement: "mcpack:quest/warned"
+					criterion: ""
+					icon: {
+						id: "minecraft:goat_horn"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "119F383C2AF2650E"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3F96E2EFB9D1EA78"
+			x: 13.0d
+			y: -2.0d
+			icon: {
+				id: "mcpack:raider_report"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.25d
+			dependencies: [
+				"3A85C34D296D8C53"
+			]
+			tasks: [
+				{
+					id: "511E71D91BDBD439"
+					type: "advancement"
+					advancement: "mcpack:quest/base_moon"
+					criterion: ""
+					icon: {
+						id: "mcpack:raider_report"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "57A80E4B706034B3"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 2
+				}
+				{
+					id: "1588AD03DBE6248E"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "383552B2184C3715"
+			x: 10.5d
+			y: 1.5d
+			icon: {
+				id: "northstar:polished_lunar_sapphire"
+				count: 1
+			}
+			dependencies: [
+				"143EAC4CB1778223"
+			]
+			tasks: [
+				{
+					id: "73031CD8C0C24994"
+					type: "item"
+					item: {
+						id: "northstar:polished_lunar_sapphire"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "771013650EC37EDD"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "733DE3DEBDD39D12"
+			x: 13.0d
+			y: 1.5d
+			icon: {
+				id: "northstar:interplanetary_navigator"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"383552B2184C3715"
+			]
+			tasks: [
+				{
+					id: "7D6E47725F8BDA22"
+					type: "item"
+					item: {
+						id: "northstar:interplanetary_navigator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "54879433343A3D8A"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "52788320EB6FD078"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "76F732D088157BA0"
+			x: 16.0d
+			y: 0.0d
+			icon: {
+				id: "northstar:mars_stone"
+				count: 1
+			}
+			shape: "gear"
+			size: 2.0d
+			dependencies: [
+				"733DE3DEBDD39D12"
+			]
+			tasks: [
+				{
+					id: "78AEF400930A8619"
+					type: "advancement"
+					advancement: "mcpack:quest/land_mars"
+					criterion: ""
+					icon: {
+						id: "northstar:mars_stone"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3E98138377E0C628"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 4
+				}
+				{
+					id: "13EC79D864036AF8"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "1A7F65B71AFF87AB"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "199E1F9A450EF085"
+			x: 18.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:written_book"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"76F732D088157BA0"
+			]
+			tasks: [
+				{
+					id: "760E546F878F13CD"
+					type: "advancement"
+					advancement: "mcpack:quest/base_mars"
+					criterion: ""
+					icon: {
+						id: "minecraft:written_book"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "18D4041A1C7D4922"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+					count: 4
+				}
+				{
+					id: "57C9AA23E31619D5"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "136A0767800C8552"
+			x: 21.5d
+			y: 0.0d
+			icon: {
+				id: "mcpack:general_cap"
+				count: 1
+			}
+			shape: "gear"
+			size: 2.5d
+			dependencies: [
+				"199E1F9A450EF085"
+			]
+			tasks: [
+				{
+					id: "38586F3BDE40187D"
+					type: "advancement"
+					advancement: "mcpack:quest/general_final"
+					criterion: ""
+					icon: {
+						id: "mcpack:general_cap"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7673331F5D763E89"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "12CB828C1C7998E3"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_golden_apple"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "302A60B537C871AF"
+			x: 24.0d
+			y: -1.5d
+			icon: {
+				id: "mcpack:general_chip"
+				count: 1
+			}
+			dependencies: [
+				"136A0767800C8552"
+			]
+			tasks: [
+				{
+					id: "3E1405D00556B677"
+					type: "item"
+					item: {
+						id: "mcpack:general_chip"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A12916C74C8DBB5"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "3F71F5214BEA9DCE"
+			x: 24.0d
+			y: 1.5d
+			icon: {
+				id: "minecraft:recovery_compass"
+				count: 1
+			}
+			shape: "gear"
+			size: 2.0d
+			dependencies: [
+				"136A0767800C8552"
+			]
+			tasks: [
+				{
+					id: "52750D4BD9B2E9B5"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "32191AB69F66E873"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "mcpack:space_era",
+  "display": {
+    "icon": {
+      "id": "create_riftborne:rift_engine_core"
+    },
+    "title": "Эпоха 7: разлом",
+    "description": "Победите Генерала на Марсе",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

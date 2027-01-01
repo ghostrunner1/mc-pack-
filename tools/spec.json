@@ -1,6 +1,6 @@
 {
  "name": "Create Aeronautics",
- "version": "2.0.0-alpha.92-test4",
+ "version": "2.0.0-alpha.92-test5",
  "versions": {
   "minecraft": "1.21.1",
   "neoforge": "21.1.266"
@@ -4449,56 +4449,6 @@
    "side": "both"
   },
   {
-   "path": "config/ftbquests/quests/chapter_groups.snbt",
-   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/data.snbt",
-   "local": "repo:config/ftbquests/quests/data.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch2.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch2.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch3.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch3.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch4.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch4.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/epoch5.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/epoch5.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/raiders.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/chapters/start.snbt",
-   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
-   "side": "both"
-  },
-  {
-   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
-   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
-   "side": "both"
-  },
-  {
    "path": "mods/Northstar-0.6.6+1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/UZiq3QVW/versions/2xMVbJcV/Northstar-0.6.6%2B1.21.1.jar",
    "hash": "21290951e26b8ca0c73955a13de4aa014f473a11",
@@ -4584,6 +4534,71 @@
   {
    "path": "kubejs/data/mcpack/tags/worldgen/structure/mars_base.json",
    "local": "repo:kubejs/data/mcpack/tags/worldgen/structure/mars_base.json",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/assets/mcpack/textures/item/hq/general_chip.png",
+   "local": "repo:kubejs/assets/mcpack/textures/item/hq/general_chip.png",
+   "side": "both"
+  },
+  {
+   "path": "kubejs/data/mcpack/advancement/rift_era.json",
+   "local": "repo:kubejs/data/mcpack/advancement/rift_era.json",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapter_groups.snbt",
+   "local": "repo:config/ftbquests/quests/chapter_groups.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/data.snbt",
+   "local": "repo:config/ftbquests/quests/data.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch1.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch1.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch2.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch2.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch3.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch3.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch4.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch4.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch5.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch5.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/epoch6.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/epoch6.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/raiders.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/raiders.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/start.snbt",
+   "local": "repo:config/ftbquests/quests/chapters/start.snbt",
+   "side": "both"
+  },
+  {
+   "path": "config/ftbquests/quests/lang/ru_ru.snbt",
+   "local": "repo:config/ftbquests/quests/lang/ru_ru.snbt",
    "side": "both"
   }
  ]

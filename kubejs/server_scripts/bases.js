@@ -36,7 +36,8 @@ const BASE_TIERS = {
   large: { guards: [10, 13], captains: 2, blueprints: 2, spurs: 3, parts: 2, ammo: 120 },
   hq: { guards: [18, 20], captains: 4, blueprints: 3, spurs: 6, parts: 4, ammo: 240 },
   moon: { guards: [5, 6], captains: 1, blueprints: 1, spurs: 2, parts: 2, ammo: 120 },
-  mars: { guards: [12, 14], captains: 2, blueprints: 2, spurs: 4, parts: 3, ammo: 180 }
+  mars: { guards: [12, 14], captains: 2, blueprints: 2, spurs: 4, parts: 3, ammo: 180 },
+  final: { guards: [16, 18], captains: 3, blueprints: 3, spurs: 6, parts: 4, ammo: 240 }
 }
 const BASE_PARTS = {
   0: [['minecraft:iron_ingot', 8], ['create:andesite_alloy', 8]],
@@ -61,6 +62,11 @@ const BaseAmmo = Java.loadClass('com.tacz.guns.api.item.builder.AmmoItemBuilder'
 const BaseLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 // Кэш на время работы сервера: чанк → базы в нём; база → чанки, где спавнеры уже убраны
 const BASE_CACHE = { chunks: {}, count: 0, swept: {} }
+
+// Марсианская база, где собирают Генерала (planets.js), сильнее обычной
+function baseTier(server, b) {
+  return BASE_TIERS[planetFinal(server) === b.key ? 'final' : BASE_KINDS[b.id][1]]
+}
 
 function baseStates(server) {
   var d = server.persistentData
@@ -257,7 +263,7 @@ function baseSweepStrays(level, b, late) {
 
 function baseSettle(level, b, st, spawners) {
   baseSweepStrays(level, b, false)
-  var tier = BASE_TIERS[BASE_KINDS[b.id][1]]
+  var tier = baseTier(level.server, b)
   var anchors = baseAnchors(level, b, spawners)
   var guards = tier.guards[0] + Math.floor(Math.random() * (tier.guards[1] - tier.guards[0] + 1))
   var need = guards + tier.captains
@@ -361,7 +367,7 @@ function baseGiveAmmo(player, gun, count) {
 function baseClear(level, b, killer) {
   var server = level.server
   var st = baseState(server, b.key)
-  var tier = BASE_TIERS[BASE_KINDS[b.id][1]]
+  var tier = baseTier(server, b)
   var epoch = Math.max(0, Math.min(5, server.persistentData.getInt('epoch')))
   st.putString('state', 'cleared')
   st.putInt('day', baseDay(server))
@@ -406,6 +412,7 @@ function baseClear(level, b, killer) {
     if (epoch >= 1) baseGiveAmmo(p, guns[0], tier.ammo)
     p.tell(Text.green(BASE_KINDS[b.id][0] + ' — зачищено! ').append(Text.gold('+' + spurs + ' сп.')).append(Text.gray(first ? ' Чертежи и детали забрал ' + owner.username + '.' : '')))
   })
+  if (planetOfBase(b)) planetCleared(level, b, team)
   console.info('[bases] ' + b.key + ': зачищена, участников ' + team.length + ', чертежи ' + first)
 }
 

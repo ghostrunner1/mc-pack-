@@ -55,3 +55,12 @@ d.rectangle((48,0,63,15),fill=H('17191c')); d.rectangle((0,16,15,31),fill=H('8f1
 d.rectangle((16,16,31,31),fill=H('121417')); d.line((16,17,31,17),fill=H('3b4048'))
 d.rectangle((32,0,47,15),fill=H('d2a04e')); d.rectangle((33,1,33,1),fill=H('8f1f1c')); d.line((32,0,34,0),fill=H('f3d58a'))
 noise(im,(0,0,63,31),.18,5); im.save(D+'/general_cap_3d.png')
+# Чип Генерала: плата с разбитым углом и красным глазом приёмника
+im,d=new()
+for i in range(5): y=17+i*7; d.rectangle((4,y,59,y+2),fill=H('b8873a')); d.line((4,y,59,y),fill=H('e3b861'))
+for i in range(5): x=17+i*7; d.rectangle((x,4,x+2,59),fill=H('b8873a')); d.line((x,4,x,59),fill=H('e3b861'))
+d.rounded_rectangle((11,11,52,52),3,fill=H('2b3036')); d.rectangle((13,12,50,14),fill=H('4b545d')); d.rectangle((12,49,51,51),fill=H('1a1d21'))
+d.rectangle((18,18,45,45),fill=H('3c444c')); d.rectangle((18,18,45,19),fill=H('5d6872')); d.rectangle((18,44,45,45),fill=H('23272c'))
+d.ellipse((24,24,39,39),fill=H('15171a')); d.ellipse((26,26,37,37),fill=H('8e1f1b')); d.ellipse((28,28,34,34),fill=H('e0463a')); d.rectangle((29,29,30,30),fill=H('ffb3a6'))
+d.line([(52,14),(44,21),(46,26),(40,28)],fill=H('0e1012'),width=2); d.polygon([(47,11),(52,11),(52,17)],fill=(0,0,0,0))
+noise(im,(4,4,59,59),.18,6); outline(im,'08090b').save(D+'/general_chip.png')

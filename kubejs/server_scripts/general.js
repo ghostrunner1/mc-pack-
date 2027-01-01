@@ -1,7 +1,9 @@
 // Штаб разбойников и Генерал.
 // Донесения падают за зачистку крупных баз (с эпохи 3), три штуки и пустая карта — сводка, ПКМ по ней даёт
 // карту к ближайшему собору. С эпохи 4 в соборе вместе с гарнизоном (bases.js) сидит Генерал: 200 здоровья,
-// три фазы. Первая победа над ним открывает эпоху 5, победа над Генералом в хроме (он приходит с эпохи 5) — эпоху 6. Сейф и фуражка — один раз с каждого собора.
+// три фазы. Первая победа над ним открывает эпоху 5, победа над Генералом в хроме (он приходит с эпохи 5) — эпоху 6, над ним же на Марсе — эпоху 7. Сейф и фуражка — один раз с каждого собора.
+// Эпоха 6: последний бой на Марсе, в базе, на которую выводят три зачищенные (planets.js). Там он в одной фуражке и голом хроме,
+// а в первый раз не умирает: на 10 % здоровья замирает, собирается заново и дерётся дальше (GENERAL_FINAL).
 // Состояние — в mcpackGarrisons базы: general (жив ли), generalCame (уже приходил), generalPhase.
 const GENERAL_EPOCH = 4
 const REPORT_EPOCH = 3
@@ -25,6 +27,18 @@ const GENERAL_CHROME_LINES = {
   2: 'Половина меня из стали. Чем бить будете? Резерв, огонь!',
   3: 'Хватит. Отключаю болевой порог.'
 }
+// Без нагрудника, штанов и ботинок: armor и toughness подобраны так, чтобы пуля снимала столько же, сколько в эпоху 5.
+// again — доля здоровья после сборки посреди боя, freeze — сколько тиков он при этом стоит и неуязвим.
+const GENERAL_FINAL = { health: 350, armor: -9, toughness: 14, limbs: 'LEFT_LEG,RIGHT_LEG,BODY', metal: 0x454B54, trim: 0x8A2B22, build: 'GUN', tier: 5, need: 'sandevistan', avoid: 'second_heart,optical_camo,countershell,peripheral_inverse,proxishield', again: 0.4, freeze: 80, helpers: 8, helpersAgain: 4, spurs: 20,
+  guns: { 1: 'cyber_armorer:ajax_pit_bull', 2: 'fn_evolys', 3: 'pkm', 4: 'cyber_armorer:carnage_guts' } }
+const GENERAL_FINAL_LINES = {
+  1: 'Третий раз. Брони не будет, прятать больше нечего.',
+  2: 'Резерв, в коридоры! Никого не выпускать!',
+  3: 'Вы ломаете железо. Приказ сломать не выйдет.',
+  4: 'Приказ не отменён.'
+}
+const GENERAL_RUSH = 0.24      // блоков за тик, чуть быстрее шага игрока
+const HqVec = Java.loadClass('net.minecraft.world.phys.Vec3')
 const ChromeBoss = Java.loadClass('ru.oleg.fixes.ChromeBoss')
 const GENERAL_LIVE = {}        // ключ базы → { mob, bar }: только на время работы сервера
 const HqTagKey = Java.loadClass('net.minecraft.tags.TagKey')
@@ -39,6 +53,7 @@ ServerEvents.recipes(event => {
   event.shapeless('mcpack:hq_plan', ['mcpack:raider_report', 'mcpack:raider_report', 'mcpack:raider_report', 'minecraft:map']).id('mcpack:hq_plan')
   global.mcpackWeapons.guns.forEach(g => {
     if (g[0] === 4) event.stonecutting('mcpack:blueprint_' + g[2], 'mcpack:general_case').id('mcpack:general_case/' + g[2])
+    if (g[6]) event.stonecutting('mcpack:blueprint_' + g[2], 'mcpack:general_chip').id('mcpack:general_chip/' + g[2])
   })
 })
 
@@ -73,7 +88,7 @@ ItemEvents.rightClicked('mcpack:hq_plan', event => {
 })
 
 function generalEquip(mob, phase) {
-  mob.setItemSlot(EquipmentSlot.MAINHAND, makeGun(GENERAL_GUNS[phase]))
+  mob.setItemSlot(EquipmentSlot.MAINHAND, makeGun((mob.persistentData.getBoolean('mcpackFinal') ? GENERAL_FINAL.guns : GENERAL_GUNS)[phase]))
   mob.setDropChance(EquipmentSlot.MAINHAND, 0)
 }
 
@@ -107,8 +122,14 @@ function generalSpawn(level, b, st, anchors) {
   mob.setAttributeBaseValue('minecraft:generic.knockback_resistance', 0.6)
   mob.setHealth(GENERAL_HEALTH)
   var slots = [EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET]
-  var chrome = level.server.persistentData.getInt('epoch') >= GENERAL_CHROME.epoch
-  for (var s = 0; s < (chrome ? 2 : 4); s++) {
+  var last = planetFinal(level.server) === b.key
+  var chrome = last || level.server.persistentData.getInt('epoch') >= GENERAL_CHROME.epoch
+  var look = last ? GENERAL_FINAL : GENERAL_CHROME
+  if (last) {
+    mob.persistentData.putBoolean('mcpackFinal', true)
+    mob.setAttributeBaseValue('minecraft:generic.knockback_resistance', 0.85)
+  }
+  for (var s = 0; s < (last ? 1 : chrome ? 2 : 4); s++) {
     mob.setItemSlot(slots[s], Item.of(GENERAL_ARMOR[s]))
     mob.setDropChance(slots[s], 0)
   }
@@ -116,11 +137,11 @@ function generalSpawn(level, b, st, anchors) {
   ChromeBoss.plain(mob)
   if (chrome) {
     mob.persistentData.putBoolean('mcpackChrome', true)
-    mob.setAttributeBaseValue('minecraft:generic.max_health', GENERAL_CHROME.health)
-    mob.setAttributeBaseValue('minecraft:generic.armor', GENERAL_CHROME.armor)
-    mob.setAttributeBaseValue('minecraft:generic.armor_toughness', GENERAL_CHROME.toughness)
-    console.info('[general] хром: ' + ChromeBoss.outfit(mob, GENERAL_CHROME.build, GENERAL_CHROME.tier, false, GENERAL_CHROME.need, GENERAL_CHROME.avoid))
-    ChromeBoss.look(mob, GENERAL_CHROME.limbs, GENERAL_CHROME.metal, GENERAL_CHROME.trim)
+    mob.setAttributeBaseValue('minecraft:generic.max_health', look.health)
+    mob.setAttributeBaseValue('minecraft:generic.armor', look.armor)
+    mob.setAttributeBaseValue('minecraft:generic.armor_toughness', look.toughness)
+    console.info('[general] хром: ' + ChromeBoss.outfit(mob, look.build, look.tier, false, look.need, look.avoid))
+    ChromeBoss.look(mob, look.limbs, look.metal, look.trim)
   }
   if (!level.addFreshEntity(mob)) return
   st.putBoolean('general', true)
@@ -132,7 +153,7 @@ function generalSpawn(level, b, st, anchors) {
 }
 
 function generalArrive(level, b, st, anchors) {
-  if (BASE_KINDS[b.id][1] !== 'hq' || st.getBoolean('generalCame')) return
+  if ((BASE_KINDS[b.id][1] !== 'hq' && planetFinal(level.server) !== b.key) || st.getBoolean('generalCame')) return
   if (level.server.persistentData.getInt('epoch') < GENERAL_EPOCH) return
   generalSpawn(level, b, st, anchors || baseAnchors(level, b, []))
 }
@@ -156,12 +177,96 @@ function generalWatch(level, b, st) {
   GENERAL_LIVE[b.key] = { mob: mob, bar: bar }
 }
 
+// Резерв в счёт гарнизона не входит
+function generalReserve(level, mob, count) {
+  for (var i = 0; i < count; i++) {
+    var spot = baseSpotNear(level, mob.blockPosition())
+    if (spot) baseSpawnGuard(level, spot, '', false)
+  }
+}
+
+// Последний бой: один раз собирается заново. true — сейчас стоит и собирается
+function generalRebuild(level, mob, lines) {
+  var pd = mob.persistentData
+  var step = pd.getInt('mcpackAgain')   // 0 — ещё нет, 1 — стоит, 2 — уже собрался
+  if (step === 0 && mob.getHealth() <= mob.getMaxHealth() * 0.1) {
+    pd.putInt('mcpackAgain', 1)
+    pd.putInt('mcpackAgainLeft', GENERAL_FINAL.freeze)
+    mob.setNoAi(true)
+    mob.setInvulnerable(true)
+    generalSound(level, mob, 'minecraft:block.beacon.deactivate')
+    return true
+  }
+  if (step !== 1) return false
+  var left = pd.getInt('mcpackAgainLeft') - 10
+  pd.putInt('mcpackAgainLeft', left)
+  mob.setHealth(Math.max(mob.getHealth(), mob.getMaxHealth() * (0.1 + (GENERAL_FINAL.again - 0.1) * (1 - left / GENERAL_FINAL.freeze))))
+  level.sendParticles('minecraft:electric_spark', mob.getX(), mob.getY() + 1, mob.getZ(), 30, 0.4, 0.8, 0.4, 0.3)
+  if (left > 0) return true
+  pd.putInt('mcpackAgain', 2)
+  mob.setNoAi(false)
+  mob.setInvulnerable(false)
+  generalEquip(mob, 4)
+  generalSay(level, mob, lines[4])
+  generalSound(level, mob, 'minecraft:block.beacon.activate')
+  generalReserve(level, mob, GENERAL_FINAL.helpersAgain)
+  return true
+}
+
+// После сборки идёт на сближение. Стрелковый ИИ каждый тик останавливает его, поэтому толкаем сами по точкам пути
+function generalRush(mob, tick) {
+  var target = mob.getTarget()
+  if (!target || !target.isAlive() || mob.distanceToSqr(target) < 49) return
+  var go = mob.persistentData
+  if (tick % 10 === 0) {
+    var path = mob.getNavigation().createPath(target.getX(), target.getY(), target.getZ(), 1)
+    if (path && path.getNodeCount() > 1) {
+      var node = path.getNode(1)
+      go.putDouble('rushX', node.x + 0.5)
+      go.putDouble('rushY', node.y)
+      go.putDouble('rushZ', node.z + 0.5)
+    } else go.remove('rushX')
+  }
+  if (!go.contains('rushX')) return
+  var dx = go.getDouble('rushX') - mob.getX()
+  var dz = go.getDouble('rushZ') - mob.getZ()
+  var len = Math.hypot(dx, dz)
+  if (len < 0.2) return
+  var up = mob.onGround() && go.getDouble('rushY') > mob.getY() + 0.5 ? 0.4 : mob.getDeltaMovement().y()
+  mob.setDeltaMovement(new HqVec(dx / len * GENERAL_RUSH, up, dz / len * GENERAL_RUSH))
+}
+
+ServerEvents.tick(event => {
+  for (var key in GENERAL_LIVE) {
+    var mob = GENERAL_LIVE[key].mob
+    if (mob.persistentData.getInt('mcpackAgain') !== 2 || !mob.isAlive() || mob.isRemoved()) continue
+    try { generalRush(mob, event.server.tickCount) } catch (e) { console.error('[general] рывок: ' + e) }
+  }
+})
+
+function generalSound(level, mob, sound) {
+  level.server.runCommandSilent('execute in ' + level.dimension + ' run playsound ' + sound + ' hostile @a ' + mob.getX() + ' ' + mob.getY() + ' ' + mob.getZ() + ' 3 0.6')
+}
+
+// До сборки его нельзя добить одним залпом: иначе второй половины боя не будет
+EntityEvents.beforeHurt('minecraft:pillager', event => {
+  var pd = event.entity.persistentData
+  if (!pd.getBoolean('mcpackFinal') || pd.getInt('mcpackAgain') === 2) return
+  // /kill и пустота работают как обычно
+  if (/generic_kill|out_of_world/.test(String(event.source.typeHolder().getRegisteredName()))) return
+  event.damage = Math.min(event.damage, Math.max(0, event.entity.getHealth() - 1))
+})
+
 function generalPhase(level, key, mob, st) {
-  var lines = mob.persistentData.getBoolean('mcpackChrome') ? GENERAL_CHROME_LINES : GENERAL_LINES
+  var last = mob.persistentData.getBoolean('mcpackFinal')
+  var lines = last ? GENERAL_FINAL_LINES : mob.persistentData.getBoolean('mcpackChrome') ? GENERAL_CHROME_LINES : GENERAL_LINES
+  if (last && generalRebuild(level, mob, lines)) return
   if (!st.getBoolean('generalMet') && mob.getTarget() && mob.getTarget().isPlayer()) {
     st.putBoolean('generalMet', true)
     generalSay(level, mob, lines[1])
   }
+  // После сборки фаз больше нет: он просто идёт в упор (generalRush)
+  if (last && mob.persistentData.getInt('mcpackAgain') === 2) return
   var part = mob.getHealth() / mob.getMaxHealth()
   var want = part > 0.66 ? 1 : part > 0.33 ? 2 : 3
   var phase = Math.max(1, st.getInt('generalPhase'))
@@ -170,20 +275,16 @@ function generalPhase(level, key, mob, st) {
   generalEquip(mob, want)
   generalSay(level, mob, lines[want])
   if (phase < 2) {
-    for (var i = 0; i < GENERAL_HELPERS; i++) {
-      var spot = baseSpotNear(level, mob.blockPosition())
-      // Резерв в счёт гарнизона не входит
-      if (spot) baseSpawnGuard(level, spot, '', false)
-    }
+    generalReserve(level, mob, last ? GENERAL_FINAL.helpers : GENERAL_HELPERS)
   }
   if (want === 3) mob.potionEffects.add('minecraft:speed', 24000, 0, false, false)
 }
 
 ServerEvents.tick(event => {
   if (event.server.tickCount % 10 !== 3) return
-  var level = event.server.overworld()
   Object.keys(GENERAL_LIVE).forEach(key => {
     var g = GENERAL_LIVE[key]
+    var level = g.mob.level
     var st = baseState(event.server, key)
     if (!g.mob.isAlive() || g.mob.isRemoved() || !st.getBoolean('general')) {
       g.bar.removeAllPlayers()
@@ -206,19 +307,21 @@ function generalReward(level, b, killer, team, given) {
   var server = level.server
   var first = !given.getBoolean('general:' + b.key)
   given.putBoolean('general:' + b.key, true)
-  var spurs = ECO_BOUNTY[Math.max(0, Math.min(5, server.persistentData.getInt('epoch')))] * GENERAL_SPURS
+  var last = planetFinal(server) === b.key
+  var spurs = ECO_BOUNTY[Math.max(0, Math.min(5, server.persistentData.getInt('epoch')))] * (last ? GENERAL_FINAL.spurs : GENERAL_SPURS)
   if (!first) spurs = Math.floor(spurs / 2)
   team.forEach(p => {
     ecoPay(p, spurs)
-    questGrant(p, 'general')
+    questGrant(p, last ? 'general_final' : 'general')
+    if (last && first) planetStory(p, 'final')
   })
   if (first) {
-    killer.give(Item.of('mcpack:general_case'))
+    killer.give(Item.of(last ? 'mcpack:general_chip' : 'mcpack:general_case'))
     killer.give(Item.of('mcpack:general_cap'))
   }
   killer.give(bpLegend())
   server.tell(Text.gold('★ Генерал разбойников убит! ').append(Text.white(team.map(p => String(p.username)).join(', '))).append(Text.gold(' — по ' + spurs + ' сп. каждому.')))
-  reachEpoch(server, baseState(server, b.key).getBoolean('generalChrome') ? 6 : 5, killer)
+  reachEpoch(server, last ? 7 : baseState(server, b.key).getBoolean('generalChrome') ? 6 : 5, killer)
 }
 
 // Возвращение Генерала. Собор заселяется, только когда к нему подошли (bases.js), поэтому срок считаем здесь
@@ -228,7 +331,8 @@ function generalBackText(st, key) {
   var at = key.split('@')[1].split(',')
   var x = st.contains('cx') ? st.getInt('cx') : Number(at[0]) * 16 + 8
   var z = st.contains('cz') ? st.getInt('cz') : Number(at[1]) * 16 + 8
-  return Text.red('★ Генерал вернулся в штаб: ').append(Text.gold('X ' + x + ', Z ' + z + '.')).append(Text.gray(st.getBoolean('generalBackChrome') ? ' Говорят, теперь он весь в хроме.' : ''))
+  var mars = key.indexOf('northstar:') === 0
+  return Text.red(mars ? '★ Генерал снова на Марсе: ' : '★ Генерал вернулся в штаб: ').append(Text.gold('X ' + x + ', Z ' + z + '.')).append(Text.gray(!mars && st.getBoolean('generalBackChrome') ? ' Говорят, теперь он весь в хроме.' : ''))
 }
 
 function generalShow(server, player, st, key) {
@@ -244,7 +348,7 @@ function generalKeys(server) {
   var out = []
   baseStates(server).getAllKeys().forEach(k => {
     var kind = BASE_KINDS[String(k).split('@')[0]]
-    if (kind && kind[1] === 'hq') out.push(String(k))
+    if (kind && (kind[1] === 'hq' || String(k) === planetFinal(server))) out.push(String(k))
   })
   return out
 }
@@ -270,6 +374,7 @@ function generalReturns(server) {
     var cx = Number(at[0]) * 16 + 8
     var cz = Number(at[1]) * 16 + 8
     var box = st.contains('x0') ? { x0: st.getInt('x0'), z0: st.getInt('z0'), x1: st.getInt('x1'), z1: st.getInt('z1') } : { x0: cx - 48, z0: cz - 48, x1: cx + 48, z1: cz + 48 }
+    box.id = key.split('@')[0]
     // Там живёт игрок — Генерал не придёт
     if (st.getString('state') === 'cleared' && baseHasHome(server, box)) return
     st.putBoolean('generalBack', true)

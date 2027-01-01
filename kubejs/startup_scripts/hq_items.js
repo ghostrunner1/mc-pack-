@@ -6,6 +6,8 @@ StartupEvents.registry('item', event => {
     .tooltip(Text.gray('ПКМ — найти ближайший штаб разбойников.')).texture('mcpack:item/hq/hq_plan')
   event.create('mcpack:general_case').displayName('Сейф Генерала').unstackable()
     .tooltip(Text.gray('Вскройте на камнерезе: внутри любой чертёж эпохи нефти на выбор.')).texture('mcpack:item/hq/general_case')
+  event.create('mcpack:general_chip').displayName('Чип Генерала').unstackable()
+    .tooltip(Text.gold('Трофей последнего боя на Марсе. Он всё ещё принимает.')).tooltip(Text.gray('Вскройте на камнерезе: внутри любой легендарный чертёж на выбор.')).texture('mcpack:item/hq/general_chip')
   event.create('mcpack:general_cap').displayName('Фуражка Генерала').unstackable()
     .tooltip(Text.gold('Трофей с Генерала, один с каждого собора.')).tooltip(Text.gray('Можно надеть. Приёмный пункт платит владельцу на 10 % больше.')).texture('mcpack:item/hq/general_cap')
 })

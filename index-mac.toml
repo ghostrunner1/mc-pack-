@@ -60,8 +60,12 @@ file = "config/ftbquests/quests/chapters/epoch5.snbt"
 hash = "65b52647375451950013327f2b59478911a0b92db42310419c6a05bf734ffaa5"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/epoch6.snbt"
+hash = "7f8057f010f154eb3082a9debcafec18f09273f1fd241b3da66c5f9e3492cfb6"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/raiders.snbt"
-hash = "d4a5bfd764c42dc657422a1f9c4148c2b4c039e404f319a164030c444d87fd6e"
+hash = "c98f5c35c797c92b4c45ae1084182a76e82d53cea0c9d2fe546b2c09df1e780c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
@@ -73,7 +77,7 @@ hash = "4caceece5c0613afb9417209d643579ceb7130d5b07c9aff21b6f2250dc3a19d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "34f389f03cddfa726bbc798135a68290474d5c47d04994b32f35686462f4d4c1"
+hash = "41b5141cb313fce31823aa0ac260e9fb7bc3132021b962ff708af549951759cd"
 
 [[files]]
 file = "config/graveyard.json5"
@@ -1174,6 +1178,10 @@ hash = "a12a304abdbe5d00f5e2d080cb95c3351a23ae77b3c46129e9f159401858c616"
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/hq/general_case.png"
 hash = "766c1191aab4f87043ea756ad39f86e16c91f76dcfa14279401d51c84ef977ff"
+
+[[files]]
+file = "kubejs/assets/mcpack/textures/item/hq/general_chip.png"
+hash = "ba714ffc6635d7f8a07dce190f967155bf597da3f25b1381befc06b2f4f2ad53"
 
 [[files]]
 file = "kubejs/assets/mcpack/textures/item/hq/hq_plan.png"
@@ -2426,6 +2434,10 @@ file = "kubejs/data/mcpack/advancement/chrome_era.json"
 hash = "13f31ebfef5238bb9d114324b8c82c331c7d141df7ed581a3372554300f8630e"
 
 [[files]]
+file = "kubejs/data/mcpack/advancement/rift_era.json"
+hash = "2421bb1178b5756fa22e0029a4e2a5dc742ffc9302c4a58108d58687ad696063"
+
+[[files]]
 file = "kubejs/data/mcpack/advancement/space_era.json"
 hash = "338a98dbdb865c89670e829359a245f136bc4bb124c745bc134b6f0f33dd6d87"
 
@@ -2551,7 +2563,7 @@ hash = "fd37b788d808250ff9ce4769d9dcc05474adb5ea0ba6d6ee887a0cb47ac7f413"
 
 [[files]]
 file = "kubejs/server_scripts/bases.js"
-hash = "e66a650855f96d544e3acca92c747371325bbe1006ac1f7300c310db0b6aa485"
+hash = "fad2f5ee0ddfbad5b8209ad37224a3d39b3a2e66e7c8b844564e03b0fd9db478"
 
 [[files]]
 file = "kubejs/server_scripts/blueprints.js"
@@ -2559,7 +2571,7 @@ hash = "d101e4f9a15b8831a4d4cd2c42b87089929d351fd25ce08d5873076b8f2c7157"
 
 [[files]]
 file = "kubejs/server_scripts/bosses.js"
-hash = "81bcd1ec5742855c6911ae90bca82ce1cea03318bc7e69b3534405c6290278e4"
+hash = "c8ddccb52725106a1b6340130157d6c8e5b582ff72ebcba588e9c7e8899d0443"
 
 [[files]]
 file = "kubejs/server_scripts/chromeware_gate.js"
@@ -2603,7 +2615,7 @@ hash = "ff12ccf33462c4cd0235ba5129b95e6f5a6a4e636fd916af48d86a86cd878e90"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "9145e102a6951b13a8348cd7a3d10f9417d77a8e2841ea864886829f22e592a6"
+hash = "b82d1bb9b10703c39856dd27c7ea8b24c940ba81359db138b2ddb4f22e0ab663"
 
 [[files]]
 file = "kubejs/server_scripts/friend_mods.js"
@@ -2611,7 +2623,7 @@ hash = "a87f5dc42bcdd578d8072db256b5df470025415249fe489a8ba02aade2118343"
 
 [[files]]
 file = "kubejs/server_scripts/general.js"
-hash = "6e0b8842462d82f3822f8f345fae2eb1c76dd67e99f2c46be957a40b6e1c6700"
+hash = "cba863e37ead75d2bc6649ac0c2ac4c4aa7c686398009ea01a4bb121cb0e9faf"
 
 [[files]]
 file = "kubejs/server_scripts/limesand.js"
@@ -2635,7 +2647,7 @@ hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 
 [[files]]
 file = "kubejs/server_scripts/planets.js"
-hash = "a6c236dc3aab95d3df613224e1f64e7c535b119ad527ae4f16d73e5c6f3e07fa"
+hash = "8ca3298925d25c7c69e945d8c447665555b901b28478e56958dcefddc6fad377"
 
 [[files]]
 file = "kubejs/server_scripts/psycho.js"
@@ -2643,7 +2655,7 @@ hash = "99a969d18024ce613fe9103cf422cf1e2d22c2832de20ebcb99f185ab559007a"
 
 [[files]]
 file = "kubejs/server_scripts/quests.js"
-hash = "c1cd073215b28687090aec516bc062ee1eb10a02b4466d0c19844e2d1f7b63a5"
+hash = "a0255806f3dce51a05b9df4ad75b638d0faa763a8a8340c3ce6be934f77f5064"
 
 [[files]]
 file = "kubejs/server_scripts/raider_damage.js"
@@ -2687,7 +2699,7 @@ hash = "2a12b33fb512dcf7c0d5d9ae789966a5edb55e0efa360ff0708c18a39d6a88dd"
 
 [[files]]
 file = "kubejs/startup_scripts/hq_items.js"
-hash = "d26849559ecd5336b4be7b94757d6e322020c655a175eeeff93b1ba352facabf"
+hash = "9ff53ef6ceab21866a6bcc49401da5db9289a2b486344fdf22a2692d26784d19"
 
 [[files]]
 file = "kubejs/startup_scripts/hunter_armor.js"

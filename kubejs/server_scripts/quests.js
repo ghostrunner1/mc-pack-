@@ -3,7 +3,7 @@
 //    Кто вышел из команды сам, обратно не попадёт.
 // 2) Скрытые достижения mcpack:quest/*: «любой предмет из списка» выдаёт сама игра, события — questGrant.
 const QUEST_PARTY = 'Экипаж'
-const QUEST_EVENTS = ['captain', 'base_small', 'base_large', 'general', 'sold', 'raid', 'killa', 'tagilla', 'psycho']
+const QUEST_EVENTS = ['captain', 'base_small', 'base_large', 'general', 'sold', 'raid', 'killa', 'tagilla', 'psycho', 'land_moon', 'land_mars', 'warned', 'base_moon', 'base_mars', 'general_final']
 const QuestTeams = Java.loadClass('dev.ftb.mods.ftbteams.data.TeamManagerImpl')
 
 function questGrant(player, name) {
