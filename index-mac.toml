@@ -2450,6 +2450,14 @@ file = "kubejs/data/mcpack/tags/worldgen/biome/farm_animals.json"
 hash = "d274039576dac10e911719df644d89b68a8d504991ebb36f059743c4418bec44"
 
 [[files]]
+file = "kubejs/data/mcpack/tags/worldgen/structure/mars_base.json"
+hash = "50d9afcaca1a84be1539fd0540fcf0e107d4acda3a073eb11d5c89fd13d2d375"
+
+[[files]]
+file = "kubejs/data/mcpack/tags/worldgen/structure/moon_base.json"
+hash = "bb81574e6e07e1b2c54a3545d1e77a49e04482bf24faae11a8fc01271abe70dd"
+
+[[files]]
 file = "kubejs/data/mcpack/tags/worldgen/structure/raider_hq.json"
 hash = "d87e384ea58d1a81aaa5e1ea0922cb7a0244ec3cf1dfc65f15b4c3cc43c95773"
 
@@ -2543,7 +2551,7 @@ hash = "fd37b788d808250ff9ce4769d9dcc05474adb5ea0ba6d6ee887a0cb47ac7f413"
 
 [[files]]
 file = "kubejs/server_scripts/bases.js"
-hash = "3f26715f1bb7ca51c44f0ec044703fb0b4d8fa338a940c6669156899f22aa09a"
+hash = "e66a650855f96d544e3acca92c747371325bbe1006ac1f7300c310db0b6aa485"
 
 [[files]]
 file = "kubejs/server_scripts/blueprints.js"
@@ -2551,7 +2559,7 @@ hash = "d101e4f9a15b8831a4d4cd2c42b87089929d351fd25ce08d5873076b8f2c7157"
 
 [[files]]
 file = "kubejs/server_scripts/bosses.js"
-hash = "453b5b7f9784451dd7525094da94b902dedb588fcfb737192ce20005f2a3b763"
+hash = "81bcd1ec5742855c6911ae90bca82ce1cea03318bc7e69b3534405c6290278e4"
 
 [[files]]
 file = "kubejs/server_scripts/chromeware_gate.js"
@@ -2595,7 +2603,7 @@ hash = "ff12ccf33462c4cd0235ba5129b95e6f5a6a4e636fd916af48d86a86cd878e90"
 
 [[files]]
 file = "kubejs/server_scripts/epochs.js"
-hash = "5a5ef734b83abe52e1c4993f1370e12968bc2315903b5e03366dba03c620d6a6"
+hash = "9145e102a6951b13a8348cd7a3d10f9417d77a8e2841ea864886829f22e592a6"
 
 [[files]]
 file = "kubejs/server_scripts/friend_mods.js"
@@ -2626,6 +2634,10 @@ file = "kubejs/server_scripts/phantom_footsteps.js"
 hash = "f1787a2dffd9dc8b8f97dd08c3cedeb209db1ff5a49623a2c23ea1a870ac6973"
 
 [[files]]
+file = "kubejs/server_scripts/planets.js"
+hash = "a6c236dc3aab95d3df613224e1f64e7c535b119ad527ae4f16d73e5c6f3e07fa"
+
+[[files]]
 file = "kubejs/server_scripts/psycho.js"
 hash = "99a969d18024ce613fe9103cf422cf1e2d22c2832de20ebcb99f185ab559007a"
 
@@ -2639,7 +2651,7 @@ hash = "b149958309f3de0772c7265d6034f4b5b47885b299b34cafd0e0634c71b4aee3"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"
-hash = "cc534ad9764c59b2f046ee2f7225f9924844412219c808f26b4833ab43b6d730"
+hash = "54faa4ed37c0b0c5a6ded9714603f6bf9a28f69cc47c7c9ec7b6426ae656eaad"
 
 [[files]]
 file = "kubejs/server_scripts/rocket.js"
@@ -3596,8 +3608,8 @@ hash = "560e80e531cc177883b43eb9193f0b4d39d1c8ad630c8bc46b67f44e131d501d"
 metafile = true
 
 [[files]]
-file = "mods/mcpack-fixes-1.3.15.jar"
-hash = "e53c6188ba373ad59cd069044a0622fe74eb94ca7c2fbf0d7c89bc98164e604f"
+file = "mods/mcpack-fixes-1.3.16.jar"
+hash = "626280360b3c0b5b2f4e656de0712f0b5fd4605221e2fee36c2bbec37b9563e5"
 
 [[files]]
 file = "mods/mcpack-illagerarmor-1.0.0.pw.toml"

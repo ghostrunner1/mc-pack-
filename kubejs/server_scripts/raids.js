@@ -3,6 +3,7 @@
 // иначе ждёт. За минуту приходит предупреждение. Каждый третий налёт вместо капитана ведёт Килла (bosses.js).
 // Отряд ничего не ломает: гранатомётов у него нет (epochs.js), стекло от его пуль не бьётся (startup_scripts/raid_glass.js).
 // Состояние: persistentData.mcpackRaids (passed — сколько дней прошло с последнего налёта, day — день прошлой проверки, count — сколько налётов было).
+// Тем же кодом идут налёты на Луне и Марсе (planets.js): там свой отряд и свой счёт дней.
 // Админу: /epoch raid — налёт прямо сейчас, /epoch raid killa — с Киллой, /epoch raid when — когда следующий и чего не хватает.
 const RAID_EPOCH = 3
 const RAID_DAYS = 5
@@ -34,7 +35,7 @@ function raidHomes(level) {
   var out = []
   level.server.players.forEach(p => {
     var bed = p.getRespawnPosition()
-    if (!bed || String(p.getRespawnDimension().location()) !== 'minecraft:overworld') return
+    if (!bed || String(p.getRespawnDimension().location()) !== String(level.dimension)) return
     if (!level.hasChunk(bed.getX() >> 4, bed.getZ() >> 4) || !(level.getBlockState(bed).getBlock() instanceof RaidBed)) return
     var near = level.server.players.some(q => q.level === level && !q.isSpectator() && !q.isCreative() && q.distanceToSqr(bed.getX(), bed.getY(), bed.getZ()) < RAID_HOME * RAID_HOME)
     if (near) out.push(bed)
@@ -80,9 +81,11 @@ function raidSpawn(level, home, killa) {
   var place = raidPlace(level, home)
   if (!place) return false
   var id = String(level.server.tickCount) + ':' + Math.floor(Math.random() * 1e6)
-  var need = RAID_SQUAD[0] + Math.floor(Math.random() * (RAID_SQUAD[1] - RAID_SQUAD[0] + 1))
+  var planet = PLANETS[String(level.dimension)]
+  var squad = planet ? planet.squad : RAID_SQUAD
+  var need = squad[0] + Math.floor(Math.random() * (squad[1] - squad[0] + 1))
   var mobs = []
-  RAID_LIVE.raid = { id: id, phase: 'go', home: home, since: level.server.tickCount, mobs: mobs, killa: killa }
+  RAID_LIVE.raid = { id: id, level: level, phase: 'go', home: home, since: level.server.tickCount, mobs: mobs, killa: killa }
   if (killa) {
     var boss = bossSpawn(level, place, 'killa', false)
     if (boss) {
@@ -161,7 +164,7 @@ function raidGo(level, raid) {
 }
 
 function raidWarn(level, home, killa) {
-  RAID_LIVE.raid = { phase: 'warn', home: home, since: level.server.tickCount, killa: killa }
+  RAID_LIVE.raid = { level: level, phase: 'warn', home: home, since: level.server.tickCount, killa: killa }
   raidTell(level, home, Text.red('⚔ Дозорные заметили отряд разбойников: через минуту будут у базы.').append(killa ? Text.darkRed(' Их ведёт Килла!') : Text.of('')))
 }
 
@@ -207,17 +210,20 @@ function raidWhen(ctx) {
 
 ServerEvents.tick(event => {
   if (event.server.tickCount % 20 !== 11) return
-  var level = event.server.overworld()
   try {
     var raid = RAID_LIVE.raid
+    var level = raid ? raid.level : event.server.overworld()
     if (raid && raid.phase === 'go') raidGo(level, raid)
     else if (raid && event.server.tickCount - raid.since >= RAID_WARN_TICKS) {
       RAID_LIVE.raid = null
       if (raidSpawn(level, raid.home, raid.killa)) {
-        var d = raidData(event.server)
-        d.putInt('day', baseDay(event.server))
-        d.putInt('passed', 0)
-        d.putInt('count', d.getInt('count') + 1)
+        if (PLANETS[String(level.dimension)]) planetRaided(event.server, String(level.dimension))
+        else {
+          var d = raidData(event.server)
+          d.putInt('day', baseDay(event.server))
+          d.putInt('passed', 0)
+          d.putInt('count', d.getInt('count') + 1)
+        }
         raidTell(level, raid.home, Text.red('⚔ Налёт! Отряд идёт с ' + raidSide(raid.home, RAID_LIVE.raid.mobs[0]) + '.'))
       } else console.warn('[raids] негде поставить отряд у ' + raid.home)
     } else if (!raid && event.server.tickCount % 600 === 11) raidPlan(level)
@@ -233,7 +239,7 @@ EntityEvents.spawned('minecraft:pillager', event => {
 
 function raidCommand(ctx, killa) {
   try {
-    var level = ctx.source.server.overworld()
+    var level = PLANETS[String(ctx.source.level.dimension)] ? ctx.source.level : ctx.source.server.overworld()
     if (RAID_LIVE.raid) {
       ctx.source.sendSystemMessage(Text.gray('Налёт уже идёт'))
       return 1

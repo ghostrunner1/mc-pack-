@@ -64,7 +64,7 @@ function bossSpawn(level, pos, kind, home) {
 
 // Вызывается из bases.js при заселении базы. В счёт гарнизона Тагилла не входит: базу можно зачистить и без него.
 function bossTagillaArrive(level, b, anchors) {
-  if (BASE_KINDS[b.id][1] !== 'large' || level.server.persistentData.getInt('epoch') < BOSS_EPOCH) return false
+  if (!/^(large|mars)$/.test(BASE_KINDS[b.id][1]) || level.server.persistentData.getInt('epoch') < BOSS_EPOCH) return false
   if (Math.random() >= TAGILLA_CHANCE) return false
   var spot = null
   for (var i = 0; i < 8 && !spot && anchors.length > 0; i++) spot = baseSpotNear(level, anchors[Math.floor(Math.random() * anchors.length)])

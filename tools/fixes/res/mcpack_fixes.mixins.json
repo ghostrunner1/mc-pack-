@@ -3,7 +3,7 @@
   "package": "ru.oleg.fixes.mixin",
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
-  "mixins": ["ChromeShardMixin", "GreenhouseHarvestMixin", "GreenhouseOwnGrowthMixin", "GreenhousePickMixin", "GreenhousePopMixin", "HatSlotMixin", "KineticNetworkMixin", "NumismaticsBankAccessMixin", "OneTimeEventReceiverMixin", "PhysicsStaffActionPacketMixin", "SeasonGlassMixin", "StillBurnerMixin", "VampireCapMixin"],
+  "mixins": ["ChromeShardMixin", "GreenhouseHarvestMixin", "GreenhouseOwnGrowthMixin", "GreenhousePickMixin", "GreenhousePopMixin", "HatSlotMixin", "KineticNetworkMixin", "NumismaticsBankAccessMixin", "OneTimeEventReceiverMixin", "PhysicsStaffActionPacketMixin", "RocketFreezeMixin", "SeasonGlassMixin", "StillBurnerMixin", "VampireCapMixin"],
   "client": ["ChromeLegMixin", "FlywheelFenceMixin", "SkinSignatureMixin"],
   "injectors": {"defaultRequire": 1}
 }

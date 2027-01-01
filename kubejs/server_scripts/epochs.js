@@ -412,7 +412,8 @@ function armPillager(event) {
   var captain = entity.isPatrolLeader() || (!head.isEmpty() && String(head.id) === 'minecraft:white_banner')
   var defender = entity.isPersistenceRequired()
   if (captain) markCaptain(entity)
-  var gearEpoch = chooseGearEpoch(event.server, captain, defender)
+  // На планеты прилетают те, кто уже в снаряжении последней эпохи
+  var gearEpoch = PLANETS[String(event.level.dimension)] ? GEAR_LAST : chooseGearEpoch(event.server, captain, defender)
   if (gearEpoch <= 0) {
     if (captain) giveArmor(entity, 0, true)
     return

@@ -25,13 +25,18 @@ const BASE_KINDS = {
   'create_ltab:pillage': ['Захваченная деревня', 'large'],
   'create_ltab:oil_rig': ['Нефтяная вышка разбойников', 'large'],
   'create_structures_arise:pillagersteampunkairship': ['Паровой дирижабль разбойников', 'large'],
-  'create_structures_arise:pillager_boat': ['Корабль разбойников', 'large']
+  'create_structures_arise:pillager_boat': ['Корабль разбойников', 'large'],
+  // Базы на планетах: пустуют, пока разбойники не прилетели (planets.js)
+  'northstar:lunar_base': ['Лунная база', 'moon'],
+  'northstar:martian_base': ['Марсианская база', 'mars']
 }
 // guards — рядовых (от, до); spurs — доля от награды за капитана; parts — множитель деталей
 const BASE_TIERS = {
   small: { guards: [5, 6], captains: 1, blueprints: 1, spurs: 1, parts: 1, ammo: 60 },
   large: { guards: [10, 13], captains: 2, blueprints: 2, spurs: 3, parts: 2, ammo: 120 },
-  hq: { guards: [18, 20], captains: 4, blueprints: 3, spurs: 6, parts: 4, ammo: 240 }
+  hq: { guards: [18, 20], captains: 4, blueprints: 3, spurs: 6, parts: 4, ammo: 240 },
+  moon: { guards: [5, 6], captains: 1, blueprints: 1, spurs: 2, parts: 2, ammo: 120 },
+  mars: { guards: [12, 14], captains: 2, blueprints: 2, spurs: 4, parts: 3, ammo: 180 }
 }
 const BASE_PARTS = {
   0: [['minecraft:iron_ingot', 8], ['create:andesite_alloy', 8]],
@@ -75,7 +80,7 @@ function baseDay(server) {
 
 // Базы, задевающие чанк: [{ key, id, x0, y0, z0, x1, y1, z1 }]
 function basesInChunk(level, cx, cz) {
-  var ck = cx + ',' + cz
+  var ck = level.dimension + ' ' + cx + ',' + cz
   if (BASE_CACHE.chunks[ck]) return BASE_CACHE.chunks[ck]
   if (!level.hasChunk(cx, cz)) return []
   var out = []
@@ -93,6 +98,11 @@ function basesInChunk(level, cx, cz) {
         var bb = piece.getBoundingBox()
         b.x0 = Math.min(b.x0, bb.minX()); b.y0 = Math.min(b.y0, bb.minY()); b.z0 = Math.min(b.z0, bb.minZ())
         b.x1 = Math.max(b.x1, bb.maxX()); b.y1 = Math.max(b.y1, bb.maxY()); b.z1 = Math.max(b.z1, bb.maxZ())
+        // Первая деталь — вход: базы на планетах под землёй, наружная охрана стоит у него
+        if (b.ex === undefined) {
+          b.ex = (bb.minX() + bb.maxX()) >> 1
+          b.ez = (bb.minZ() + bb.maxZ()) >> 1
+        }
       })
       out.push(b)
     })
@@ -184,6 +194,7 @@ function baseSpotNear(level, anchor) {
 
 // Место снаружи: у подножия постройки, не на крыше.
 function baseSpotOutside(level, b) {
+  if (planetOfBase(b)) return baseSpotEntrance(level, b)
   for (var i = 0; i < 24; i++) {
     var x = b.x0 - 6 + Math.floor(Math.random() * (b.x1 - b.x0 + 13))
     var z = b.z0 - 6 + Math.floor(Math.random() * (b.z1 - b.z0 + 13))
@@ -191,6 +202,17 @@ function baseSpotOutside(level, b) {
     var y = level.getHeight(BaseHeightmap.MOTION_BLOCKING_NO_LEAVES, x, z)
     if (y < b.y0 - 6 || y > b.y0 + 10) continue
     var p = new BaseBlockPos(x, y, z)
+    if (baseCanStand(level, p)) return p
+  }
+  return null
+}
+
+function baseSpotEntrance(level, b) {
+  for (var i = 0; i < 24; i++) {
+    var x = b.ex - 16 + Math.floor(Math.random() * 33)
+    var z = b.ez - 16 + Math.floor(Math.random() * 33)
+    if (!level.hasChunk(x >> 4, z >> 4)) continue
+    var p = new BaseBlockPos(x, level.getHeight(BaseHeightmap.MOTION_BLOCKING_NO_LEAVES, x, z), z)
     if (baseCanStand(level, p)) return p
   }
   return null
@@ -275,15 +297,17 @@ function baseLeft(st) {
 
 function baseHasHome(server, b) {
   var home = false
+  var dim = planetOfBase(b) || 'minecraft:overworld'
   server.players.forEach(p => {
     var r = p.getRespawnPosition()
-    if (r && r.getX() >= b.x0 - 16 && r.getX() <= b.x1 + 16 && r.getZ() >= b.z0 - 16 && r.getZ() <= b.z1 + 16) home = true
+    if (r && String(p.getRespawnDimension().location()) === dim && r.getX() >= b.x0 - 16 && r.getX() <= b.x1 + 16 && r.getZ() >= b.z0 - 16 && r.getZ() <= b.z1 + 16) home = true
   })
   return home
 }
 
 function baseVisit(level, player, b) {
   var server = level.server
+  if (planetOfBase(b) && !planetHeld(server, planetOfBase(b))) return
   var st = baseState(server, b.key)
   var name = BASE_KINDS[b.id][0]
   var spawners = baseSweepSpawners(level, b)
@@ -378,7 +402,7 @@ function baseClear(level, b, killer) {
   }
   team.forEach(p => {
     ecoPay(p, spurs)
-    if (BASE_KINDS[b.id][1] !== 'hq') questGrant(p, 'base_' + BASE_KINDS[b.id][1])
+    if (BASE_KINDS[b.id][1] !== 'hq' && !planetOfBase(b)) questGrant(p, 'base_' + BASE_KINDS[b.id][1])
     if (epoch >= 1) baseGiveAmmo(p, guns[0], tier.ammo)
     p.tell(Text.green(BASE_KINDS[b.id][0] + ' — зачищено! ').append(Text.gold('+' + spurs + ' сп.')).append(Text.gray(first ? ' Чертежи и детали забрал ' + owner.username + '.' : '')))
   })
@@ -393,9 +417,9 @@ function baseFind(level, key, player) {
 
 ServerEvents.tick(event => {
   if (event.server.tickCount % 40 !== 20) return
-  var level = event.server.overworld()
   event.server.players.forEach(p => {
-    if (p.level !== level || p.isSpectator()) return
+    var level = p.level
+    if (p.isSpectator() || (level !== event.server.overworld() && !PLANETS[String(level.dimension)])) return
     try {
       basesNear(level, p, BASE_WAKE).forEach(b => baseVisit(level, p, b))
     } catch (e) { console.error('[bases] ' + e) }
